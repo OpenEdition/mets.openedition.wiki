@@ -12,6 +12,8 @@ L’archive zip doit contenir :
 * `<dmdSec>`
 2. Une section est optionnelle : `<amdSec>`
 
+***
+
 ### `<structMap>`
 La `<structMap>` décrit l'arborescence du volume.
 
@@ -34,9 +36,9 @@ Le seul attribut obligatoire de `<mets:fptr>` est :
 Les volumes comportent souvent des incohérences entre la table des matières et le corps de l'ouvrage (par exemple, les titres des chapitres ou articles diffèrent entre la table des matières et le titre indiqué en début de chapitre/article). Il faut utiliser les titres des documents et des parties disponibles dans le corps du volume, pas dans la table de matières. La table des matières sert bien-sûr à comprendre la structure du volume, mais en cas d’incohérence entre la table des matières et le contenu du volume, c’est l’organisation du contenu du volume qui doit être conservée. Il peut y avoir une part d’interprétation pour faire des choix et décrire correctement cette structure.
 
 
-**Types autorisés dans la StructMap**
+**Types autorisés dans la `<StructMap>`**
 
-_Types de la classe textes  _
+1. _Types de la classe textes_
 * editorial
 * article
 * compterendu
@@ -44,13 +46,15 @@ _Types de la classe textes  _
 * chronique
 * actualite
                 
-_Types de la classe fichiers _
+2. _Types de la classe fichiers_
 * imageaccroche
 * fichierannexe
 
-_Types de la classe publications_
+3. _Types de la classe publications_
 * souspartie
 * numero
 
 
 
+
+***
