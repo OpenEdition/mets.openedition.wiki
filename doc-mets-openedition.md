@@ -15,7 +15,7 @@ L’archive zip doit contenir :
 ### `<structMap>`
 La `<structMap>` décrit l'arborescence du volume.
 
-Les balises `<mets:div>` doivent s’imbriquer pour décrire l’arborescence volume/sous-parties/textes.
+**I. Les balises `<mets:div>` doivent s’imbriquer pour décrire l’arborescence volume/sous-parties/textes.**
 1. Pour chaque balise `<mets:div>`, les attributs obligatoires sont :
 * TYPE  : voir la liste des types autorisés ci-dessous (le schema XML METS restreint l’utilisation des types possibles)
 * ORDER : numéro d'ordre qui doit représenter l'ordre d'apparition de l'élément dans son parent (numéro ou sous-partie)
@@ -23,9 +23,34 @@ Les balises `<mets:div>` doivent s’imbriquer pour décrire l’arborescence vo
 * DMDID : doit être égal à l’identifiant de la `<dmdSec>` décrivant cet élément : /mets:mets/mets:dmdSec/@ID (s’il n’y a pas d’élément <dmdSec> relatif à un élément `<div>`, il ne faut pas indiquer cet attribut)
 * LABEL : titre du document (facultatif mais très utile pour faciliter la lecture de la `<structMap>` et repérer les erreurs)
 
-Les différentes versions des documents (xml, pdf) doivent être décrits dans la `<structMap>` avec la balise `<mets:fptr>` dont le seul attribut obligatoire est :
-FILEID : identifiant du fichier utilisé dans la section : /mets:mets/mets:fileSec/mets:fileGrp/mets:file/@ID
+**II. Les différentes versions des documents (xml, pdf) doivent être décrits dans la `<structMap>` avec la balise `<mets:fptr>`**
 
-La StructMap doit refléter la structure complète du volume. Ce n’est pas un encodage de la table des matières.
-Les volumes comportent souvent des incohérences entre la table des matières et le corps de l'ouvrage (par exemple, les titres des chapitres ou articles diffèrent entre la table des matières et le titre indiqué en début de chapitre/article). Il faut utiliser les titres des documents et des parties disponibles dans le corps du volume, pas dans la table de matières. La table des matières sert bien-sûr à comprendre la structure du volume, mais en cas d’incohérence entre la table des matières et le contenu du volume, c’est l’organisation du contenu du volume qui doit être conservée. Il peut y avoir une part d’interprétation pour faire des choix et décrire correctement cette structure. 
+Le seul attribut obligatoire de `<mets:fptr>` est :
+* FILEID : identifiant du fichier utilisé dans la section : /mets:mets/mets:fileSec/mets:fileGrp/mets:file/@ID
+
+
+
+**La StructMap doit refléter la structure complète du volume. Ce n’est pas un encodage de la table des matières.**
+Les volumes comportent souvent des incohérences entre la table des matières et le corps de l'ouvrage (par exemple, les titres des chapitres ou articles diffèrent entre la table des matières et le titre indiqué en début de chapitre/article). Il faut utiliser les titres des documents et des parties disponibles dans le corps du volume, pas dans la table de matières. La table des matières sert bien-sûr à comprendre la structure du volume, mais en cas d’incohérence entre la table des matières et le contenu du volume, c’est l’organisation du contenu du volume qui doit être conservée. Il peut y avoir une part d’interprétation pour faire des choix et décrire correctement cette structure.
+
+
+**Types autorisés dans la StructMap**
+
+_Types de la classe textes  _
+* editorial
+* article
+* compterendu
+* notedelecture
+* chronique
+* actualite
+                
+_Types de la classe fichiers _
+* imageaccroche
+* fichierannexe
+
+_Types de la classe publications_
+* souspartie
+* numero
+
+
 
