@@ -30,11 +30,11 @@ Le seul attribut obligatoire de `<mets:fptr>` est :
 
 
 
-**La StructMap doit refléter la structure complète du volume. Ce n’est pas un encodage de la table des matières.**
+**II. La StructMap doit refléter la structure complète du volume. Ce n’est pas un encodage de la table des matières.**
 Les volumes comportent souvent des incohérences entre la table des matières et le corps de l'ouvrage (par exemple, les titres des chapitres ou articles diffèrent entre la table des matières et le titre indiqué en début de chapitre/article). Il faut utiliser les titres des documents et des parties disponibles dans le corps du volume, pas dans la table de matières. La table des matières sert bien-sûr à comprendre la structure du volume, mais en cas d’incohérence entre la table des matières et le contenu du volume, c’est l’organisation du contenu du volume qui doit être conservée. Il peut y avoir une part d’interprétation pour faire des choix et décrire correctement cette structure.
 
 
-**Types autorisés dans la `<StructMap>`**
+**III. Types autorisés dans la `<StructMap>`**
 
 1. _Types de la classe textes_
 * editorial
@@ -66,7 +66,7 @@ Chaque fichier contenu dans l’archive zip doit être décrit dans cette sectio
 * CHECKSUM : la valeur du checksum MD5 du fichier 
 * CHECKSUMTYPE : 'MD5'
 
-3.Chaque balise `<mets:file>` doit contenir une balise `<mets:FLocat>` pointant vers le fichier. 
+3. Chaque balise `<mets:file>` doit contenir une balise `<mets:FLocat>` pointant vers le fichier. 
 Deux attributs obligatoires :
 * LOCTYPE : URL
 * xlink:href : chemin relatif vers le fichier dans l'archive zip
@@ -113,7 +113,7 @@ Le fichier décrit ici est un PDF nommée “7-24”. L'identifiant de la sectio
 
 ***
 ### `<amdSec>`
-Il faut renseigner une balise amdSec si l’on souhaite indiquer la source utilisée pour l’encodage qui pourra être soit « ocr », soit n’importe quelle autre valeur (indiquera qu’il ne s’agit pas d’OCR). 
+Il faut renseigner une balise `<amdSec>` si l’on souhaite indiquer la source utilisée pour l’encodage. Cette source peut être soit « ocr », soit n’importe quelle autre valeur (qui indique qu’il ne s’agit pas d’OCR). 
 Il faudra ajouter dans le 1er cas :
 
   `<mets:amdSec>`
@@ -156,7 +156,7 @@ Ou dans le 2e cas :
  `</mets:amdSec>`
 
 
-La <dmdSec> de ce volume devra faire référence à l’aide de l’attribut AMDID à l’ID spécifié dans la balise <amdSec>.
+La `<dmdSec>` de ce volume devra faire référence à l’aide de l’attribut AMDID à l’ID spécifié dans la balise `<amdSec>`.
 
 _Exemple :_
 
@@ -165,16 +165,24 @@ _Exemple :_
 
 ***
 ### `<dmdSec>`
+
+**I) Présentation**
+
 Chaque élément `<div>` utilisé dans la `<strucMap>` peut être décrit dans une `<dmdSec>` en MODS ([http://www.loc.gov/standards/mods](http://www.loc.gov/standards/mods)). La balise `<mets:dmdSec>` doit contenir un attribut obligatoire :
 * ID : un identifiant unique correspondant à l'attribut DMDID utilisé dans la <structMap>
 
-Les éléments `<dmdSec>` sont nécessaires pour tous les objets de classe fichiers (“imageaccroche”, "couverture1" et “fichierannexe”-tel que les fac-similés-) et toutes les publications (“numero” et “souspartie”) qui sont présents dans la structMap et auxquels sont associées des métadonnées.
+Les éléments `<dmdSec>` sont nécessaires pour : 
+* tous les objets de classe "fichiers" : soit “imageaccroche”, "couverture1" et “fichierannexe” (tel que les fac-similés) 
+* et toutes les publications : “numero” et “souspartie”
+
+qui sont présents dans `<structMap>` et auxquels sont associées des métadonnées.
+
 En revanche, ils peuvent être omis pour les éléments de la classe textes (types “editorial", "article", "compterendu", "notedelecture", "chronique", "actualite") ou pour les objets sans métadonnées.
 
 Toutes les informations descriptives du numéro doivent être présentées au format MODS dans l'élément METS suivant :
 /mets:mets/mets:dmdSec[@ID="IDNUMERO"]/mets:mdWrap/mets:xmlData
 
-_Exemple_ : _le fac-similé niveau du volume :_
+_Exemple_ : _le fac-similé au niveau du volume :_
 
     `<mets:dmdSec ID="XXXX">`
 
@@ -210,6 +218,8 @@ _Par exemple :_
 
 
 
+
+**II) les éléments du format MODS**
 
 Dans `</mets:dmdSec>`, il faut ainsi placer tous les éléments descriptifs du volume au format MODS. Pour les éléments spécifiques à Books voyez () et pour les éléments spécifiques à Revues.org, voyez (). 
 Vous trouverez ci-dessous les règles des éléments communs aux volumes d'OpenEdition Books et de Revues.org :
@@ -247,6 +257,7 @@ xpath :./mets:xmlData/mods:physicalDescription/mods:note
 
 
 ■ **Indexation**
+
 Les éléments d'indexations doivent être placés dans des balises <mods:subjects>, distingués par un attribut authority 
 * Mots-clés en français :
 xpath : ./mods:subject[@authority="motsclesfr"]/mods:topic
@@ -261,10 +272,10 @@ xpath : ./mods:subject[@authority="motscleses"]/mods:topic
 * Palavras chaves : 
 xpath : ./mods:subject[@authority="motsclespt"]/mods:topic
 
-Les métadonnées des textes ne sont pas nécessaires car elles sont déjà incluses dans les fichiers TEI
+■ **Les métadonnées des unités éditoriales** (article, chapitre, etc.) ne sont pas nécessaires car elles sont déjà incluses dans les fichiers TEI.
 
-Les métadonnées des types “souspartie”, "couverture1" et “imageaccroche” et du fac-similé PDF du volume sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre. Xpath : //mods:titleInfo/mods:title
-Dans certains cas, la balise <mods:note> permettra de renseigner un éventuel texte d’introduction de la sous-partie
+■ **Les métadonnées des types “souspartie”, "couverture1" “imageaccroche”  et "facsimile"** sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.
+Xpath : //mods:titleInfo/mods:title
  
 _Par exemple, pour une image d'accroche, on peut créer une `<dmdSec>` présentant uniquement le titre de l'image :_
 
@@ -288,13 +299,13 @@ _Par exemple, pour une image d'accroche, on peut créer une `<dmdSec>` présenta
 
    `</mets:dmdSec>`
 
-Lorsqu'il est déclaré dans la `<structMap>` de cette manière : 
+Lorsque cette image est déclarée dans la `<structMap>` de cette manière : 
 
   `<mets:structMap>`
 
       `...`
 
-          `<mets:div TYPE="imageaccroche" ORDER="12" LABEL="Image d’accoroche" DMDID="XXX5">`
+          `<mets:div TYPE="imageaccroche" ORDER="12" LABEL="Image d’accroche" DMDID="XXX5">`
 
       `...`
 
