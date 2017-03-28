@@ -104,7 +104,8 @@ Le contenu ce de champ peut contenir du texte brut ou des éléments html simple
 
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
-**Indexation**
+■ **Indexation**
+
 Les éléments d'indexations doivent être placés dans des balises <mods:subjects>, distingués par un attribut authority et parfois xml:lang
 
 * Bisac : xpath : ./mods:subject[@authority="bisac"]/mods:topic
@@ -115,9 +116,9 @@ Les éléments d'indexations doivent être placés dans des balises <mods:subjec
 (Ne peut contenir que les codes OpenEdition définis par OpenEdition)
 * Personnes citées :
 
-► Nom de famille : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="family"]
+  ► Nom de famille : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="family"]
 
-► Prénom : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="given"]
+  ► Prénom : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="given"]
 
 
 
