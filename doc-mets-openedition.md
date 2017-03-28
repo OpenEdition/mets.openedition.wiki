@@ -15,7 +15,7 @@ L’archive zip doit contenir :
 2. Une section est optionnelle : `<amdSec>`
 
 ***
-### Déclaration des schémas mets et mods dans l’élément racine
+### Déclaration des schémas METS et MODS dans l’élément racine
 
   `<mets:mets`
 
