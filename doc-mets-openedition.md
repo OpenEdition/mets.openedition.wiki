@@ -58,7 +58,8 @@ Les volumes comportent souvent des incohérences entre la table des matières et
 
 **III. Types autorisés dans la `<StructMap>`**
 
-1. _Types de la classe textes_
+**A. Pour Revues.org**
+1. _Types de la classe "textes"_
 * editorial
 * article
 * compterendu
@@ -66,13 +67,38 @@ Les volumes comportent souvent des incohérences entre la table des matières et
 * chronique
 * actualite
                 
-2. _Types de la classe fichiers_
+2. _Types de la classe "fichiers"_
+* couverture1
 * imageaccroche
 * fichierannexe
 
-3. _Types de la classe publications_
+3. _Types de la classe "publications"_
 * souspartie
 * numero
+
+**B. Pour OpenEdition Books**
+
+1. _Types de la classe "textes"_
+* avantpropos
+* preface
+* chapitre
+* source
+* postface
+* bibliographie
+* index
+* annexe
+* adressebibliographique
+* pageliminaire
+
+2. _Types de la classe "fichiers"_
+* couverture1
+* couverture4
+* facsimile
+* tdm
+
+3. _Types de la classe "publications"_
+* livre
+* souspartie
 
 
 
