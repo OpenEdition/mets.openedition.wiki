@@ -24,6 +24,7 @@ la langue doit être exprimée selon la norme ISO639-1 (fr, en, de...)
 xpath : ./mods:language[@usage="primary"]/mods:languageTerm
 
 ■ **Licence**
+
 (Habituellement la licence est choisie au niveau du site et s'applique à tous les volumes. Si vous désirez une licence spécifique pour un volume particulier, nous vous remercions de contacter revues@openedition.org.)
 
 xpath : ./mods:accessCondition
