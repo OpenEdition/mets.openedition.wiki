@@ -221,8 +221,8 @@ _Par exemple :_
 
 **II) Les éléments du format MODS**
 
-Dans `</mets:dmdSec>`, il faut ainsi placer tous les éléments descriptifs du volume au format MODS. Pour les éléments spécifiques à Books voyez () et pour les éléments spécifiques à Revues.org, voyez (). 
-Vous trouverez ci-dessous les règles des éléments communs aux volumes d'OpenEdition Books et de Revues.org :
+Dans `</mets:dmdSec>`, il faut ainsi placer tous les éléments descriptifs du volume au format MODS. Pour les éléments uniquement valables pour les livres voyez [la documentation MODS spécifique à OpeneditionBooks](doc-mods-openeditionBooks) et pour les éléments qui ne sont acceptés que sur Revues.org, voyez [la documentation MODS spécifique à Revues.org](doc-mods-revues.org). 
+Vous trouverez ci-dessous les règles concernant les éléments communs aux volumes d'OpenEdition Books et de Revues.org :
 
 ■ **Titre du volume**
 
