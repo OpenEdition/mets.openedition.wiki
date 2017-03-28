@@ -1,6 +1,6 @@
 # La documentation MODS spécifique à Openedition Books
 
-* **Auteurs**
+■ **Auteurs**
 
 * Nom de famille : xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type="family"]
 * Prénom : xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type="given"]
