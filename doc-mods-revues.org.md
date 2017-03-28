@@ -4,7 +4,7 @@
 
 * Nom de famille : xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type="family"]
 * Prénom : xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type="given"]
-* Description : xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:description. Le contenu de ce champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code html dans un CDATA.
+* Description : xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:description. Le contenu de ce champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
 
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
@@ -26,9 +26,11 @@ _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 
 ■ **ISBN HTML** (version en ligne html : ISBN fourni uniquement par OpenEdition)
+
 xpath : ./mods:identifier[@type="htmlisbn"]
 
 ■ **Co-éditeur**
+
 On n'indique pas dans le fichier METS l'éditeur principal du livre car celui-ci est défini à un niveau plus général dans le système d'information.
 On renseigne par contre les éventuels co-éditeurs sous la forme suivante :
 xpath : ./mods:originInfo/mods:publisher
@@ -63,4 +65,46 @@ xpath : ./mods:language[not(@usage)]/mods:languageTerm[@type="code"]
 
 xpath : ./mods:accessCondition
 (Ne peut contenir que les licences retenus par OpenEdition)
+
+■ **Résumé du livre**
+
+xpath : ./mods:abstract[@xml:lang="LANG-ISO639-1"][not(@type="excerpt")]
+où LANG-ISO639-1 correspond à la langue du résumé selon la norme ISO639-1 (fr, en, de...).
+
+Le champ est répétable avec des valeurs de xml:lang différentes si le titre est traduit dans plusieurs langues.
+Le contenu ce de champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+
+_Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
+
+■ **Extrait du livre**
+
+xpath : ./mods:abstract[@type="excerpt"]
+
+L’extrait du livre est utilisé en l’absence de résumé. Le contenu ce de champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+
+_Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
+
+■ **Note de l’éditeur**
+
+xpath : ./mods:note[@type="publisher"]
+
+Le contenu ce de champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+
+
+_Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
+
+
+■ **Introduction de la publication**
+
+xpath : ./mods:note[@xml:lang="LANG-ISO639-1"][not(@type="publisher")]
+où LANG-ISO639-1 correspond à la langue de la note selon la norme ISO639-1 (fr, en, de...).
+
+Le champ est répétable avec des valeurs de xml:lang différentes si le titre est traduit dans plusieurs langues.
+Le contenu ce de champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+
+_Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
+
+
+
+
 
