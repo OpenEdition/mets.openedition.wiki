@@ -221,7 +221,7 @@ _Par exemple :_
 
 **II) Les éléments du format MODS**
 
-Dans `</mets:dmdSec>`, il faut ainsi placer tous les éléments descriptifs du volume au format MODS. Pour les éléments uniquement valables pour les livres voyez [la documentation MODS spécifique à OpeneditionBooks](doc-mods-openeditionBooks) et pour les éléments qui ne sont acceptés que sur Revues.org, voyez [la documentation MODS spécifique à Revues.org](doc-mods-revues.org). 
+Dans `</mets:dmdSec>`, il faut ainsi placer tous les éléments descriptifs du volume au format MODS. Pour les éléments uniquement valables pour les livres voyez [la documentation MODS spécifique à OpeneditionBooks](doc-mods-openedition Books) et pour les éléments qui ne sont acceptés que sur Revues.org, voyez [la documentation MODS spécifique à Revues.org](doc-mods-revues.org). 
 Vous trouverez ci-dessous les règles concernant les éléments communs aux volumes d'OpenEdition Books et de Revues.org :
 
 ■ **Titre du volume**
@@ -277,7 +277,7 @@ xpath : ./mods:subject[@authority="motsclespt"]/mods:topic
 ■ **Les métadonnées des types “souspartie”, "couverture1" “imageaccroche”  et "facsimile"** sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.
 Xpath : //mods:titleInfo/mods:title
  
-_Par exemple, pour une image d'accroche, on peut créer une `<dmdSec>` présentant uniquement le titre de l'image :_
+_Par exemple, sur Revues.org, pour une image d'accroche, on peut créer une `<dmdSec>` présentant uniquement le titre de l'image :_
 
 
 
