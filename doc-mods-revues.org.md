@@ -35,7 +35,8 @@ où LANG-ISO639-1 correspond à la langue du résumé selon la norme ISO639-1 (f
 
 Le champ est répétable avec des valeurs de xml:lang différentes si le titre est traduit dans plusieurs langues.
 Le contenu ce de champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
-Exemple : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
+
+_Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 ■ **Note de la rédaction au sujet de la publication**
 
@@ -43,7 +44,7 @@ xpath : './mets:xmlData/mods:note[@type="publisher"]'
 
 
 ■ **Indexation**
-Les éléments d'indexations doivent être placés dans des balises <mods:subjects>, distingués par un attribut authority :
+Les éléments d'indexations doivent être placés dans des balises `<mods:subjects>`, distingués par un attribut authority :
 
 * Entrée d'index thèmatique :  xpath : ./mods:subject[@authority="theme"]/mods:topic
 * Entrée d'index géographique :  xpath : ./mods:subject[@authority="geographie"]/mods:topic
@@ -52,9 +53,9 @@ Les éléments d'indexations doivent être placés dans des balises <mods:subjec
 
 ■ **Introduction d'une sous-partie**
 
-Dans certains cas, la balise <mods:note> permettra de renseigner un éventuel texte d’introduction d'une sous-partie.
+Dans certains cas, la balise `<mods:note>` permettra de renseigner un éventuel texte d’introduction d'une sous-partie.
  
-■ **Pour le type "imageaccroche"**, on peut créer une <dmdSec> avec seulement le titre :
+■ **Pour le type "imageaccroche"**, on peut créer une `<dmdSec>` avec seulement le titre :
 
   `<mets:dmdSec ID="XXX5">`
 
@@ -74,7 +75,7 @@ Dans certains cas, la balise <mods:note> permettra de renseigner un éventuel te
 
   `</mets:dmdSec>`
 
-Lorsqu'il est déclaré dans la structMap de cette manière :
+Lorsqu'il est déclaré dans la `<structMap>` de cette manière :
 
   `<mets:structMap>`
 
