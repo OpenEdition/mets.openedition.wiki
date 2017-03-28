@@ -16,10 +16,11 @@ L’archive zip doit contenir :
 
 ***
 ### Déclaration des schémas METS et MODS dans l’élément racine
+`<?xml version="1.0" encoding="utf-8"?>`
 
-  `<mets:mets`
+ `<mets:mets`
 
-     xmlns:mets="http://www.loc.gov/METS/"
+     xmlns:mets="http://www.loc.gov/METS/)"
 
      xmlns:xlink="http://www.w3.org/1999/xlink"
  
