@@ -5,6 +5,8 @@ L’archive zip doit contenir :
 * à la racine de l’archive, **1 répertoire files** contenant les illustrations utilisées dans les chapitres + l’image de couverture de l’ouvrage
 * à la racine de l’archive, **1 répertoire sources** contenant les fichiers de chaque chapitre au format xml/tei et pdf (pdf basse définition en cas de numérisation, pdf fourni sinon)
 
+
+
 ## Description du fichier METS décrivant l’ouvrage
 1. Trois sections sont obligatoires :
 * `<structMap>`,
@@ -13,6 +15,26 @@ L’archive zip doit contenir :
 2. Une section est optionnelle : `<amdSec>`
 
 ***
+### Déclaration des schémas mets et mods dans l’élément racine
+
+  `<mets:mets`
+
+     xmlns:mets="http://www.loc.gov/METS/"
+
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+ 
+     xmlns:marcrel="http://www.loc.gov/loc.terms/relators"
+
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+
+     xmlns:mods="http://www.loc.gov/mods/v3"
+
+     xsi:schemaLocation="http://www.loc.gov/METS/  http://lodel.org/ns/mets/mets.openedition.1.1/mets.openedition.1.1.xsd http://www.loc.gov/mods/v3 http://lodel.org/ns/mods/mods.openedition.1.1/mods.openedition.1.1.xsd"
+
+ `>`
+
+***
+
 
 ### `<structMap>`
 La `<structMap>` décrit l'arborescence du volume.
