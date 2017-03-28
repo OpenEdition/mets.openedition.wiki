@@ -1,124 +1,85 @@
-# La documentation MODS spécifique à Openedition Books
+# La documentation MODS spécifique à Revues.org
 
-* **Auteurs**
+■ **ISBN**
 
-* Nom de famille : xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type="family"]
-* Prénom : xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type="given"]
-* Description : xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:description. Le contenu de ce champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+xpath : ./mods:identifier[@type="isbn"]
 
-_Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
-
-
-
-■ **Editeur scientifique**
-
-* Nom de famille : xpath : ./mods:name[mods:role/mods:roleTerm/text()="editor"]/mods:namePart[@type="family"]
-* Prénom : xpath : ./mods:name[mods:role/mods:roleTerm/text()="editor"]/mods:namePart[@type="given"]
-* Description : xpath : ./mods:name[mods:role/mods:roleTerm/text()="editor"]/mods:description
-
-
-
-■ **Traducteur**
-
-* Nom de famille : xpath : ./mods:name[mods:role/mods:roleTerm/text()="translator"]/mods:namePart[@type="family"]
-* Prénom : xpath : ./mods:name[mods:role/mods:roleTerm/text()="translator"]/mods:namePart[@type="given"]
-* Description : xpath : ./mods:name[mods:role/mods:roleTerm/text()="translator"]/mods:description
-
-
-■ **ISBN HTML** (version en ligne html : ISBN fourni uniquement par OpenEdition)
-
-xpath : ./mods:identifier[@type="htmlisbn"]
-
-■ **Co-éditeur**
-
-On n'indique pas dans le fichier METS l'éditeur principal du livre car celui-ci est défini à un niveau plus général dans le système d'information.
-On renseigne par contre les éventuels co-éditeurs sous la forme suivante :
-xpath : ./mods:originInfo/mods:publisher
-
-■ **Année d'édition**
+■ **Date de publication électronique**
 
 xpath : ./mods:originInfo/mods:dateIssued[@encoding="w3cdtf"]
+Sous la forme YYYY-MM-DD
 
-■ **Lieu d'édition**
+■ **Date de publication papier**
 
-xpath : ./mods:originInfo/mods:place/mods:placeTerm
+xpath : ./mods:originInfo/mods:dateOther[@encoding="w3cdtf"]
+Sous la forme YYYY-MM-DD
 
-■ **Numéro du livre dans la collection**
+■ **Numéro du volume dans la revue**
 
-xpath : ./mods:part/mods:detail/mods:number
+xpath : ./mods:identifier[@type="issue number"]
 
-■**Pagination**
+■ **Langue du volume**
 
- xpath : ./mods:physicalDescription/mods:extent
-
-■**Langue principale du livre**
-
- la langue doit être exprimée selon la norme ISO639-1 (fr, en, de...)
-xpath : ./mods:language[@usage="primary"]/mods:languageTerm[@type="code"]
-
-■ **Langue secondaire du livre**
-
-La langue doit être exprimée selon la norme ISO639-1 (fr, en, de...)
-xpath : ./mods:language[not(@usage)]/mods:languageTerm[@type="code"]
+la langue doit être exprimée selon la norme ISO639-1 (fr, en, de...)
+xpath : ./mods:language[@usage="primary"]/mods:languageTerm
 
 ■ **Licence**
+(Habituellement la licence est choisie au niveau du site et s'applique à tous les volumes. Si vous désirez une licence spécifique pour un volume particulier, nous vous remercions de contacter revues@openedition.org.)
 
 xpath : ./mods:accessCondition
-(Ne peut contenir que les licences retenus par OpenEdition)
 
-■ **Résumé du livre**
+■ **Introduction du volume (4e de couverture)**
 
-xpath : ./mods:abstract[@xml:lang="LANG-ISO639-1"][not(@type="excerpt")]
+xpath : './mets:xmlData/mods:note[not(@type="publisher")]'[@xml:lang="LANG-ISO639-1"]
 où LANG-ISO639-1 correspond à la langue du résumé selon la norme ISO639-1 (fr, en, de...).
 
 Le champ est répétable avec des valeurs de xml:lang différentes si le titre est traduit dans plusieurs langues.
 Le contenu ce de champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+Exemple : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
-_Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
+■ **Note de la rédaction au sujet de la publication**
 
-■ **Extrait du livre**
+xpath : './mets:xmlData/mods:note[@type="publisher"]'
 
-xpath : ./mods:abstract[@type="excerpt"]
-
-L’extrait du livre est utilisé en l’absence de résumé. Le contenu ce de champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
-
-_Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
-
-■ **Note de l’éditeur**
-
-xpath : ./mods:note[@type="publisher"]
-
-Le contenu ce de champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
-
-
-_Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
-
-
-■ **Introduction de la publication**
-
-xpath : ./mods:note[@xml:lang="LANG-ISO639-1"][not(@type="publisher")]
-où LANG-ISO639-1 correspond à la langue de la note selon la norme ISO639-1 (fr, en, de...).
-
-Le champ est répétable avec des valeurs de xml:lang différentes si le titre est traduit dans plusieurs langues.
-Le contenu ce de champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
-
-_Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 ■ **Indexation**
+Les éléments d'indexations doivent être placés dans des balises <mods:subjects>, distingués par un attribut authority :
 
-Les éléments d'indexations doivent être placés dans des balises <mods:subjects>, distingués par un attribut authority et parfois xml:lang
-
-* Bisac : xpath : ./mods:subject[@authority="bisac"]/mods:topic
-(Ne peut contenir que les codes Bisac retenus par OpenEdition)
-* ISI : xpath : ./mods:subject[@authority="isi"]/mods:topic
-(Ne peut contenir que les éléments ISI retenus par OpenEdition)
-* Openedition : xpath : ./mods:subject[@authority="openedition"]/mods:topic
-(Ne peut contenir que les codes OpenEdition définis par OpenEdition)
-* Personnes citées :
-
-  ► Nom de famille : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="family"]
-
-  ► Prénom : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="given"]
+* Entrée d'index thèmatique :  xpath : ./mods:subject[@authority="theme"]/mods:topic
+* Entrée d'index géographique :  xpath : ./mods:subject[@authority="geographie"]/mods:topic
+* Entrée d'index chronologique  : xpath : ./mods:subject[@authority="chrono"]/mods:topic
 
 
+■ **Introduction d'une sous-partie**
 
+Dans certains cas, la balise <mods:note> permettra de renseigner un éventuel texte d’introduction d'une sous-partie.
+ 
+■ **Pour le type "imageaccroche"**, on peut créer une <dmdSec> avec seulement le titre :
+
+  `<mets:dmdSec ID="XXX5">`
+
+    `<mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">`
+
+      `<mets:xmlData>`
+
+        `<mods:titleInfo>`
+
+          `<mods:title>Image d'accroche</mods:title>`
+
+        `</mods:titleInfo>`
+
+      `</mets:xmlData>`
+
+    `</mets:mdWrap>`
+
+  `</mets:dmdSec>`
+
+Lorsqu'il est déclaré dans la structMap de cette manière :
+
+  `<mets:structMap>`
+
+      `...`
+
+      `<mets:div TYPE="imageaccroche" ORDER="12" LABEL="Image d’accoroche" DMDID="XXX5">`
+
+  
