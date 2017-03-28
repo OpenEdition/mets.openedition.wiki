@@ -156,19 +156,19 @@ Lorsqu'est déclaré dans la structMap un élément de TYPE couverture1 :
 
 `<mets:dmdSec ID="XXX2">`
 
-   <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
+   `<mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">`
 
-     <mets:xmlData>
+     `<mets:xmlData>`
 
-       <mods:titleInfo>
+       `<mods:titleInfo>`
 
-         <mods:title>Quatrième de couverture</mods:title>
+         `<mods:title>Quatrième de couverture</mods:title>`
 
-       </mods:titleInfo>
+       `</mods:titleInfo>`
 
-     </mets:xmlData>
+     `</mets:xmlData>`
 
-   </mets:mdWrap>`
+   `</mets:mdWrap>`
 
  `</mets:dmdSec>`
 
