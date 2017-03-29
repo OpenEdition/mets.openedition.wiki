@@ -295,10 +295,8 @@ où LANG-ISO639-1 correspond à la langue du titre traduit selon la norme ISO639
 * Nom de famille :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="family"]
 * Prénom :  
-
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="given"]
 * Description :  
-
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:description
 Le contenu ce de champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code html dans un CDATA.
 _Exemple_ : `<![CDATA[ <p>Lorem <em>Ipsum</em></p> ]]>`
@@ -307,7 +305,6 @@ _Exemple_ : `<![CDATA[ <p>Lorem <em>Ipsum</em></p> ]]>`
 ■ **Description physique de l’ouvrage (inusité)**
 
 Contient la description physique de l’édition papier. 
-
 xpath : ./mets:xmlData/mods:physicalDescription/mods:note
 
 
@@ -315,22 +312,16 @@ xpath : ./mets:xmlData/mods:physicalDescription/mods:note
 
 Les éléments d'indexations doivent être placés dans des balises <mods:subjects>, distingués par un attribut authority 
 * Mots-clés en français :  
-
 xpath : ./mods:subject[@authority="motsclesfr"]/mods:topic
 * Keywords :  
-
 xpath : ./mods:subject[@authority="motsclesen"]/mods:topic
 * Parole chiave :  
-
 xpath : ./mods:subject[@authority="motsclesit"]/mods:topic
 * Schlagwortindex :  
-
 xpath : ./mods:subject[@authority="motsclesde"]/mods:topic
 * Palabras claves :  
-
 xpath : ./mods:subject[@authority="motscleses"]/mods:topic
 * Palavras chaves :  
- 
 xpath : ./mods:subject[@authority="motsclespt"]/mods:topic
 
 ■ **Les métadonnées des unités éditoriales** (article, chapitre, etc.) ne sont pas nécessaires car elles sont déjà incluses dans les fichiers TEI.
