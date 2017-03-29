@@ -43,7 +43,7 @@ xpath : ./mods:identifier[@type="htmlisbn"]
 ■ **Co-éditeur**
 
 On n'indique pas dans le fichier METS l'éditeur principal du livre car celui-ci est défini à un niveau plus général dans le système d'information.
-On renseigne par contre les éventuels co-éditeurs sous la forme suivante :
+On renseigne par contre les éventuels co-éditeurs sous la forme suivante :  
 xpath : ./mods:originInfo/mods:publisher
 
 ■ **Année d'édition**
@@ -58,11 +58,11 @@ xpath : ./mods:originInfo/mods:place/mods:placeTerm
 
 xpath : ./mods:part/mods:detail/mods:number
 
-■**Pagination**
+■ **Pagination**
 
  xpath : ./mods:physicalDescription/mods:extent
 
-■**Langue principale du livre**
+■ **Langue principale du livre**
 
  la langue doit être exprimée selon la norme ISO639-1 (fr, en, de...)
 xpath : ./mods:language[@usage="primary"]/mods:languageTerm[@type="code"]
