@@ -43,7 +43,7 @@ La `<structMap>` décrit l'arborescence du volume.
 **I. Les balises `<mets:div>` doivent s’imbriquer pour décrire l’arborescence volume/sous-parties/textes.**
 1. Pour chaque balise `<mets:div>`, les attributs obligatoires sont :
 * TYPE  : voir la liste des types autorisés ci-dessous (le schema XML METS restreint l’utilisation des types possibles)
-* ORDER : numéro d'ordre qui doit représenter l'ordre d'apparition de l'élément dans son parent (numéro ou sous-partie)
+* ORDER : numéro d'ordre qui doit représenter l'ordre d'apparition de l'élément dans son parent (volume ou sous-partie)
 2. Pour chaque balise `<mets:div>` les attributs facultatifs sont :
 * DMDID : doit être égal à l’identifiant de la `<dmdSec>` décrivant cet élément : /mets:mets/mets:dmdSec/@ID (s’il n’y a pas d’élément <dmdSec> relatif à un élément `<div>`, il ne faut pas indiquer cet attribut)
 * LABEL : titre du document (facultatif mais très utile pour faciliter la lecture de la `<structMap>` et repérer les erreurs)
