@@ -294,9 +294,11 @@ où LANG-ISO639-1 correspond à la langue du titre traduit selon la norme ISO639
 
 * Nom de famille :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="family"]
-* Prénom : 
+* Prénom :  
+
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="given"]
-* Description : 
+* Description :  
+
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:description
 Le contenu ce de champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code html dans un CDATA.
 _Exemple_ : `<![CDATA[ <p>Lorem <em>Ipsum</em></p> ]]>`
