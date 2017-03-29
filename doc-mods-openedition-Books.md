@@ -7,31 +7,32 @@ xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type
 * Prénom :   
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type="given"]
 * Description :   
-xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:description. 
-Le contenu de ce champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:description.  
+Le contenu de ce champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`).     
 
+Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 
 
 ■ **Editeur scientifique**
 
-* Nom de famille : 
+* Nom de famille :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="editor"]/mods:namePart[@type="family"]
-* Prénom : 
+* Prénom :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="editor"]/mods:namePart[@type="given"]
-* Description : 
+* Description :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="editor"]/mods:description
 
 
 
 ■ **Traducteur**
 
-* Nom de famille : 
+* Nom de famille :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="translator"]/mods:namePart[@type="family"]
-* Prénom : 
+* Prénom :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="translator"]/mods:namePart[@type="given"]
-* Description : 
+* Description :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="translator"]/mods:description
 
 
