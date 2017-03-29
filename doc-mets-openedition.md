@@ -292,17 +292,21 @@ où LANG-ISO639-1 correspond à la langue du titre traduit selon la norme ISO639
 
 ■ **Directeur(s) de la publication**
 
-* Nom de famille :  xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="family"]
-* Prénom : xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="given"]
-* Description : xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:description
+* Nom de famille :  
+xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="family"]
+* Prénom : 
+xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="given"]
+* Description : 
+xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:description
 Le contenu ce de champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code html dans un CDATA.
-_Exemple_ : <![CDATA[ `<p>`Lorem <em>Ipsum</em>`</p>` ]]>
+_Exemple_ : `<![CDATA[ <p>Lorem <em>Ipsum</em></p> ]]>`
 
 
 ■ **Description physique de l’ouvrage (inusité)**
 
-Contient la description physique de l’édition papier.
-xpath :./mets:xmlData/mods:physicalDescription/mods:note
+Contient la description physique de l’édition papier. 
+
+xpath : ./mets:xmlData/mods:physicalDescription/mods:note
 
 
 ■ **Indexation**
