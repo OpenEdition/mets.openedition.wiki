@@ -218,7 +218,7 @@ _Exemple :_
 **I) Présentation**
 
 Chaque élément `<div>` utilisé dans la `<strucMap>` peut être décrit dans une `<dmdSec>` en MODS ([http://www.loc.gov/standards/mods](http://www.loc.gov/standards/mods)). La balise `<mets:dmdSec>` doit contenir un attribut obligatoire :
-* ID : un identifiant unique correspondant à l'attribut DMDID utilisé dans la <structMap>
+* ID : un identifiant unique correspondant à l'attribut DMDID utilisé dans la `<structMap>`
 
 Les éléments `<dmdSec>` sont nécessaires pour : 
 * tous les objets de classe "fichiers" : soit “imageaccroche”, "couverture1" et “fichierannexe” (tel que les fac-similés) 
