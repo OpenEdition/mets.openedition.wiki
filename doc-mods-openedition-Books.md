@@ -106,7 +106,7 @@ Le contenu ce de champ peut contenir du texte brut ou des éléments html simple
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 
-■ **Introduction de la publication**
+■ **Introduction de la publication** (le champ ne s'affiche pas dans la maquette)
 
 xpath : ./mods:note[@xml:lang="LANG-ISO639-1"][not(@type="publisher")]
 où LANG-ISO639-1 correspond à la langue de la note selon la norme ISO639-1 (fr, en, de...).
