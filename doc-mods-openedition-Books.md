@@ -76,7 +76,7 @@ xpath : ./mods:language[not(@usage)]/mods:languageTerm[@type="code"]
 ■ **Licence**
 
 xpath : ./mods:accessCondition
-(Ne peut contenir que les licences retenus par OpenEdition)
+(Ne peut contenir que les licences retenues par OpenEdition)
 
 ■ **Résumé du livre**
 
