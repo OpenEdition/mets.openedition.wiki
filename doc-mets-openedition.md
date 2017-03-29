@@ -47,7 +47,7 @@ La `<structMap>` décrit l'arborescence du volume.
 2. Pour chaque balise `<mets:div>` les attributs facultatifs sont :
 * DMDID : doit être égal à l’identifiant de la `<dmdSec>` décrivant cet élément : /mets:mets/mets:dmdSec/@ID (s’il n’y a pas d’élément <dmdSec> relatif à un élément `<div>`, il ne faut pas indiquer cet attribut)
 * LABEL : titre du document (facultatif mais très utile pour faciliter la lecture de la `<structMap>` et repérer les erreurs)
-3. Les différentes versions des documents (xml, pdf) doivent être décrits dans la `<structMap>` avec la balise `<mets:fptr>`.
+3. Les différentes versions des documents (xml, pdf, .doc) doivent être décrits dans la `<structMap>` avec la balise `<mets:fptr>`.
 Le seul attribut obligatoire de `<mets:fptr>` est :
 * FILEID : identifiant du fichier utilisé dans la section : /mets:mets/mets:fileSec/mets:fileGrp/mets:file/@ID
 
