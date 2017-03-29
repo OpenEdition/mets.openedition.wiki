@@ -3,7 +3,7 @@
 L’archive zip doit contenir :
 * à la racine de l’archive,** 1 fichier METS **nommé : **MANIFEST.xml**
 * à la racine de l’archive, **1 répertoire files** contenant les illustrations utilisées dans les chapitres + l’image de couverture de l’ouvrage
-* à la racine de l’archive, **1 répertoire sources** contenant les fichiers de chaque chapitre au format xml/tei, .doc le cas échéant, et pdf (pdf basse définition en cas de numérisation, pdf éditeur en mode texte fourni sinon). Le répertoire contient également le pdf complet du volume. 
+* à la racine de l’archive, **1 répertoire sources** contenant les fichiers de chaque chapitre au format xml/tei, word le cas échéant, et pdf (pdf basse définition en cas de numérisation, pdf éditeur en mode texte fourni sinon). Le répertoire contient également le pdf complet du volume. 
 
 
 
@@ -54,7 +54,7 @@ Le seul attribut obligatoire de `<mets:fptr>` est :
 
 
 **II. La StructMap doit refléter la structure complète du volume. Ce n’est pas un encodage de la table des matières.**
-Les volumes comportent souvent des incohérences entre la table des matières et le corps de l'ouvrage (par exemple, les titres des chapitres ou articles diffèrent entre la table des matières et le titre indiqué en début de chapitre/article). Il faut utiliser les titres des documents et des parties disponibles dans le corps du volume, pas dans la table de matières. La table des matières sert bien-sûr à comprendre la structure du volume, mais en cas d’incohérence entre la table des matières et le contenu du volume, c’est l’organisation du contenu du volume qui doit être conservée. Il peut y avoir une part d’interprétation pour faire des choix et décrire correctement cette structure.
+Les volumes comportent souvent des incohérences entre la table des matières et le corps de l'ouvrage (par exemple, les titres des chapitres ou articles diffèrent entre la table des matières et le titre indiqué en début de chapitre/article). Il faut utiliser les titres des documents et des parties disponibles dans le corps du volume, non dans la table de matières. La table des matières sert bien sûr à comprendre la structure du volume, mais en cas d’incohérence entre la table des matières et le contenu du volume, c’est l’organisation du contenu du volume qui doit être conservée. Il peut y avoir une part d’interprétation pour faire des choix et décrire correctement cette structure.
 
 
 **III. Types autorisés dans la `<StructMap>`**
