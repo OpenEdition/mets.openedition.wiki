@@ -304,7 +304,7 @@ _Exemple_ : `<![CDATA[ <p>Lorem <em>Ipsum</em></p> ]]>`
 
 ■ **Description physique de l’ouvrage (inusité)**
 
-Contient la description physique de l’édition papier. 
+Contient la description physique de l’édition papier.  
 xpath : ./mets:xmlData/mods:physicalDescription/mods:note
 
 
@@ -326,7 +326,7 @@ xpath : ./mods:subject[@authority="motsclespt"]/mods:topic
 
 ■ **Les métadonnées des unités éditoriales** (article, chapitre, etc.) ne sont pas nécessaires car elles sont déjà incluses dans les fichiers TEI.
 
-■ **Les métadonnées des types “souspartie”, "couverture1" “imageaccroche”  et "facsimile"** sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.
+■ **Les métadonnées des types “souspartie”, "couverture1" "couverture4" "tdm" “imageaccroche” "facsimile" “fichierannexe”** sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.  
 Xpath : //mods:titleInfo/mods:title
  
 _Par exemple, sur Revues.org, pour une image d'accroche, on peut créer une `<dmdSec>` présentant uniquement le titre de l'image :_
