@@ -273,24 +273,24 @@ _Par exemple :_
 Dans `</mets:dmdSec>`, il faut ainsi placer tous les éléments descriptifs du volume au format MODS. Pour les éléments uniquement valables pour les livres, veuillez consulter [la documentation MODS spécifique à Openedition Books](doc-mods-openedition-Books). Pour les éléments qui ne sont acceptés que sur Revues.org, veuillez consulter [la documentation MODS spécifique à Revues.org](doc-mods-revues.org). 
 Vous trouverez ci-dessous les règles concernant les éléments communs aux volumes d'OpenEdition Books et de Revues.org :
 
-■ **Titre du volume**
+■ **Titre du volume**  
 
 xpath : ./mods:titleInfo[not(@type)]/mods:title
 
 
-■ **Sous-titre du volume**
+■ **Sous-titre du volume**  
 
 xpath : ./mods:titleInfo/mods:subTitle
 
 
 
-■ **Titre(s) traduit(s) du volume**
+■ **Titre(s) traduit(s) du volume**  
 
 xpath : ./mods:titleInfo[@type="translated"]/mods:title[@xml:lang="LANG-ISO639-1"]
 où LANG-ISO639-1 correspond à la langue du titre traduit selon la norme ISO639-1 (fr, en, de...). L’élément <mods:title> est répétable avec des valeurs de xml:lang différentes si le titre est traduit dans plusieurs langues.
 
 
-■ **Directeur(s) de la publication**
+■ **Directeur(s) de la publication**  
 
 * Nom de famille :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="family"]
