@@ -11,6 +11,7 @@ xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:description.
 Le contenu de ce champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`).     
 
 Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 
@@ -64,12 +65,12 @@ xpath : ./mods:part/mods:detail/mods:number
 
 ■ **Langue principale du livre**
 
- la langue doit être exprimée selon la norme ISO639-1 (fr, en, de...)
+ la langue doit être exprimée selon la norme ISO639-1 (fr, en, de...)  
 xpath : ./mods:language[@usage="primary"]/mods:languageTerm[@type="code"]
 
 ■ **Langue secondaire du livre**
 
-La langue doit être exprimée selon la norme ISO639-1 (fr, en, de...)
+La langue doit être exprimée selon la norme ISO639-1 (fr, en, de...)  
 xpath : ./mods:language[not(@usage)]/mods:languageTerm[@type="code"]
 
 ■ **Licence**
