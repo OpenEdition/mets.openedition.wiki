@@ -312,17 +312,23 @@ xpath : ./mets:xmlData/mods:physicalDescription/mods:note
 ■ **Indexation**
 
 Les éléments d'indexations doivent être placés dans des balises <mods:subjects>, distingués par un attribut authority 
-* Mots-clés en français :
+* Mots-clés en français :  
+
 xpath : ./mods:subject[@authority="motsclesfr"]/mods:topic
-* Keywords : 
+* Keywords :  
+
 xpath : ./mods:subject[@authority="motsclesen"]/mods:topic
-* Parole chiave : 
+* Parole chiave :  
+
 xpath : ./mods:subject[@authority="motsclesit"]/mods:topic
-* Schlagwortindex : 
+* Schlagwortindex :  
+
 xpath : ./mods:subject[@authority="motsclesde"]/mods:topic
-* Palabras claves : 
+* Palabras claves :  
+
 xpath : ./mods:subject[@authority="motscleses"]/mods:topic
-* Palavras chaves : 
+* Palavras chaves :  
+ 
 xpath : ./mods:subject[@authority="motsclespt"]/mods:topic
 
 ■ **Les métadonnées des unités éditoriales** (article, chapitre, etc.) ne sont pas nécessaires car elles sont déjà incluses dans les fichiers TEI.
