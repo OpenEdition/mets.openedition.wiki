@@ -117,7 +117,7 @@ _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 ■ **Indexation**
 
-Les éléments d'indexations doivent être placés dans des balises <mods:subjects>, distingués par un attribut authority et parfois xml:lang
+Les éléments d'indexations doivent être placés dans des balises <mods:subjects>, distingués par un attribut authority 
 
 * Bisac : xpath : ./mods:subject[@authority="bisac"]/mods:topic
 (Ne peut contenir que les codes Bisac retenus par OpenEdition)
