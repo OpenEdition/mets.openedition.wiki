@@ -3,7 +3,7 @@
 L’archive zip doit contenir :
 * à la racine de l’archive,** 1 fichier METS **nommé : **MANIFEST.xml**
 * à la racine de l’archive, **1 répertoire files** contenant les illustrations utilisées dans les chapitres + l’image de couverture de l’ouvrage
-* à la racine de l’archive, **1 répertoire sources** contenant les fichiers de chaque chapitre au format xml/tei, .doc le cas échéant, et pdf (pdf basse définition en cas de numérisation, pdf éditeur fourni sinon). Le répertoire contient également le pdf complet du volume. 
+* à la racine de l’archive, **1 répertoire sources** contenant les fichiers de chaque chapitre au format xml/tei, .doc le cas échéant, et pdf (pdf basse définition en cas de numérisation, pdf éditeur en mode texte fourni sinon). Le répertoire contient également le pdf complet du volume. 
 
 
 
