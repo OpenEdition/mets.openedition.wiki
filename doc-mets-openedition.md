@@ -312,7 +312,7 @@ xpath : ./mets:xmlData/mods:physicalDescription/mods:note
 
 ■ **Indexation**
 
-Les éléments d'indexations doivent être placés dans des balises <mods:subjects>, distingués par un attribut authority 
+Les éléments d'indexations doivent être placés dans des balises <mods:subjects>, distingués par un attribut authority et parfois xml:lang 
 * Mots-clés en français :  
 xpath : ./mods:subject[@authority="motsclesfr"]/mods:topic
 * Keywords :  
