@@ -329,7 +329,7 @@ xpath : ./mods:subject[@authority="motsclespt"]/mods:topic
 ■ **Les métadonnées des types “souspartie”, "couverture1" "couverture4" "tdm" “imageaccroche” "facsimile" “fichierannexe”** sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.  
 Xpath : //mods:titleInfo/mods:title
  
-_Par exemple, sur Revues.org, pour une image d'accroche, on peut créer une `<dmdSec>` présentant uniquement le titre de l'image :_
+_Par exemple, sur Revues.org, pour une image d'accroche, on peut créer une `<dmdSec>` présentant uniquement le titre de l'image et qui sera identique dans tout MANIFEST.xml :_
 
 
 
@@ -351,7 +351,7 @@ _Par exemple, sur Revues.org, pour une image d'accroche, on peut créer une `<dm
 
    `</mets:dmdSec>`
 
-Lorsque cette image est déclarée dans la `<structMap>` de cette manière : 
+Lorsque cette image est déclarée dans la `<structMap>`, en y faisant référence via l'attribut DMDID des éléments `<div>` correspondants : 
 
   `<mets:structMap>`
 
