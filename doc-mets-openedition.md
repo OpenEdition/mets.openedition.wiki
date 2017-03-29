@@ -351,7 +351,7 @@ _Par exemple, sur Revues.org, pour une image d'accroche, on peut créer une `<dm
 
    `</mets:dmdSec>`
 
-Lorsque cette image est déclarée dans la `<structMap>`, en y faisant référence via l'attribut DMDID des éléments `<div>` correspondants : 
+Lorsque cette image est déclarée dans la `<structMap>`, en y faisant référence via l'attribut DMDID de l'élément `<div>` correspondant : 
 
   `<mets:structMap>`
 
