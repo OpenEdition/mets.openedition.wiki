@@ -221,14 +221,14 @@ Chaque élément `<div>` utilisé dans la `<strucMap>` peut être décrit dans u
 * ID : un identifiant unique correspondant à l'attribut DMDID utilisé dans la `<structMap>`
 
 Les éléments `<dmdSec>` sont nécessaires pour : 
-* tous les objets de classe "fichiers" : soit “imageaccroche”, "couverture1" et “fichierannexe” (tel que les fac-similés) 
-* et toutes les publications : “numero” et “souspartie”
+* tous les objets de classe "fichiers" : “imageaccroche”, "couverture1" et “fichierannexe” (tel que les fac-similés) pour Revues.org / "couverture1", "couverture4", "facsimile", "tdm" pour OpenEdition Books
+* et toutes les publications : “numero” et “souspartie” pour Revues.org / "livre" et "souspartie" pour OpenEdition Books
 
 qui sont présents dans `<structMap>` et auxquels sont associées des métadonnées.
 
-En revanche, ils peuvent être omis pour les éléments de la classe textes (types “editorial", "article", "compterendu", "notedelecture", "chronique", "actualite") ou pour les objets sans métadonnées.
+En revanche, ils peuvent être omis pour les éléments de la classe textes (types “editorial", "article", "compterendu", "notedelecture", "chronique", "actualite" pour Revues.org / "chapitre", "preface"... pour OpenEdition Books) ou pour les objets sans métadonnées.
 
-Toutes les informations descriptives du numéro doivent être présentées au format MODS dans l'élément METS suivant :
+Toutes les informations descriptives du volume doivent être présentées au format MODS dans l'élément METS suivant :
 /mets:mets/mets:dmdSec[@ID="IDNUMERO"]/mets:mdWrap/mets:xmlData
 
 _Exemple_ : _le fac-similé au niveau du volume :_
