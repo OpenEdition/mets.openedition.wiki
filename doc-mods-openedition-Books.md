@@ -130,7 +130,7 @@ Les éléments d'indexation doivent être placés dans des balises `<mods:subjec
   ► Prénom : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="given"]
 
 
-■ **Pour les 4 types : couverture1, couverture4, tdm, facsimile**
+■ **Pour les 4 types "couverture1", "couverture4", "tdm", "facsimile" :**
 
 Il faut créer une `<dmdSec>` toujours identique et définie par le type de document (cf ci-dessous) et y faire référence via l'attribut DMDID des éléments `<div>` correspondants.
 
