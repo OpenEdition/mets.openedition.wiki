@@ -34,7 +34,9 @@ xpath : ./mods:name[mods:role/mods:roleTerm/text()="translator"]/mods:namePart[@
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="translator"]/mods:description
 
 
-■ **ISBN HTML** (version en ligne HTML : ISBN fourni uniquement par OpenEdition)
+■ **ISBN HTML**
+
+_(Version en ligne HTML : ce code est fourni uniquement par OpenEdition)_
 
 xpath : ./mods:identifier[@type="htmlisbn"]
 
