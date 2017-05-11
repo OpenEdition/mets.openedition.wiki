@@ -130,19 +130,19 @@ _Exemple : fac-similé d’un document :_
 
     `<mets:fileSec>`
           
-        `<mets:fileGrp ID="pdf_files">`
+        <mets:fileGrp ID="pdf_files">
 
-            `<mets:file ID="ID7-24-pdf1" MIMETYPE="application/pdf" GROUPID="7_24" CHECKSUM="0780cf4909d721838276a2e812859cf9" CHECKSUMTYPE="MD5">`
+            <mets:file ID="ID7-24-pdf1" MIMETYPE="application/pdf" GROUPID="7_24" CHECKSUM="0780cf4909d721838276a2e812859cf9" CHECKSUMTYPE="MD5">
 
-               `<mets:FLocat LOCTYPE="URL" xlink:href="sources/7-24.pdf"/>`
+               <mets:FLocat LOCTYPE="URL" xlink:href="sources/7-24.pdf"/>
 
-            `</mets:file>`
+            </mets:file>
 
-        `</mets:fileGrp>`
+        </mets:fileGrp>
 
     `</mets:fileSec>`
 
-Le fichier décrit ici est un PDF nommé “7-24”. L'identifiant de la section `<fileSec>` de ce PDF (soit "ID7-24-pdf1")  est également présent dans `<structmap>`:
+Le fichier décrit ici est un PDF nommé “7-24”. L'identifiant de la section `<fileSec>` de ce PDF (soit "ID7-24-pdf1")  est également présent dans `<structMap>`:
 
 
     `<mets:structMap>`
