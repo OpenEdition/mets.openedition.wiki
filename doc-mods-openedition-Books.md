@@ -134,7 +134,7 @@ Les éléments d'indexation doivent être placés dans des balises `<mods:subjec
 
 Il faut créer une `<dmdSec>` toujours identique et définie par le type de document (cf ci-dessous) et y faire référence via l'attribut DMDID des éléments `<div>` correspondants.
 
-* Couverture :
+♦ **Couverture :**
 
     <mets:dmdSec ID="XXX1">
 
@@ -162,7 +162,7 @@ Lorsqu'est déclaré dans la structMap un élément de TYPE couverture1 :
 
        <mets:div TYPE="couverture1" ORDER="12" LABEL="image de couverture" DMDID="XXX1">
 
-* Quatrième de couverture :
+♦ **Quatrième de couverture :**
 
     <mets:dmdSec ID="XXX2">
 
@@ -190,7 +190,7 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE couverture4 :
 
          <mets:div TYPE="couverture4" ORDER="12" LABEL="Quatrième de couverture" DMDID="XXX2">
 
-Fac-similé
+♦ **Fac-similé :**
 
     <mets:dmdSec ID="XXX3">
 
@@ -218,7 +218,7 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE facsimile :
 
          <mets:div TYPE="facsimile" ORDER="12" LABEL="fac_similé" DMDID="XXX3">
 
-* **Table des matières**
+♦ **Table des matières :**
 
     <mets:dmdSec ID="XXX4">
 
