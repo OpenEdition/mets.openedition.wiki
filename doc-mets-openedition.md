@@ -12,7 +12,7 @@ L’archive zip doit contenir :
 1. Trois sections sont obligatoires :
 * `<structMap>`,
 * `<filSec>`,
-* `<dmdSec>`
+* `<dmdSec>`.
 2. Une section est optionnelle : `<amdSec>`
 
 ***
@@ -113,17 +113,17 @@ Les volumes comportent souvent des incohérences entre la table des matières et
 ### `<fileSec>`
 Chaque fichier contenu dans l’archive zip doit être décrit dans cette section dans une balise `<mets:file>`. 
 1. Les attributs obligatoires de `<mets:file>` sont :
-* ID : un identifiant unique 
-* MIMETYPE : le type mime du fichier
-* GROUPID : un identifiant commun à tous les fichiers représentant le même document et à toutes les images contenues dans ce document (ex. un même GROUPID pour les versions PDF, Word et XML/TEI, ainsi que les images appelées dans le fichier XML/TEI)
+* ID : un identifiant unique ;
+* MIMETYPE : le type mime du fichier ;
+* GROUPID : un identifiant commun à tous les fichiers représentant le même document et à toutes les images contenues dans ce document (ex. un même GROUPID pour les versions PDF, Word et XML/TEI, ainsi que les images appelées dans le fichier XML/TEI).
 2. Les attributs optionnels sont :
-* CHECKSUM : la valeur du checksum MD5 du fichier 
-* CHECKSUMTYPE : 'MD5'
+* CHECKSUM : la valeur du checksum MD5 du fichier ;
+* CHECKSUMTYPE : 'MD5'.
 
 3. Chaque balise `<mets:file>` doit contenir une balise `<mets:FLocat>` pointant vers le fichier. 
 Deux attributs sont obligatoires :
-* LOCTYPE : URL
-* xlink:href : chemin relatif vers le fichier dans l'archive zip
+* LOCTYPE : URL ;
+* xlink:href : chemin relatif vers le fichier dans l'archive zip.
 
 
 _Exemple : fac-similé d’un document :_
@@ -172,11 +172,12 @@ Il faut renseigner une balise `<amdSec>` si l’on souhaite indiquer la source u
 Il faudra ajouter
 * dans le 1er cas :
 
-  <mets:amdSec>
 
-    <mets:digiprovMD ID="AMDID_XXX">
+   <mets:amdSec>
 
-        <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
+     <mets:digiprovMD ID="AMDID_XXX">
+
+         <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
             <mets:xmlData>
 
@@ -186,30 +187,30 @@ Il faudra ajouter
 
         </mets:mdWrap>
 
-    </mets:digiprovMD>
+     </mets:digiprovMD>
 
-  </mets:amdSec>
+   </mets:amdSec>
 
 
 * Ou dans le 2e cas :
 
- <mets:amdSec>
+   <mets:amdSec>
 
-    <mets:digiprovMD ID="AMDID_XXX">
+      <mets:digiprovMD ID="AMDID_XXX">
 
-        <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
+          <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
-            <mets:xmlData>
+              <mets:xmlData>
 
-                <mods:note type="sourcetype">publisher pdf</mods:note>
+                  <mods:note type="sourcetype">publisher pdf</mods:note>
 
-            </mets:xmlData>
+              </mets:xmlData>
 
-        </mets:mdWrap>
+          </mets:mdWrap>
 
-    </mets:digiprovMD>
+      </mets:digiprovMD>
 
- </mets:amdSec>
+   </mets:amdSec>
 
 
 La `<dmdSec>` de ce volume devra faire référence à l’aide de l’attribut AMDID à l’ID spécifié dans la balise `<amdSec>`.
