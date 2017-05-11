@@ -18,7 +18,7 @@ L’archive zip doit contenir :
 ***
 ### Déclaration des schémas METS et MODS dans l’élément racine
 
-   <?xml version="1.0" encoding="utf-8"?>
+   `<?xml version="1.0" encoding="utf-8"?>`
 
      <mets:mets
 
@@ -172,44 +172,44 @@ Il faut renseigner une balise `<amdSec>` si l’on souhaite indiquer la source u
 Il faudra ajouter
 * dans le 1er cas :
 
-  `<mets:amdSec>`
+  <mets:amdSec>
 
-    `<mets:digiprovMD ID="AMDID_XXX">`
+    <mets:digiprovMD ID="AMDID_XXX">
 
-        `<mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">`
+        <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
-            `<mets:xmlData>`
+            <mets:xmlData>
 
-                `<mods:note type="sourcetype">ocr</mods:note>`
+                <mods:note type="sourcetype">ocr</mods:note>
 
-            `</mets:xmlData>`
+            </mets:xmlData>
 
-        `</mets:mdWrap>`
+        </mets:mdWrap>
 
-    `</mets:digiprovMD>`
+    </mets:digiprovMD>
 
-  `</mets:amdSec>`
+  </mets:amdSec>
 
 
-* Ou dans le 2e cas
+* Ou dans le 2e cas :
 
- `<mets:amdSec>`
+ <mets:amdSec>
 
-    `<mets:digiprovMD ID="AMDID_XXX">`
+    <mets:digiprovMD ID="AMDID_XXX">
 
-        `<mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">`
+        <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
-            `<mets:xmlData>`
+            <mets:xmlData>
 
-                `<mods:note type="sourcetype">publisher pdf</mods:note>`
+                <mods:note type="sourcetype">publisher pdf</mods:note>
 
-            `</mets:xmlData>`
+            </mets:xmlData>
 
-        `</mets:mdWrap>`
+        </mets:mdWrap>
 
-    `</mets:digiprovMD>`
+    </mets:digiprovMD>
 
- `</mets:amdSec>`
+ </mets:amdSec>
 
 
 La `<dmdSec>` de ce volume devra faire référence à l’aide de l’attribut AMDID à l’ID spécifié dans la balise `<amdSec>`.
@@ -240,37 +240,37 @@ Toutes les informations descriptives du volume doivent être présentées au for
 
 _Exemple_ : _le fac-similé au niveau du volume :_
 
-    `<mets:dmdSec ID="XXXX">`
+    <mets:dmdSec ID="XXXX">
 
-        `<mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">`
+        <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
-            `<mets:xmlData>`
+            <mets:xmlData>
 
-                `<mods:titleInfo>`
+                <mods:titleInfo>
 
-                    `<mods:title>Titre du facsimile</mods:title>`
+                    <mods:title>Titre du facsimile</mods:title>
 
-                `</mods:titleInfo>`
+                </mods:titleInfo>
 
-            `</mets:xmlData>`
+            </mets:xmlData>
 
-        `</mets:mdWrap>`
+        </mets:mdWrap>
 
-    `</mets:dmdSec>`
+    </mets:dmdSec>
 
 Où ID=”XXXX” renvoie dans `<structMap>`, à `<mets:div DMDID=”XXXX”>`.
 
 _Par exemple :_
 
-     `<mets:structMap>`
+     <mets:structMap>
 
-            `<mets:div TYPE="facsimile" ORDER="2" DMDID="XXXX">`
+            <mets:div TYPE="facsimile" ORDER="2" DMDID="XXXX">
 
-                `<mets:fptr FILEID="ID7-24-pdf1"/>`
+                <mets:fptr FILEID="ID7-24-pdf1"/>
 
-            `</mets:div>`
+            </mets:div>
  
-     `</mets:structMap>`
+     </mets:structMap>
 
 
 
