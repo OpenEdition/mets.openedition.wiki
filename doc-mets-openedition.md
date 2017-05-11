@@ -170,7 +170,8 @@ Le fichier décrit ici est un PDF nommé “7-24”. L'identifiant de la section
 Il faut renseigner une balise `<amdSec>` si l’on souhaite indiquer la source utilisée pour l’encodage. Cette source est soit « ocr », soit n’importe quelle autre valeur (qui indique qu’il ne s’agit pas d’OCR). 
 
 Il faudra ajouter
-_* dans le 1er cas :_
+
+* _dans le 1er cas :_
 
     <mets:amdSec>
 
@@ -191,7 +192,7 @@ _* dans le 1er cas :_
     </mets:amdSec>
 
 
-_* Ou dans le 2e cas :_
+* _Ou dans le 2e cas :_
 
     <mets:amdSec>
 
