@@ -18,9 +18,9 @@ L’archive zip doit contenir :
 ***
 ### Déclaration des schémas METS et MODS dans l’élément racine
 
-   `<?xml version="1.0" encoding="utf-8"?>`
+    <?xml version="1.0" encoding="utf-8"?>
 
-     <mets:mets
+      <mets:mets
 
         xmlns:mets="http://www.loc.gov/METS/)"
 
@@ -34,7 +34,7 @@ L’archive zip doit contenir :
 
         xsi:schemaLocation="http://www.loc.gov/METS/  http://lodel.org/ns/mets/mets.openedition.1.1/mets.openedition.1.1.xsd http://www.loc.gov/mods/v3 http://lodel.org/ns/mods/mods.openedition.1.1/mods.openedition.1.1.xsd"
 
-     >
+      >
 
 ***
 
@@ -193,9 +193,9 @@ _* dans le 1er cas :_
 
 _* Ou dans le 2e cas :_
 
-   `<mets:amdSec>`
+    <mets:amdSec>
 
-      <mets:digiprovMD ID="AMDID_XXX">
+       <mets:digiprovMD ID="AMDID_XXX">
 
           <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
@@ -207,9 +207,9 @@ _* Ou dans le 2e cas :_
 
           </mets:mdWrap>
 
-      </mets:digiprovMD>
+       </mets:digiprovMD>
 
-   `</mets:amdSec>`
+    </mets:amdSec>
 
 
 La `<dmdSec>` de ce volume devra faire référence à l’aide de l’attribut AMDID à l’ID spécifié dans la balise `<amdSec>`.
