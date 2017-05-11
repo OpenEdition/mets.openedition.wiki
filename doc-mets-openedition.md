@@ -174,7 +174,7 @@ Il faudra ajouter
 
    `<mets:amdSec>`
 
-     <mets:digiprovMD ID="AMDID_XXX">
+     `<mets:digiprovMD ID="AMDID_XXX">`
 
          <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
@@ -186,14 +186,14 @@ Il faudra ajouter
 
         </mets:mdWrap>
 
-     </mets:digiprovMD>
+     `</mets:digiprovMD>`
 
    `</mets:amdSec>`
 
 
 * Ou dans le 2e cas :
 
-   <mets:amdSec>
+   `<mets:amdSec>`
 
       <mets:digiprovMD ID="AMDID_XXX">
 
@@ -209,7 +209,7 @@ Il faudra ajouter
 
       </mets:digiprovMD>
 
-   </mets:amdSec>
+   `</mets:amdSec>`
 
 
 La `<dmdSec>` de ce volume devra faire référence à l’aide de l’attribut AMDID à l’ID spécifié dans la balise `<amdSec>`.
