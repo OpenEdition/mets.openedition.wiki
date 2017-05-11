@@ -73,7 +73,15 @@ xpath : ./mods:language[not(@usage)]/mods:languageTerm[@type="code"]
 ■ **Licence**
 
 xpath : ./mods:accessCondition
-(Ne peut contenir que les licences retenues par OpenEdition)
+
+Cet élément ne peut contenir que les licences retenues par OpenEdition : 
+* CC BY 3.0
+* CC BY-NC 3.0
+* CC BY-NC-ND 3.0
+* CC BY-NC-SA 3.0
+* CC BY-ND 3.0
+* CC BY-SA 3.0
+* OpenEdition Licence for Books
 
 ■ **Résumé du livre**
 
@@ -103,7 +111,9 @@ Le contenu de ce champ peut contenir du texte brut ou des éléments HTML simple
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 
-■ **Introduction de la publication** (le champ ne s'affiche pas dans la maquette)
+■ **Introduction de la publication** 
+
+_(Ce champ ne s'affiche pas dans la maquette.)_
 
 xpath : ./mods:note[@xml:lang="LANG-ISO639-1"][not(@type="publisher")]
 où LANG-ISO639-1 correspond à la langue de la note selon la norme ISO639-1 (fr, en, de...).
