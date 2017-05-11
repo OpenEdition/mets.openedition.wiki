@@ -277,7 +277,11 @@ _Par exemple :_
 
 **II) Les éléments du format MODS**
 
-Dans `</mets:dmdSec>`, il faut ainsi placer tous les éléments descriptifs du volume au format MODS. Pour les éléments uniquement valables pour les livres, veuillez consulter [la documentation MODS spécifique à Openedition Books](doc-mods-openedition-Books). Pour les éléments qui ne sont acceptés que sur Revues.org, veuillez consulter [la documentation MODS spécifique à Revues.org](doc-mods-revues.org). 
+Dans `</mets:dmdSec>`, il faut ainsi placer tous les éléments descriptifs du volume au format MODS.
+
+* Pour les éléments uniquement valables pour les livres, veuillez consulter [la documentation MODS spécifique à Openedition Books](doc-mods-openedition-Books).
+* Pour les éléments qui ne sont acceptés que sur Revues.org, veuillez consulter [la documentation MODS spécifique à Revues.org](doc-mods-revues.org). 
+
 Vous trouverez ci-dessous les règles concernant les éléments communs aux volumes d'OpenEdition Books et de Revues.org :
 
 ■ **Titre du volume**  
@@ -294,7 +298,7 @@ xpath : ./mods:titleInfo/mods:subTitle
 ■ **Titre(s) traduit(s) du volume**  
 
 xpath : ./mods:titleInfo[@type="translated"]/mods:title[@xml:lang="LANG-ISO639-1"]
-où LANG-ISO639-1 correspond à la langue du titre traduit selon la norme ISO639-1 (fr, en, de...). L’élément <mods:title> est répétable avec des valeurs de xml:lang différentes si le titre est traduit dans plusieurs langues.
+où LANG-ISO639-1 correspond à la langue du titre traduit selon la norme ISO639-1 (fr, en, de...). L’élément `<mods:title>` est répétable avec des valeurs de xml:lang différentes si le titre est traduit dans plusieurs langues.
 
 
 ■ **Directeur(s) de la publication**  
@@ -305,11 +309,11 @@ xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@ty
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="given"]
 * Description :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:description
-Le contenu ce de champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code html dans un CDATA.
+Le contenu de ce champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code html dans un CDATA.
 _Exemple_ : `<![CDATA[ <p>Lorem <em>Ipsum</em></p> ]]>`
 
 
-■ **Description physique de l’ouvrage (inusité)**
+■ **Description physique de l’ouvrage _(inusité sur les deux plateformes)_**
 
 Contient la description physique de l’édition papier.  
 xpath : ./mets:xmlData/mods:physicalDescription/mods:note
