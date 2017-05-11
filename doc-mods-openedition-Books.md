@@ -36,7 +36,7 @@ xpath : ./mods:name[mods:role/mods:roleTerm/text()="translator"]/mods:descriptio
 
 ■ **ISBN HTML**
 
-_Il ne s'agit pas d'un réél ISBN. Ce code est fourni uniquement par OpenEdition._
+_Il ne s'agit pas d'un véritable ISBN, mais d'un code qui est fourni uniquement par OpenEdition._
 
 xpath : ./mods:identifier[@type="htmlisbn"]
 
