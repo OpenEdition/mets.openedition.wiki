@@ -55,8 +55,10 @@ Le seul attribut obligatoire de `<mets:fptr>` est :
 
 
 **II. La StructMap doit refléter la structure complète du volume.**
+
 Ce n’est pas un encodage de la table des matières.
-Les volumes comportent souvent des incohérences entre la table des matières et le corps de l'ouvrage (par exemple, les titres des chapitres ou articles diffèrent entre la table des matières et le titre indiqué en début de chapitre/article). Il faut utiliser les titres des documents et des parties disponibles dans le corps du volume, et non ceux dans la table de matières. La table des matières sert bien sûr à comprendre la structure du volume, mais en cas d’incohérence entre la table des matières et le contenu du volume, c’est l’organisation du contenu du volume qui doit être conservée. Il peut y avoir une part d’interprétation pour faire des choix et décrire correctement cette structure.
+
+Les volumes comportent souvent des incohérences entre la table des matières et le corps de l'ouvrage (par exemple, pour les chapitres/articles, les titres de la table des matières peuvent différer de ceux indiqués en début de chapitres/articles). Il faut donc utiliser les titres des documents et des parties disponibles dans le corps du volume, et non ceux de la table de matières. La table des matières sert bien sûr à comprendre la structure du volume, mais en cas d’incohérence entre la table des matières et le contenu du volume, c’est l’organisation du contenu du volume qui doit être conservée. Il peut y avoir une part d’interprétation pour faire des choix et décrire correctement cette structure.
 
 
 **III. Types autorisés dans la `<StructMap>`**
