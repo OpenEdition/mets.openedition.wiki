@@ -172,8 +172,7 @@ Il faut renseigner une balise `<amdSec>` si l’on souhaite indiquer la source u
 Il faudra ajouter
 * dans le 1er cas :
 
-
-   <mets:amdSec>
+   `<mets:amdSec>`
 
      <mets:digiprovMD ID="AMDID_XXX">
 
@@ -189,7 +188,7 @@ Il faudra ajouter
 
      </mets:digiprovMD>
 
-   </mets:amdSec>
+   `</mets:amdSec>`
 
 
 * Ou dans le 2e cas :
