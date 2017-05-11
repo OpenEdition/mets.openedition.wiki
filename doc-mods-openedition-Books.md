@@ -190,7 +190,7 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE couverture4 :
 
          <mets:div TYPE="couverture4" ORDER="12" LABEL="Quatrième de couverture" DMDID="XXX2">
 
-*** Fac-similé**
+Fac-similé
 
     <mets:dmdSec ID="XXX3">
 
@@ -218,7 +218,7 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE facsimile :
 
          <mets:div TYPE="facsimile" ORDER="12" LABEL="fac_similé" DMDID="XXX3">
 
-*** Table des matières **
+* **Table des matières**
 
     <mets:dmdSec ID="XXX4">
 
@@ -238,7 +238,7 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE facsimile :
 
     </mets:dmdSec>`
 
-Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE tdm 
+Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE tdm :
 
     <mets:structMap>
 
