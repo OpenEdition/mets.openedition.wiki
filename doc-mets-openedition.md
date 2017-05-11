@@ -170,11 +170,11 @@ Le fichier décrit ici est un PDF nommé “7-24”. L'identifiant de la section
 Il faut renseigner une balise `<amdSec>` si l’on souhaite indiquer la source utilisée pour l’encodage. Cette source est soit « ocr », soit n’importe quelle autre valeur (qui indique qu’il ne s’agit pas d’OCR). 
 
 Il faudra ajouter
-* dans le 1er cas :
+_* dans le 1er cas :_
 
-   `<mets:amdSec>`
+   <mets:amdSec>
 
-     `<mets:digiprovMD ID="AMDID_XXX">`
+      <mets:digiprovMD ID="AMDID_XXX">
 
          <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
@@ -186,12 +186,12 @@ Il faudra ajouter
 
         </mets:mdWrap>
 
-     `</mets:digiprovMD>`
+      </mets:digiprovMD>
 
-   `</mets:amdSec>`
+   </mets:amdSec>
 
 
-* Ou dans le 2e cas :
+_* Ou dans le 2e cas :_
 
    `<mets:amdSec>`
 
