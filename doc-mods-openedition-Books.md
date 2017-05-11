@@ -154,7 +154,7 @@ Il faut créer une `<dmdSec>` toujours identique et définie par le type de docu
 
     </mets:dmdSec>
 
-Lorsqu'est déclaré dans la structMap un élément de TYPE "couverture1" :
+Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "couverture1" :
 
     <mets:structMap>
 
