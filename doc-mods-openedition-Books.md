@@ -1,4 +1,4 @@
-# La documentation MODS spécifique à Openedition Books
+# La documentation MODS spécifique à OpenEdition Books
 
 ■ **Auteurs**
 
