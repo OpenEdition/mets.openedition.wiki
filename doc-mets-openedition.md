@@ -41,7 +41,7 @@ L’archive zip doit contenir :
 ### `<structMap>`
 La `<structMap>` décrit l'arborescence du volume.
 
-**I. Les balises `<mets:div>` doivent s’imbriquer pour décrire l’arborescence volume/sous-parties/textes.**
+**I. Les balises `<mets:div>` doivent s’imbriquer pour décrire l’arborescence volume/sous-parties/textes**
 1. Pour chaque balise `<mets:div>`, les attributs obligatoires sont :
 * TYPE  : voir la liste des types autorisés ci-dessous (le schema XML METS restreint l’utilisation des types possibles);
 * ORDER : numéro d'ordre qui doit représenter l'ordre d'apparition de l'élément dans son parent (volume ou sous-partie).
@@ -54,7 +54,7 @@ Le seul attribut obligatoire de `<mets:fptr>` est :
 
 
 
-**II. La `<structMap>` doit refléter la structure complète du volume.**
+**II. La `<structMap>` doit refléter la structure complète du volume**
 
 Ce n’est pas un encodage de la table des matières.
 
