@@ -169,8 +169,8 @@ Le fichier décrit ici est un PDF nommé “7-24”. L'identifiant de la section
 ### `<amdSec>`
 Il faut renseigner une balise `<amdSec>` si l’on souhaite indiquer la source utilisée pour l’encodage. Cette source est soit « ocr », soit n’importe quelle autre valeur (qui indique qu’il ne s’agit pas d’OCR). 
 
-Il faudra ajouter : 
-* dans le 1er cas
+Il faudra ajouter
+* dans le 1er cas :
 
   `<mets:amdSec>`
 
@@ -233,7 +233,7 @@ Les éléments `<dmdSec>` sont nécessaires pour :
 
 qui sont présents dans `<structMap>` et auxquels sont associées des métadonnées.
 
-En revanche, ils peuvent être omis pour les éléments de la classe textes (types “editorial", "article", "compterendu", "notedelecture", "chronique", "actualite" pour Revues.org / "chapitre", "preface"... pour OpenEdition Books) ou pour les objets sans métadonnées.
+En revanche, les éléments `<dmdSec>` peuvent être omis pour les éléments de la classe "textes" (types “editorial", "article", "compterendu", "notedelecture", "chronique", "actualite" pour Revues.org / "chapitre", "preface"... pour OpenEdition Books) ou pour les objets sans métadonnées.
 
 Toutes les informations descriptives du volume doivent être présentées au format MODS dans l'élément METS suivant :
 /mets:mets/mets:dmdSec[@ID="IDNUMERO"]/mets:mdWrap/mets:xmlData
