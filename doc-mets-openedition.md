@@ -110,17 +110,17 @@ Les volumes comportent souvent des incohérences entre la table des matières et
 
 ***
 ### `<fileSec>`
-Chaque fichier contenu dans l’archive zip doit être décrit dans cette section dans une balise <mets:file>. 
+Chaque fichier contenu dans l’archive zip doit être décrit dans cette section dans une balise `<mets:file>`. 
 1. Les attributs obligatoires de `<mets:file>` sont :
 * ID : un identifiant unique 
 * MIMETYPE : le type mime du fichier
-* GROUPID : un identifiant commun à tous les fichiers représentant le même document et à toutes les images contenue dans ce document (ex. un même GROUPID pour les versions pdf, word et xml/tei + les images appelées dans le fichier xml/tei)
+* GROUPID : un identifiant commun à tous les fichiers représentant le même document et à toutes les images contenues dans ce document (ex. un même GROUPID pour les versions PDF, Word et XML/TEI, ainsi que les images appelées dans le fichier XML/TEI)
 2. Les attributs optionnels sont :
 * CHECKSUM : la valeur du checksum MD5 du fichier 
 * CHECKSUMTYPE : 'MD5'
 
 3. Chaque balise `<mets:file>` doit contenir une balise `<mets:FLocat>` pointant vers le fichier. 
-Deux attributs obligatoires :
+Deux attributs sont obligatoires :
 * LOCTYPE : URL
 * xlink:href : chemin relatif vers le fichier dans l'archive zip
 
@@ -166,7 +166,7 @@ Le fichier décrit ici est un PDF nommé “7-24”. L'identifiant de la section
 
 ***
 ### `<amdSec>`
-Il faut renseigner une balise `<amdSec>` si l’on souhaite indiquer la source utilisée pour l’encodage. Cette source peut être soit « ocr », soit n’importe quelle autre valeur (qui indique qu’il ne s’agit pas d’OCR). 
+Il faut renseigner une balise `<amdSec>` si l’on souhaite indiquer la source utilisée pour l’encodage. Cette source est soit « ocr », soit n’importe quelle autre valeur (qui indique qu’il ne s’agit pas d’OCR). 
 Il faudra ajouter dans le 1er cas :
 
   `<mets:amdSec>`
