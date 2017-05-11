@@ -19,19 +19,20 @@ L’archive zip doit contenir :
 ### Déclaration des schémas METS et MODS dans l’élément racine
 
 `<?xml version="1.0" encoding="utf-8"?>
-` <mets:mets`
 
-     `xmlns:mets="http://www.loc.gov/METS/)"`
+  `<mets:mets`
 
-     `xmlns:xlink="http://www.w3.org/1999/xlink"`
+     xmlns:mets="http://www.loc.gov/METS/)"
+
+     xmlns:xlink="http://www.w3.org/1999/xlink"
  
-     `xmlns:marcrel="http://www.loc.gov/loc.terms/relators"`
+     xmlns:marcrel="http://www.loc.gov/loc.terms/relators"
 
-     `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
+     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 
-     `xmlns:mods="http://www.loc.gov/mods/v3"`
+     xmlns:mods="http://www.loc.gov/mods/v3"
 
-     `xsi:schemaLocation="http://www.loc.gov/METS/  http://lodel.org/ns/mets/mets.openedition.1.1/mets.openedition.1.1.xsd http://www.loc.gov/mods/v3 http://lodel.org/ns/mods/mods.openedition.1.1/mods.openedition.1.1.xsd"`
+     xsi:schemaLocation="http://www.loc.gov/METS/  http://lodel.org/ns/mets/mets.openedition.1.1/mets.openedition.1.1.xsd http://www.loc.gov/mods/v3 http://lodel.org/ns/mods/mods.openedition.1.1/mods.openedition.1.1.xsd"
 
  `>`
 
