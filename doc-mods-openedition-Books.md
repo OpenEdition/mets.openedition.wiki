@@ -154,13 +154,13 @@ Il faut créer une `<dmdSec>` toujours identique et définie par le type de docu
 
     </mets:dmdSec>
 
-Lorsqu'est déclaré dans la structMap un élément de TYPE couverture1 :
+Lorsqu'est déclaré dans la structMap un élément de TYPE "couverture1" :
 
-  <mets:structMap>
+    <mets:structMap>
 
-     ...
+       ...
 
-       <mets:div TYPE="couverture1" ORDER="12" LABEL="image de couverture" DMDID="XXX1">
+         <mets:div TYPE="couverture1" ORDER="12" LABEL="image de couverture" DMDID="XXX1">
 
 ♦ **Quatrième de couverture :**
 
@@ -182,7 +182,7 @@ Lorsqu'est déclaré dans la structMap un élément de TYPE couverture1 :
 
      </mets:dmdSec>
 
-Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE couverture4 :
+Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "couverture4" :
   
     <mets:structMap>
 
@@ -210,7 +210,7 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE couverture4 :
 
     </mets:dmdSec>
 
-Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE facsimile :
+Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "facsimile" :
 
     <mets:structMap>
 
@@ -238,7 +238,7 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE facsimile :
 
     </mets:dmdSec>`
 
-Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE tdm :
+Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "tdm" :
 
     <mets:structMap>
 
