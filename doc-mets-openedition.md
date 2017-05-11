@@ -192,7 +192,7 @@ Il faudra ajouter
     </mets:amdSec>
 
 
-■ _Ou dans le 2e cas :_
+■ _ou dans le 2e cas :_
 
     <mets:amdSec>
 
@@ -233,6 +233,7 @@ Les éléments `<dmdSec>` sont nécessaires pour :
 * et toutes les publications : “numero” et “souspartie” pour Revues.org / "livre" et "souspartie" pour OpenEdition Books
 
 qui sont présents dans `<structMap>` et auxquels sont associées des métadonnées.
+
 
 En revanche, les éléments `<dmdSec>` peuvent être omis pour les éléments de la classe "textes" (types “editorial", "article", "compterendu", "notedelecture", "chronique", "actualite" pour Revues.org / "chapitre", "preface"... pour OpenEdition Books) ou pour les objets sans métadonnées.
 
@@ -310,7 +311,7 @@ xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@ty
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="given"]
 * Description :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:description
-Le contenu de ce champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code html dans un CDATA.
+Le contenu de ce champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
 _Exemple_ : `<![CDATA[ <p>Lorem <em>Ipsum</em></p> ]]>`
 
 
@@ -336,9 +337,13 @@ xpath : ./mods:subject[@authority="motscleses"]/mods:topic
 * Palavras chaves :  
 xpath : ./mods:subject[@authority="motsclespt"]/mods:topic
 
-■ **Les métadonnées des unités éditoriales** (article, chapitre, etc.) ne sont pas nécessaires car elles sont déjà incluses dans les fichiers TEI.
+■ **Les métadonnées des unités éditoriales (article, chapitre, etc.)**
 
-■ **Les métadonnées des types “souspartie”, "couverture1" "couverture4" "tdm" “imageaccroche” "facsimile" “fichierannexe”** sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.  
+Elles ne sont pas nécessaires, car elles sont déjà incluses dans les fichiers TEI.
+
+■ **Les métadonnées des types “souspartie”, "couverture1" "couverture4" "tdm" “imageaccroche” "facsimile" “fichierannexe”**
+
+Elles sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.  
 Xpath : //mods:titleInfo/mods:title
  
 _Par exemple, sur Revues.org, pour une image d'accroche, on peut créer une `<dmdSec>` présentant uniquement le titre de l'image et qui sera identique dans tout MANIFEST.xml :_
