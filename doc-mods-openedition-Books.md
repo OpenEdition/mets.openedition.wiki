@@ -184,7 +184,7 @@ Lorsqu'est déclaré dans la structMap un élément de TYPE couverture1 :
 
 Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE couverture4 :
   
-    <mets:structMap>`
+    <mets:structMap>
 
        ...
 
