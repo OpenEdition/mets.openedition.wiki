@@ -9,9 +9,7 @@ xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type
 * Description :   
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:description.  
 Le contenu de ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`).     
-Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
-
-_Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
+Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA. _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 
 
@@ -136,115 +134,116 @@ Les éléments d'indexation doivent être placés dans des balises `<mods:subjec
 
 Il faut créer une `<dmdSec>` toujours identique et définie par le type de document (cf ci-dessous) et y faire référence via l'attribut DMDID des éléments `<div>` correspondants.
 
+* Couverture :
 
-`<mets:dmdSec ID="XXX1">`
+    <mets:dmdSec ID="XXX1">
 
-   `<mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">`
+      <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
-     `<mets:xmlData>`
+        <mets:xmlData>
 
-       `<mods:titleInfo>`
+          <mods:titleInfo>
 
-         `<mods:title>Image de couverture</mods:title>`
+            <mods:title>Image de couverture</mods:title>
 
-       `</mods:titleInfo>`
+          </mods:titleInfo>
 
-     `</mets:xmlData>`
+        </mets:xmlData>
 
-   `</mets:mdWrap>`
+      </mets:mdWrap>
 
- `</mets:dmdSec>`
+    </mets:dmdSec>
 
 Lorsqu'est déclaré dans la structMap un élément de TYPE couverture1 :
 
-  `<mets:structMap>`
+  <mets:structMap>
 
-   `  ...`
+     ...
 
-     `<mets:div TYPE="couverture1" ORDER="12" LABEL="image de couverture" DMDID="XXX1">`
+       <mets:div TYPE="couverture1" ORDER="12" LABEL="image de couverture" DMDID="XXX1">
 
--------------------------
+* Quatrième de couverture :
 
-`<mets:dmdSec ID="XXX2">`
+    <mets:dmdSec ID="XXX2">
 
-   `<mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">`
+       <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
-     `<mets:xmlData>`
+         <mets:xmlData>
 
-       `<mods:titleInfo>`
+           <mods:titleInfo>
 
-         `<mods:title>Quatrième de couverture</mods:title>`
+             <mods:title>Quatrième de couverture</mods:title>
 
-       `</mods:titleInfo>`
+           </mods:titleInfo>
 
-     `</mets:xmlData>`
+         </mets:xmlData>
 
-   `</mets:mdWrap>`
+       </mets:mdWrap>
 
- `</mets:dmdSec>`
+     </mets:dmdSec>
 
 Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE couverture4 :
   
-`<mets:structMap>`
+    <mets:structMap>`
 
-     `...`
+       ...
 
-     `<mets:div TYPE="couverture4" ORDER="12" LABEL="Quatrième de couverture" DMDID="XXX2">`
+         <mets:div TYPE="couverture4" ORDER="12" LABEL="Quatrième de couverture" DMDID="XXX2">
 
-------------------------
+* Fac-similé :
 
-`<mets:dmdSec ID="XXX3">`
+    <mets:dmdSec ID="XXX3">
 
-   `<mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">`
+       <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
-     `<mets:xmlData>`
+         <mets:xmlData>
 
-       `<mods:titleInfo>`
+           <mods:titleInfo>
 
-         `<mods:title>Fac-similé</mods:title>`
+             <mods:title>Fac-similé</mods:title>
 
-       `</mods:titleInfo>`
+           </mods:titleInfo>
 
-     `</mets:xmlData>`
+         </mets:xmlData>
 
-   `</mets:mdWrap>`
+       </mets:mdWrap>
 
- `</mets:dmdSec>`
+    </mets:dmdSec>
 
 Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE facsimile :
 
-`<mets:structMap>`
+    <mets:structMap>
 
-     `...`
+       ...
 
-     `<mets:div TYPE="facsimile" ORDER="12" LABEL="fac_similé" DMDID="XXX3">`
+         <mets:div TYPE="facsimile" ORDER="12" LABEL="fac_similé" DMDID="XXX3">
 
-------------------------
+* Table des matières :
 
-`<mets:dmdSec ID="XXX4">`
+    <mets:dmdSec ID="XXX4">
 
-   `<mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">`
+       <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
-     `<mets:xmlData>`
+         <mets:xmlData>
 
-       `<mods:titleInfo>`
+           <mods:titleInfo>
 
-         `<mods:title>Table des matières</mods:title>`
+             <mods:title>Table des matières</mods:title>
 
-       `</mods:titleInfo>`
+           </mods:titleInfo>
 
-     `</mets:xmlData>`
+         </mets:xmlData>
 
-   `</mets:mdWrap>`
+       </mets:mdWrap>`
 
- `</mets:dmdSec>`
+    </mets:dmdSec>`
 
 Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE tdm :
 
-`<mets:structMap>`
+    <mets:structMap>
 
-     `...`
+       ...
 
-     `<mets:div TYPE="tdm" ORDER="12" LABEL="Table des matières" DMDID="XXX4">`
+         <mets:div TYPE="tdm" ORDER="12" LABEL="Table des matières" DMDID="XXX4">
 
 
