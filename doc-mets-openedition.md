@@ -350,35 +350,35 @@ _Par exemple, sur Revues.org, pour une image d'accroche, on peut créer une `<dm
 
 
 
-  `<mets:dmdSec ID="XXX5">`
+   <mets:dmdSec ID="XXX5">
 
-    `<mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">`
+     <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
-       `<mets:xmlData>`
+        <mets:xmlData>
 
-         `<mods:titleInfo>`
+          <mods:titleInfo>
 
-           `<mods:title>Image d'accroche</mods:title>`
+            <mods:title>Image d'accroche</mods:title>
 
-         `</mods:titleInfo>`
+          </mods:titleInfo>
 
-       `</mets:xmlData>`
+        </mets:xmlData>
 
-     `</mets:mdWrap>`
+      </mets:mdWrap>
 
-   `</mets:dmdSec>`
+    </mets:dmdSec>
 
 Lorsque cette image est déclarée dans la `<structMap>`, en y faisant référence via l'attribut DMDID de l'élément `<div>` correspondant : 
 
-  `<mets:structMap>`
+    <mets:structMap>
 
-      `...`
+        ...
 
-          `<mets:div TYPE="imageaccroche" ORDER="12" LABEL="Image d’accroche" DMDID="XXX5">`
+           <mets:div TYPE="imageaccroche" ORDER="12" LABEL="Image d’accroche" DMDID="XXX5">
 
-      `...`
+        ...
 
-  `</mets:structMap>`
+    </mets:structMap>`
 
 
 
