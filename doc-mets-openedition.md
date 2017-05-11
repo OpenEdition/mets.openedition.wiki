@@ -168,7 +168,9 @@ Le fichier décrit ici est un PDF nommé “7-24”. L'identifiant de la section
 ***
 ### `<amdSec>`
 Il faut renseigner une balise `<amdSec>` si l’on souhaite indiquer la source utilisée pour l’encodage. Cette source est soit « ocr », soit n’importe quelle autre valeur (qui indique qu’il ne s’agit pas d’OCR). 
-Il faudra ajouter dans le 1er cas :
+
+Il faudra ajouter : 
+* dans le 1er cas
 
   `<mets:amdSec>`
 
@@ -189,7 +191,7 @@ Il faudra ajouter dans le 1er cas :
   `</mets:amdSec>`
 
 
-Ou dans le 2e cas :
+* Ou dans le 2e cas
 
  `<mets:amdSec>`
 
@@ -226,7 +228,7 @@ Chaque élément `<div>` utilisé dans la `<strucMap>` peut être décrit dans u
 * ID : un identifiant unique correspondant à l'attribut DMDID utilisé dans la `<structMap>`
 
 Les éléments `<dmdSec>` sont nécessaires pour : 
-* tous les objets de classe "fichiers" : types “imageaccroche”, "couverture1" et “fichierannexe” (tel que les fac-similés) pour Revues.org / "couverture1", "couverture4", "facsimile", "tdm" pour OpenEdition Books
+* tous les objets de classe "fichiers" : types “imageaccroche”, "couverture1" et “fichierannexe” (par exemple, les fac-similés) pour Revues.org / "couverture1", "couverture4", "facsimile", "tdm" pour OpenEdition Books
 * et toutes les publications : “numero” et “souspartie” pour Revues.org / "livre" et "souspartie" pour OpenEdition Books
 
 qui sont présents dans `<structMap>` et auxquels sont associées des métadonnées.
