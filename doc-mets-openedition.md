@@ -171,7 +171,7 @@ Il faut renseigner une balise `<amdSec>` si l’on souhaite indiquer la source u
 
 Il faudra ajouter
 
-* _dans le 1er cas :_
+■ _dans le 1er cas :_
 
     <mets:amdSec>
 
@@ -192,7 +192,7 @@ Il faudra ajouter
     </mets:amdSec>
 
 
-* _Ou dans le 2e cas :_
+■ _Ou dans le 2e cas :_
 
     <mets:amdSec>
 
