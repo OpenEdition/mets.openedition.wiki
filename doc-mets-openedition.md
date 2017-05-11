@@ -350,9 +350,9 @@ _Par exemple, sur Revues.org, pour une image d'accroche, on peut créer une `<dm
 
 
 
-   <mets:dmdSec ID="XXX5">
+    <mets:dmdSec ID="XXX5">
 
-     <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
+      <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
         <mets:xmlData>
 
@@ -378,7 +378,7 @@ Lorsque cette image est déclarée dans la `<structMap>`, en y faisant référen
 
         ...
 
-    </mets:structMap>`
+    </mets:structMap>
 
 
 
