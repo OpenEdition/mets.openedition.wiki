@@ -145,25 +145,25 @@ _Exemple : fac-similé d’un document :_
 Le fichier décrit ici est un PDF nommé “7-24”. L'identifiant de la section `<fileSec>` de ce PDF (soit "ID7-24-pdf1")  est également présent dans `<structMap>`:
 
 
-    `<mets:structMap>`
+    <mets:structMap>
 
-       `<mets:div TYPE="numero" DMDID="ID_2001_05_1">`
+       <mets:div TYPE="numero" DMDID="ID_2001_05_1">
 
-            `<mets:div TYPE="souspartie" ORDER="2" LABEL="Antropologia e profisses" DMDID="ID_2001_05_1-section1">`
+            <mets:div TYPE="souspartie" ORDER="2" LABEL="Antropologia e profisses" DMDID="ID_2001_05_1-section1">
 
-                `<mets:div TYPE="article" ORDER="1" LABEL="Trabalho">`
+                <mets:div TYPE="article" ORDER="1" LABEL="Trabalho">
 
-                    `<mets:fptr FILEID="ID7-24-tei1"/>`
+                    <mets:fptr FILEID="ID7-24-tei1"/>
 
-                    `<mets:fptr FILEID="ID7-24-pdf1"/>`
+                    <mets:fptr FILEID="ID7-24-pdf1"/>
 
-                `</mets:div>`
+                </mets:div>
 
-            `</mets:div>`
+            </mets:div>
 
-        `</mets:div>`
+        </mets:div>
 
-    `</mets:structMap>`
+    </mets:structMap>
 
 ***
 ### `<amdSec>`
