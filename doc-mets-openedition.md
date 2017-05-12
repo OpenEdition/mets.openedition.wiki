@@ -311,7 +311,7 @@ xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@ty
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="given"]
 * Description :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:description
-Le contenu de ce champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
 _Exemple_ : `<![CDATA[ <p>Lorem <em>Ipsum</em></p> ]]>`
 
 
