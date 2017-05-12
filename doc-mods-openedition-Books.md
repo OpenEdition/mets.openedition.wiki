@@ -178,7 +178,7 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "couverture1" :
 
 
 _Pour rappel :_
-La couverture doit être au format image JPG ou PNG. La taille minimale des images de couverture doit être de 1400 px de large et la résolution de 300 dpi. Une image de couverture trop lourde ne sera pas correctement
+la couverture doit être au format image JPG ou PNG. La taille minimale des images de couverture doit être de 1400 px de large et la résolution de 300 dpi. Une image de couverture trop lourde ne sera pas correctement
 prise en charge par Lodel : vous pouvez cependant proposer des fichiers allant jusqu’à
 3000 px de large.
 
