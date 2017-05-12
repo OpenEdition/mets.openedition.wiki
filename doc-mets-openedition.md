@@ -424,8 +424,8 @@ _Rappel concernant les documents annexes :_
 
 * **Pour Revues.org**
 
-♦ Au niveau du volume, Revues.org admet les types "couverture1" et "fichierannexe".
+♦ Au niveau du volume, Revues.org admet le type "couverture1".
 
-♦ Au niveau de l'unité éditoriale, Revues.org admet les types "imageaccroche", "facsimile" et “fichierannexe”.
+♦ Au niveau de l'unité éditoriale, Revues.org admet les types "imageaccroche" et "facsimile".
 
 
