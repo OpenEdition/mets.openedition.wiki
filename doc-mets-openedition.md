@@ -347,22 +347,10 @@ Les métadonnées du type “souspartie” sont nécessaires mais réduites. Dan
 Xpath : //mods:titleInfo/mods:title
 
 ■ **Les documents annexes**
-Les métadonnées des types "couverture1" "couverture4" "tdm" “imageaccroche” "facsimile"  et “fichierannexe”** sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.  
+
+Les métadonnées des types "couverture1", "couverture4", "tdm", “imageaccroche”, "facsimile" et “fichierannexe”** sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre. 
+ 
 Xpath : //mods:titleInfo/mods:title
-
-_Rappel sur les documents annexes :_
-
-* **Pour OpenEdition Books**
-
-♦ Au niveau du volume, OpenEdition Books admets les types "couverture1", "couverture4", "tdm" et "facsimile".
-
-♦ Au niveau de l'unité éditoriale, OpenEdition Books admets le type "facsimile".
-
-* **Pour Revues.org**
-
-♦ Au niveau du volume, Revues.org admets les types "couverture1" et "fichierannexe".
-
-♦ Au niveau de l'unité éditoriale, Revues.org admets les types "imageaccroche", "facsimile" et “fichierannexe”.
 
 
 _Par exemple :_ 
@@ -426,5 +414,18 @@ Et que l'on retrouve dans la `<mets:fileSec>`:
     </mets:fileSec>
 
 
+_Rappel sur les documents annexes :_
+
+* **Pour OpenEdition Books**
+
+♦ Au niveau du volume, OpenEdition Books admets les types "couverture1", "couverture4", "tdm" et "facsimile".
+
+♦ Au niveau de l'unité éditoriale, OpenEdition Books admets le type "facsimile".
+
+* **Pour Revues.org**
+
+♦ Au niveau du volume, Revues.org admets les types "couverture1" et "fichierannexe".
+
+♦ Au niveau de l'unité éditoriale, Revues.org admets les types "imageaccroche", "facsimile" et “fichierannexe”.
 
 
