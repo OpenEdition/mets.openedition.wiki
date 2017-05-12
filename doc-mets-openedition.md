@@ -2,10 +2,10 @@
 ## Description de l’archive ZIP contenant les fichiers 
 À sa racine, l’archive ZIP doit contenir :
 * **un fichier METS** nommé **"MANIFEST.xml"** ;
-* **un répertoire "files"** contenant les illustrations utilisées dans les articles/chapitres, ainsi que l’image de couverture du volume ;
+* **un répertoire "files"** contenant les illustrations utilisées dans les articles/chapitres, ainsi que l’image de couverture du volume. Pour les images, Lodel accepte comme format le JPG et le PNG ;
 * **un répertoire "sources"** contenant les fichiers de chaque articles/chapitre au format XML/TEI, Word le cas échéant, et PDF (PDF basse définition en cas de numérisation, PDF éditeur en mode texte sinon). Ce répertoire peut également contenir le PDF complet du volume. 
 
-
+La suite de cette documentation présente le contenu du fichier METS.
 
 ## Description du fichier METS décrivant l’ouvrage
 
