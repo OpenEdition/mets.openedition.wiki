@@ -341,46 +341,14 @@ xpath : ./mods:subject[@authority="motsclespt"]/mods:topic
 
 Elles ne sont pas nécessaires, car elles sont déjà incluses dans les fichiers TEI.
 
-■ **Les métadonnées des types “souspartie”, "couverture1" "couverture4" "tdm" “imageaccroche” "facsimile" “fichierannexe”**
+■ **Les sous-parties **
 
-Elles sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.  
+Les métadonnées du type “souspartie”,sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.  
 Xpath : //mods:titleInfo/mods:title
- 
-_Par exemple, sur Revues.org, pour une image d'accroche, on peut créer une `<dmdSec>` présentant uniquement le titre de l'image et qui sera identique dans tout MANIFEST.xml :_
 
-
-
-    <mets:dmdSec ID="XXX5">
-
-      <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
-
-        <mets:xmlData>
-
-          <mods:titleInfo>
-
-            <mods:title>Image d'accroche</mods:title>
-
-          </mods:titleInfo>
-
-        </mets:xmlData>
-
-      </mets:mdWrap>
-
-    </mets:dmdSec>
-
-Lorsque cette image est déclarée dans la `<structMap>`, en y faisant référence via l'attribut DMDID de l'élément `<div>` correspondant : 
-
-    <mets:structMap>
-
-        ...
-
-           <mets:div TYPE="imageaccroche" ORDER="12" LABEL="Image d’accroche" DMDID="XXX5">
-
-        ...
-
-    </mets:structMap>
-
-
+■ **Les documents annexes**
+Les métadonnées des types "couverture1" "couverture4" "tdm" “imageaccroche” "facsimile"  et “fichierannexe”** sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.  
+Xpath : //mods:titleInfo/mods:title
 
 _Rappel sur les documents annexes :_
 
@@ -395,5 +363,66 @@ _Rappel sur les documents annexes :_
 ♦ Au niveau du volume, Revues.org admets les types "couverture1" et "fichierannexe".
 
 ♦ Au niveau de l'unité éditoriale, Revues.org admets les types "imageaccroche", "facsimile" et “fichierannexe”.
+
+
+Par exemple : **Couverture :**
+
+    <mets:dmdSec ID="X">
+
+      <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
+
+        <mets:xmlData>
+
+          <mods:titleInfo>
+
+            <mods:title>Image de couverture</mods:title>
+
+          </mods:titleInfo>
+
+        </mets:xmlData>
+
+      </mets:mdWrap>
+
+    </mets:dmdSec>
+
+Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "couverture1" :
+
+    <mets:structMap>
+
+       ...
+
+         <mets:div TYPE="couverture1" ORDER="Z" LABEL="Image de couverture" DMDID="X">
+
+             <mets:fptr FILEID="Y" />
+
+         </mets:div>
+      
+      ...
+   
+    <mets:structMap>
+
+
+
+Et que l'on retrouve dans la `<mets:fileSec>`:
+
+   <mets:fileSec>
+
+       ...
+
+         <mets:fileGrp ID="img_files">
+
+	        <mets:file ID="Y" MIMETYPE="image/png" CHECKSUM="W" CHECKSUMTYPE="WW">
+
+				<mets:FLocat LOCTYPE="URL" xlink:href="files/Y.png" />
+
+		</mets:file>
+
+	</mets:fileGrp>
+
+      ...
+
+    </mets:fileSec>
+
+
 
 
