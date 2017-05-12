@@ -341,10 +341,53 @@ xpath : ./mods:subject[@authority="motsclespt"]/mods:topic
 
 Elles ne sont pas nécessaires, car elles sont déjà incluses dans les fichiers TEI.
 
-■ **Les sous-parties **
+■ **Les sous-parties**
 
 Les métadonnées du type “souspartie” sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.  
 Xpath : //mods:titleInfo/mods:title
+
+
+_Par exemple pour une sous-partie dans une revue :_ 
+
+    <mets:dmdSec ID="Z">
+
+	<mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
+
+		<mets:xmlData>
+
+			<mods:titleInfo>
+
+				<mods:title>Titre de la sous-partie</mods:title>
+
+			</mods:titleInfo>
+
+		</mets:xmlData>
+
+	</mets:mdWrap>
+
+    </mets:dmdSec>
+
+Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "souspartie"
+
+    <mets:structMap>
+
+	<mets:div TYPE="numero" DMDID="X">		
+							
+		<mets:div TYPE="souspartie" ORDER="1" LABEL="Titre de la sous-partie" DMDID="Z">
+
+			<mets:div TYPE="article" ORDER="1" LABEL="Titre du premier article de la sous-partie">
+
+				<mets:fptr FILEID="Y-tei1"/>
+
+				<mets:fptr FILEID="Y-pdf1"/>
+
+			</mets:div>
+
+		</mets:div>
+
+	</mets:div>			
+	
+    </mets:structMap> 
 
 ■ **Les documents annexes : couverture, quatrième de couverture, image d'accroche et fichier annexe**
 
