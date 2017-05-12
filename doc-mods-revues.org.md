@@ -7,12 +7,14 @@ xpath : ./mods:identifier[@type="isbn"]
 ■ **Date de publication électronique**
 
 xpath : ./mods:originInfo/mods:dateIssued[@encoding="w3cdtf"]
-Sous la forme YYYY-MM-DD
+
+Sous la forme YYYY-MM-DD.
 
 ■ **Date de publication papier**
 
 xpath : ./mods:originInfo/mods:dateOther[@encoding="w3cdtf"]
-Sous la forme YYYY-MM-DD
+
+Sous la forme YYYY-MM-DD.
 
 ■ **Numéro du volume dans la revue**
 
@@ -20,22 +22,24 @@ xpath : ./mods:identifier[@type="issue number"]
 
 ■ **Langue du volume**
 
-la langue doit être exprimée selon la norme ISO639-1 (fr, en, de...)
 xpath : ./mods:language[@usage="primary"]/mods:languageTerm
+
+La langue doit être exprimée selon la norme ISO639-1 (fr, en, de...).
 
 ■ **Licence**
 
-(Habituellement la licence est choisie au niveau du site et s'applique à tous les volumes. Si vous désirez une licence spécifique pour un volume particulier, nous vous remercions de contacter revues@openedition.org.)
+_(Habituellement la licence est choisie au niveau du site et s'applique à tous les volumes. Si vous désirez une licence spécifique pour un volume particulier, nous vous remercions de contacter revues@openedition.org.)_
 
 xpath : ./mods:accessCondition
 
 ■ **Introduction du volume (4e de couverture)**
 
 xpath : './mets:xmlData/mods:note[not(@type="publisher")]'[@xml:lang="LANG-ISO639-1"]
-où LANG-ISO639-1 correspond à la langue du résumé selon la norme ISO639-1 (fr, en, de...).
+
+Où LANG-ISO639-1 correspond à la langue du résumé selon la norme ISO639-1 (fr, en, de...).
 
 Le champ est répétable avec des valeurs de xml:lang différentes si le titre est traduit dans plusieurs langues.
-Le contenu ce de champ peut contenir du texte brut ou des éléments html simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+Le contenu de ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
 
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
@@ -46,9 +50,9 @@ xpath : './mets:xmlData/mods:note[@type="publisher"]'
 
 ■ **Indexation**
 
-Les éléments d'indexation doivent être placés dans des balises `<mods:subjects>`, distingués par un attribut authority :
+Les éléments d'indexation doivent être placés dans des balises `<mods:subjects>`, distingués par un attribut "authority" :
 
-* Entrée d'index thèmatique :  xpath : ./mods:subject[@authority="theme"]/mods:topic
+* Entrée d'index thématique :  xpath : ./mods:subject[@authority="theme"]/mods:topic
 * Entrée d'index géographique :  xpath : ./mods:subject[@authority="geographie"]/mods:topic
 * Entrée d'index chronologique  : xpath : ./mods:subject[@authority="chrono"]/mods:topic
 
@@ -57,32 +61,34 @@ Les éléments d'indexation doivent être placés dans des balises `<mods:subjec
 
 Dans certains cas, la balise `<mods:note>` permettra de renseigner un éventuel texte d’introduction d'une sous-partie.
  
-■ **Pour le type "imageaccroche"**, on peut créer une `<dmdSec>` avec seulement le titre :
+■ **Image d'accroche**
 
-  `<mets:dmdSec ID="XXX5">`
+Pour le type "imageaccroche", on peut créer une `<dmdSec>` avec seulement le titre :
 
-    `<mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">`
+    <mets:dmdSec ID="XXX5">
 
-      `<mets:xmlData>`
+      <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
-        `<mods:titleInfo>`
+        <mets:xmlData>
 
-          `<mods:title>Image d'accroche</mods:title>`
+          <mods:titleInfo>
 
-        `</mods:titleInfo>`
+            <mods:title>Image d'accroche</mods:title>
 
-      `</mets:xmlData>`
+          </mods:titleInfo>
 
-    `</mets:mdWrap>`
+        </mets:xmlData>
 
-  `</mets:dmdSec>`
+      </mets:mdWrap>
+
+    </mets:dmdSec>
 
 Lorsqu'il est déclaré dans la `<structMap>` de cette manière :
 
-  `<mets:structMap>`
+    <mets:structMap>
 
-      `...`
+        ...
 
-      `<mets:div TYPE="imageaccroche" ORDER="12" LABEL="Image d’accoroche" DMDID="XXX5">`
+          <mets:div TYPE="imageaccroche" ORDER="12" LABEL="Image d’accoroche" DMDID="XXX5">
 
   
