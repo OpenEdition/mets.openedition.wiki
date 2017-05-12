@@ -371,7 +371,7 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "souspartie"
 
     <mets:structMap>
 
-	  <mets:div TYPE="numero" DMDID="X">		
+	   <mets:div TYPE="numero" DMDID="X">		
 							
 		<mets:div TYPE="souspartie" ORDER="1" LABEL="Titre de la sous-partie" DMDID="Z">
 
@@ -385,7 +385,7 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "souspartie"
 
 		</mets:div>
 
-	  </mets:div>			
+	   </mets:div>			
 	
     </mets:structMap> 
 
