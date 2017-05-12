@@ -82,7 +82,7 @@ Pour le type "imageaccroche", on peut créer une `<dmdSec>` avec seulement le ti
 
     </mets:dmdSec>
 
-Lorsqu'il est déclaré dans la `<structMap>` de cette manière :
+Lorsque l'image d'accroche est déclarée dans la `<structMap>` de cette manière :
 
     <mets:structMap>
 
