@@ -387,11 +387,13 @@ _Rappel sur les documents annexes :_
 * **Pour OpenEdition Books**
 
 ♦ Au niveau du volume, OpenEdition Books admets les types "couverture1", "couverture4", "tdm" et "facsimile".
+
 ♦ Au niveau de l'unité éditoriale, OpenEdition Books admets le type "facsimile".
 
 * **Pour Revues.org**
 
 ♦ Au niveau du volume, Revues.org admets les types "couverture1" et "fichierannexe".
+
 ♦ Au niveau de l'unité éditoriale, Revues.org admets les types "imageaccroche", "facsimile" et “fichierannexe”.
 
 
