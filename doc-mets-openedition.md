@@ -1,9 +1,9 @@
 # ATTENTION, CE DOCUMENT N'EST PAS ENCORE VALIDÉ (statut : DRAFT) : Import METS/TEI pour Revues.org et OpenEditionBooks
 ## Description de l’archive zip contenant les fichiers 
-L’archive zip doit contenir :
-* à la racine de l’archive, **un fichier METS** nommé **"MANIFEST.xml"** ;
-* à la racine de l’archive, **un répertoire "files"** contenant les illustrations utilisées dans les articles/chapitres et l’image de couverture de l’ouvrage ;
-* à la racine de l’archive, **un répertoire "sources"** contenant les fichiers de chaque articles/chapitre au format XML/TEI, Word le cas échéant, et PDF (PDF basse définition en cas de numérisation, PDF éditeur en mode texte sinon). Ce répertoire contient également le PDF complet du volume. 
+À sa racine, l’archive zip doit contenir :
+* **un fichier METS** nommé **"MANIFEST.xml"** ;
+* **un répertoire "files"** contenant les illustrations utilisées dans les articles/chapitres et l’image de couverture de l’ouvrage ;
+* **un répertoire "sources"** contenant les fichiers de chaque articles/chapitre au format XML/TEI, Word le cas échéant, et PDF (PDF basse définition en cas de numérisation, PDF éditeur en mode texte sinon). Ce répertoire contient également le PDF complet du volume. 
 
 
 
