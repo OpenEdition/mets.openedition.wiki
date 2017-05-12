@@ -346,7 +346,7 @@ Elles ne sont pas nécessaires, car elles sont déjà incluses dans les fichiers
 Les métadonnées du type “souspartie” sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.  
 Xpath : //mods:titleInfo/mods:title
 
-■ **Les documents annexes**
+■ **Les documents annexes : couverture, quatrième de couverture, image d'accroche et fichier annexe**
 
 Les métadonnées des types "couverture1", "couverture4", "tdm", “imageaccroche”, "facsimile" et “fichierannexe”** sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre. 
  
@@ -365,7 +365,7 @@ _Par exemple :_
 
           <mods:titleInfo>
 
-            <mods:title>Image de couverture</mods:title>
+            <mods:title>Titre de l'image de couverture</mods:title>
 
           </mods:titleInfo>
 
@@ -381,7 +381,7 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "couverture1" :
 
        ...
 
-         <mets:div TYPE="couverture1" ORDER="Z" LABEL="Image de couverture" DMDID="X">
+         <mets:div TYPE="couverture1" ORDER="Z" LABEL="Titre de l'image de couverture" DMDID="X">
 
              <mets:fptr FILEID="Y" />
 
@@ -414,18 +414,18 @@ Et que l'on retrouve dans la `<mets:fileSec>`:
     </mets:fileSec>
 
 
-_Rappel sur les documents annexes :_
+_Rappel concernant les documents annexes :_
 
 * **Pour OpenEdition Books**
 
-♦ Au niveau du volume, OpenEdition Books admets les types "couverture1", "couverture4", "tdm" et "facsimile".
+♦ Au niveau du volume, OpenEdition Books admet les types "couverture1", "couverture4", "tdm" et "facsimile".
 
-♦ Au niveau de l'unité éditoriale, OpenEdition Books admets le type "facsimile".
+♦ Au niveau de l'unité éditoriale, OpenEdition Books admet le type "facsimile".
 
 * **Pour Revues.org**
 
-♦ Au niveau du volume, Revues.org admets les types "couverture1" et "fichierannexe".
+♦ Au niveau du volume, Revues.org admet les types "couverture1" et "fichierannexe".
 
-♦ Au niveau de l'unité éditoriale, Revues.org admets les types "imageaccroche", "facsimile" et “fichierannexe”.
+♦ Au niveau de l'unité éditoriale, Revues.org admet les types "imageaccroche", "facsimile" et “fichierannexe”.
 
 
