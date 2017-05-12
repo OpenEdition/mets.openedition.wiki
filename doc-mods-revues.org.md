@@ -59,35 +59,6 @@ Les éléments d'indexation doivent être placés dans des balises `<mods:subjec
 ■ **Introduction d'une sous-partie**
 
 La balise `<mods:note>` permettra de renseigner l'éventuel texte d’introduction d'une sous-partie.
- 
-■ **Image d'accroche**
 
-Pour le type "imageaccroche", on peut créer une `<dmdSec>` avec seulement le titre de cette image d'accroche :
-
-    <mets:dmdSec ID="XXX5">
-
-      <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
-
-        <mets:xmlData>
-
-          <mods:titleInfo>
-
-            <mods:title>Image d'accroche</mods:title>
-
-          </mods:titleInfo>
-
-        </mets:xmlData>
-
-      </mets:mdWrap>
-
-    </mets:dmdSec>
-
-Lorsque l'image d'accroche est déclarée dans la `<structMap>` de cette manière :
-
-    <mets:structMap>
-
-        ...
-
-          <mets:div TYPE="imageaccroche" ORDER="12" LABEL="Image d’accroche" DMDID="XXX5">
 
   
