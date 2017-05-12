@@ -62,7 +62,7 @@ La balise `<mods:note>` permettra de renseigner l'éventuel texte d’introducti
  
 ■ **Image d'accroche**
 
-Pour le type "imageaccroche", on peut créer une `<dmdSec>` avec seulement le titre "Image d'accroche" :
+Pour le type "imageaccroche", on peut créer une `<dmdSec>` avec seulement le titre de cette image d'accroche :
 
     <mets:dmdSec ID="XXX5">
 
@@ -88,6 +88,6 @@ Lorsqu'il est déclaré dans la `<structMap>` de cette manière :
 
         ...
 
-          <mets:div TYPE="imageaccroche" ORDER="12" LABEL="Image d’accoroche" DMDID="XXX5">
+          <mets:div TYPE="imageaccroche" ORDER="12" LABEL="Image d’accroche" DMDID="XXX5">
 
   
