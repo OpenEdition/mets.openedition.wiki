@@ -8,7 +8,7 @@ xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type="given"]
 * Description :   
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:description.  
-Le contenu de ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`).     
+Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`).     
 Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA. _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 
@@ -91,7 +91,7 @@ xpath : ./mods:abstract[@xml:lang="LANG-ISO639-1"][not(@type="excerpt")]
 où LANG-ISO639-1 correspond à la langue du résumé selon la norme ISO639-1 (fr, en, de...).
 
 Le champ est répétable avec des valeurs de xml:lang différentes si le texte est traduit dans plusieurs langues.
-Le contenu de ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
 
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
@@ -99,7 +99,7 @@ _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 xpath : ./mods:abstract[@type="excerpt"]
 
-L’extrait du livre est utilisé en l’absence de résumé. Le contenu de ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+L’extrait du livre est utilisé en l’absence de résumé. Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
 
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
@@ -107,7 +107,7 @@ _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 xpath : ./mods:note[@type="publisher"]
 
-Le contenu de ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
 
 
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
@@ -121,7 +121,7 @@ xpath : ./mods:note[@xml:lang="LANG-ISO639-1"][not(@type="publisher")]
 où LANG-ISO639-1 correspond à la langue de la note selon la norme ISO639-1 (fr, en, de...).
 
 Le champ est répétable avec des valeurs de xml:lang différentes si le texte est traduit dans plusieurs langues.
-Le contenu de ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
 
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
