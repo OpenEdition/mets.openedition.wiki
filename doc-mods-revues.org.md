@@ -36,8 +36,7 @@ xpath : ./mods:accessCondition
 
 xpath : './mets:xmlData/mods:note[not(@type="publisher")]'[@xml:lang="LANG-ISO639-1"]
 
-Où LANG-ISO639-1 correspond à la langue du résumé selon la norme ISO639-1 (fr, en, de...).
-
+Où LANG-ISO639-1 correspond à la langue de l'introduction selon la norme ISO639-1 (fr, en, de...).
 Le champ est répétable avec des valeurs de xml:lang différentes si le titre est traduit dans plusieurs langues.
 Le contenu de ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
 
