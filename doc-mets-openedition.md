@@ -1,9 +1,9 @@
 # ATTENTION, CE DOCUMENT N'EST PAS ENCORE VALIDÉ (statut : DRAFT) : Import METS/TEI pour Revues.org et OpenEditionBooks
-## Description de l’archive zip contenant les fichiers 
-À sa racine, l’archive zip doit contenir :
+## Description de l’archive ZIP contenant les fichiers 
+À sa racine, l’archive ZIP doit contenir :
 * **un fichier METS** nommé **"MANIFEST.xml"** ;
-* **un répertoire "files"** contenant les illustrations utilisées dans les articles/chapitres et l’image de couverture de l’ouvrage ;
-* **un répertoire "sources"** contenant les fichiers de chaque articles/chapitre au format XML/TEI, Word le cas échéant, et PDF (PDF basse définition en cas de numérisation, PDF éditeur en mode texte sinon). Ce répertoire contient également le PDF complet du volume. 
+* **un répertoire "files"** contenant les illustrations utilisées dans les articles/chapitres, ainsi que l’image de couverture du volume ;
+* **un répertoire "sources"** contenant les fichiers de chaque articles/chapitre au format XML/TEI, Word le cas échéant, et PDF (PDF basse définition en cas de numérisation, PDF éditeur en mode texte sinon). Ce répertoire peut également contenir le PDF complet du volume. 
 
 
 
@@ -111,7 +111,7 @@ Les volumes comportent souvent des incohérences entre la table des matières et
 
 ***
 ### `<fileSec>`
-Chaque fichier contenu dans l’archive zip doit être décrit dans cette section dans une balise `<mets:file>`. 
+Chaque fichier contenu dans l’archive ZIP doit être décrit dans cette section dans une balise `<mets:file>`. 
 1. Les attributs obligatoires de `<mets:file>` sont :
 * ID : un identifiant unique ;
 * MIMETYPE : le type mime du fichier ;
@@ -123,7 +123,7 @@ Chaque fichier contenu dans l’archive zip doit être décrit dans cette sectio
 3. Chaque balise `<mets:file>` doit contenir une balise `<mets:FLocat>` pointant vers le fichier. 
 Deux attributs sont obligatoires :
 * LOCTYPE : URL ;
-* xlink:href : chemin relatif vers le fichier dans l'archive zip.
+* xlink:href : chemin relatif vers le fichier dans l'archive ¨ZIP.
 
 
 _Exemple : fac-similé d’un document :_
