@@ -142,7 +142,9 @@ Les éléments d'indexation doivent être placés dans des balises `<mods:subjec
   ► Prénom : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="given"]
 
 
-■ **Pour les 4 types "couverture1", "couverture4", "tdm", "facsimile" :**
+■ **Les documents annexes**
+
+Il en existe quatre types pour OpenEdition Books : "couverture1", "couverture4", "tdm" et "facsimile".
 
 Il faut créer une `<dmdSec>` toujours identique et définie par le type de document (cf ci-dessous) et y faire référence via l'attribut DMDID des éléments `<div>` correspondants.
 
@@ -173,6 +175,11 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "couverture1" :
        ...
 
          <mets:div TYPE="couverture1" ORDER="12" LABEL="image de couverture" DMDID="XXX1">
+
+_Pour rappel : _
+La couverture doit être au format image JPG ou PNG. La taille minimale des images de couverture doit être de 1400 px de large et la résolution de 300 dpi. Une image de couverture trop lourde ne sera pas correctement
+prise en charge par Lodel : vous pouvez cependant proposer des fichiers allant jusqu’à
+3000 px de large.
 
 ♦ **Quatrième de couverture :**
 
