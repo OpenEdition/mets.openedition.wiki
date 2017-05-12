@@ -38,7 +38,7 @@ xpath : './mets:xmlData/mods:note[not(@type="publisher")]'[@xml:lang="LANG-ISO63
 
 Où LANG-ISO639-1 correspond à la langue de l'introduction selon la norme ISO639-1 (fr, en, de...).
 Le champ est répétable avec des valeurs de xml:lang différentes si le titre est traduit dans plusieurs langues.
-Le contenu de ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
+Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
 
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
@@ -58,11 +58,11 @@ Les éléments d'indexation doivent être placés dans des balises `<mods:subjec
 
 ■ **Introduction d'une sous-partie**
 
-Dans certains cas, la balise `<mods:note>` permettra de renseigner un éventuel texte d’introduction d'une sous-partie.
+La balise `<mods:note>` permettra de renseigner l'éventuel texte d’introduction d'une sous-partie.
  
 ■ **Image d'accroche**
 
-Pour le type "imageaccroche", on peut créer une `<dmdSec>` avec seulement le titre :
+Pour le type "imageaccroche", on peut créer une `<dmdSec>` avec seulement le titre "Image d'accroche" :
 
     <mets:dmdSec ID="XXX5">
 
