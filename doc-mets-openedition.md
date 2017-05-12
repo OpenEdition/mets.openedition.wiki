@@ -343,7 +343,7 @@ Elles ne sont pas nécessaires, car elles sont déjà incluses dans les fichiers
 
 ■ **Les sous-parties **
 
-Les métadonnées du type “souspartie”,sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.  
+Les métadonnées du type “souspartie” sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre.  
 Xpath : //mods:titleInfo/mods:title
 
 ■ **Les documents annexes**
@@ -365,7 +365,9 @@ _Rappel sur les documents annexes :_
 ♦ Au niveau de l'unité éditoriale, Revues.org admets les types "imageaccroche", "facsimile" et “fichierannexe”.
 
 
-Par exemple : **Couverture :**
+_Par exemple :_ 
+
+**Pour la couverture :**
 
     <mets:dmdSec ID="X">
 
@@ -405,11 +407,11 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "couverture1" :
 
 Et que l'on retrouve dans la `<mets:fileSec>`:
 
-   <mets:fileSec>
+    <mets:fileSec>
 
-       ...
+        ...
 
-         <mets:fileGrp ID="img_files">
+          <mets:fileGrp ID="img_files">
 
 	        <mets:file ID="Y" MIMETYPE="image/png" CHECKSUM="W" CHECKSUMTYPE="WW">
 
@@ -417,9 +419,9 @@ Et que l'on retrouve dans la `<mets:fileSec>`:
 
 		</mets:file>
 
-	</mets:fileGrp>
+	 </mets:fileGrp>
 
-      ...
+       ...
 
     </mets:fileSec>
 
