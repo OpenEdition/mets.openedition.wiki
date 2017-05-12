@@ -351,7 +351,7 @@ _Par exemple pour une sous-partie dans une revue :_
 
     <mets:dmdSec ID="Z">
 
-	<mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
+	  <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
 		<mets:xmlData>
 
@@ -363,7 +363,7 @@ _Par exemple pour une sous-partie dans une revue :_
 
 		</mets:xmlData>
 
-	</mets:mdWrap>
+	  </mets:mdWrap>
 
     </mets:dmdSec>
 
@@ -371,7 +371,7 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "souspartie"
 
     <mets:structMap>
 
-	<mets:div TYPE="numero" DMDID="X">		
+	  <mets:div TYPE="numero" DMDID="X">		
 							
 		<mets:div TYPE="souspartie" ORDER="1" LABEL="Titre de la sous-partie" DMDID="Z">
 
@@ -385,7 +385,7 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "souspartie"
 
 		</mets:div>
 
-	</mets:div>			
+	  </mets:div>			
 	
     </mets:structMap> 
 
