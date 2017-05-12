@@ -351,7 +351,7 @@ _Par exemple pour une sous-partie dans une revue :_
 
     <mets:dmdSec ID="Z">
 
-	  <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
+	   <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
 		<mets:xmlData>
 
@@ -363,7 +363,7 @@ _Par exemple pour une sous-partie dans une revue :_
 
 		</mets:xmlData>
 
-	  </mets:mdWrap>
+	   </mets:mdWrap>
 
     </mets:dmdSec>
 
