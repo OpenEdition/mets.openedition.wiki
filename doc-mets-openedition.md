@@ -126,7 +126,7 @@ Deux attributs sont obligatoires :
 * xlink:href : chemin relatif vers le fichier dans l'archive ¨ZIP.
 
 
-_Exemple : fac-similé d’un document :_
+_Exemple : fac-similé d’un article (pour Revues.org) :_
 
     <mets:fileSec>
           
@@ -149,9 +149,9 @@ Le fichier décrit ici est un PDF nommé “7-24”. L'identifiant de la section
 
        <mets:div TYPE="numero" DMDID="ID_2001_05_1">
 
-            <mets:div TYPE="souspartie" ORDER="2" LABEL="Antropologia e profisses" DMDID="ID_2001_05_1-section1">
+            <mets:div TYPE="souspartie" ORDER="2" LABEL="titre de la sous-partie" DMDID="ID_2001_05_1-section1">
 
-                <mets:div TYPE="article" ORDER="1" LABEL="Trabalho">
+                <mets:div TYPE="article" ORDER="1" LABEL="Titre de l'article">
 
                     <mets:fptr FILEID="ID7-24-tei1"/>
 
