@@ -274,14 +274,22 @@ _Par exemple :_
  
      </mets:structMap>
 
-Lorsqu'on retrouve l'ID de ce pdf dans `<mets:fileSec>`
+Lorsqu'on retrouve l'identifiant de ce pdf dans `<mets:fileSec>`:
+
     <mets:fileSec>
+
       <mets:fileGrp ID="pdf_files">
+
          <mets:file ID="ifpo1-pdf" MIMETYPE="application/pdf" GROUPID="ifpo1" CHECKSUM="527373ff4d089fdf38d4d2794ecd8787" CHECKSUMTYPE="MD5">
+
                 <mets:FLocat LOCTYPE="URL" xlink:href="sources/ifpo1.pdf" />
+
          </mets:file>
+
       </mets:fileGrp>
+
     </mets:fileSec>
+
 
 **II) Les éléments du format MODS**
 
