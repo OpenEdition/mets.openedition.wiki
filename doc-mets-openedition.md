@@ -274,7 +274,7 @@ _Par exemple :_
  
      </mets:structMap>
 
-Lorsqu'on retrouve l'identifiant de ce pdf dans `<mets:fileSec>`:
+Lorsqu'on retrouve l'identifiant de ce pdf (FILEID="YYYY") dans `<mets:fileSec>`:
 
     <mets:fileSec>
 
