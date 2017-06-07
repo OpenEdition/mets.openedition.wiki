@@ -242,7 +242,7 @@ Toutes les informations descriptives du volume doivent être présentées au for
 
 _Exemple_ : _le fac-similé au niveau du volume :_
 
-    <mets:dmdSec ID="XXXX">
+    <mets:dmdSec ID="ifpo1-facsimile">
 
         <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
 
@@ -260,22 +260,28 @@ _Exemple_ : _le fac-similé au niveau du volume :_
 
     </mets:dmdSec>
 
-Où ID=”XXXX” renvoie dans `<structMap>`, à `<mets:div DMDID=”XXXX”>`.
+Où ID="XXXX" renvoie dans `<structMap>`, à `<mets:div DMDID >`.
 
 _Par exemple :_
 
      <mets:structMap>
 
-            <mets:div TYPE="facsimile" ORDER="2" DMDID="XXXX">
+            <mets:div TYPE="facsimile" ORDER="2" LABEL="fac-similé" DMDID="ifpo1-facsimile">
 
-                <mets:fptr FILEID="ID7-24-pdf1"/>
+                <mets:fptr FILEID="ifpo1-pdf"/>
 
             </mets:div>
  
      </mets:structMap>
 
-
-
+Lorsqu'on retrouve l'ID de ce pdf dans `<mets:fileSec>`
+    <mets:fileSec>
+      <mets:fileGrp ID="pdf_files">
+         <mets:file ID="ifpo1-pdf" MIMETYPE="application/pdf" GROUPID="ifpo1" CHECKSUM="527373ff4d089fdf38d4d2794ecd8787" CHECKSUMTYPE="MD5">
+                <mets:FLocat LOCTYPE="URL" xlink:href="sources/ifpo1.pdf" />
+         </mets:file>
+      </mets:fileGrp>
+    </mets:fileSec>
 
 **II) Les éléments du format MODS**
 
