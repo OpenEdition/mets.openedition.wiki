@@ -142,7 +142,7 @@ _Exemple : fac-similé d’un article (pour Revues.org) :_
 
     </mets:fileSec>
 
-Le fichier décrit ici est un PDF nommé “7-24”. L'identifiant de la section `<fileSec>` de ce PDF (soit "ID7-24-pdf1")  est également présent dans `<structMap>`:
+Le fichier décrit ici est un PDF nommé “7-24”. L'identifiant de la section `<fileSec>` de ce PDF (soit "ID7-24-pdf1")  est présent dans `<structMap>`:
 
 
     <mets:structMap>
