@@ -240,7 +240,7 @@ En revanche, les éléments `<dmdSec>` peuvent être omis pour les éléments de
 Toutes les informations descriptives du volume doivent être présentées au format MODS dans l'élément METS suivant :
 /mets:mets/mets:dmdSec[@ID="IDNUMERO"]/mets:mdWrap/mets:xmlData
 
-_Exemple_ : _le fac-similé au niveau du volume :_
+_Exemple_ : _le fac-similé au niveau du volume pour OpenEditon Books :_
 
     <mets:dmdSec ID="livre1-facsimile">
 
@@ -250,7 +250,7 @@ _Exemple_ : _le fac-similé au niveau du volume :_
 
                 <mods:titleInfo>
 
-                    <mods:title>Titre du facsimile</mods:title>
+                    <mods:title>Titre du fac-similé</mods:title>
 
                 </mods:titleInfo>
 
