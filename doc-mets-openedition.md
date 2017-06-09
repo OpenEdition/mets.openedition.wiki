@@ -350,10 +350,7 @@ xpath : ./mods:subject[@authority="motsclesde"]/mods:topic
 xpath : ./mods:subject[@authority="motscleses"]/mods:topic
 * Palavras chaves :  
 xpath : ./mods:subject[@authority="motsclespt"]/mods:topic
-* Entrée d'index thématique :  
-xpath : ./mods:subject[@authority="theme"]/mods:topic
-* Entrée d'index géographique :   
-xpath : ./mods:subject[@authority="geographie"]/mods:topic
+
 
 ■ **Les métadonnées des unités éditoriales (article, chapitre, etc.)**
 
