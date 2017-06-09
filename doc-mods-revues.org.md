@@ -1,38 +1,38 @@
 # La documentation MODS spécifique à Revues.org
 
-■ **ISBN**
+## ISBN
 
 xpath : ./mods:identifier[@type="isbn"]
 
-■ **Date de publication électronique**
+## Date de publication électronique
 
 xpath : ./mods:originInfo/mods:dateIssued[@encoding="w3cdtf"]
 
 Sous la forme YYYY-MM-DD.
 
-■ **Date de publication papier**
+##Date de publication papier
 
 xpath : ./mods:originInfo/mods:dateOther[@encoding="w3cdtf"]
 
 Sous la forme YYYY-MM-DD.
 
-■ **Numéro du volume dans la revue**
+##Numéro du volume dans la revue
 
 xpath : ./mods:identifier[@type="issue number"]
 
-■ **Langue du volume**
+##Langue du volume
 
 xpath : ./mods:language[@usage="primary"]/mods:languageTerm
 
 La langue doit être exprimée selon la norme ISO639-1 (fr, en, de...).
 
-■ **Licence**
+##Licence
 
 _(Habituellement la licence est choisie au niveau du site et s'applique à tous les volumes. Si vous désirez une licence spécifique pour un volume particulier, nous vous remercions de contacter revues@openedition.org.)_
 
 xpath : ./mods:accessCondition
 
-■ **Introduction du volume (4e de couverture)**
+##Introduction du volume (4e de couverture)
 
 xpath : './mets:xmlData/mods:note[not(@type="publisher")]'[@xml:lang="LANG-ISO639-1"]
 
@@ -42,12 +42,12 @@ Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<e
 
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
-■ **Note de la rédaction au sujet de la publication**
+##Note de la rédaction au sujet de la publication
 
 xpath : './mets:xmlData/mods:note[@type="publisher"]'
 
 
-■ **Indexation**
+##Indexation
 
 Les éléments d'indexation doivent être placés dans des balises `<mods:subjects>`, distingués par un attribut "authority" :
 
@@ -59,7 +59,7 @@ xpath : ./mods:subject[@authority="theme"]/mods:topic
 xpath : ./mods:subject[@authority="geographie"]/mods:topic
 
 
-■ **Introduction d'une sous-partie**
+##Introduction d'une sous-partie
 
 La balise `<mods:note>` permettra de renseigner l'éventuel texte d’introduction d'une sous-partie.
 
