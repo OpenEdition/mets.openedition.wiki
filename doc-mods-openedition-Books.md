@@ -141,7 +141,8 @@ Les éléments d'indexation doivent être placés dans des balises `<mods:subjec
 
 ► cet index ne doit contenir qu'une seule entrée **
 
-► cet index ne peut contenir que [les codes Bisac retenus par OpenEdition] (entrees-bisac-openedition)
+► cet index ne peut contenir que [les codes Bisac retenus par OpenEdition](entrees-bisac-openedition)
+
 **entrées**             **description**
 ARC		ARCHITECTURE
 ARC000000		ARCHITECTURE / General
