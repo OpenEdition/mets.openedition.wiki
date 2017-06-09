@@ -36,15 +36,17 @@ xpath : ./mods:name[mods:role/mods:roleTerm/text()="translator"]/mods:descriptio
 
 ## ISBN HTML
 
-_Il ne s'agit pas d'un véritable ISBN, mais d'un code qui est fourni uniquement par OpenEdition._
+xpath : ./mods:identifier[@type="htmlisbn"]  
 
-xpath : ./mods:identifier[@type="htmlisbn"]
+_Il ne s'agit pas d'un véritable ISBN, mais d'un code qui est fourni uniquement par OpenEdition._
 
 ## Co-éditeur
 
+xpath : ./mods:originInfo/mods:publisher  
+
 On n'indique pas dans le fichier METS l'éditeur principal du livre car celui-ci est défini à un niveau plus général dans le système d'information.
 On renseigne par contre les éventuels co-éditeurs sous la forme suivante :  
-xpath : ./mods:originInfo/mods:publisher
+
 
 ## Année d'édition
 
@@ -64,13 +66,13 @@ xpath : ./mods:part/mods:detail/mods:number
 
 ## Langue principale du livre
 
+xpath : ./mods:language[@usage="primary"]/mods:languageTerm[@type="code"]  
 La langue doit être exprimée selon la norme ISO639-1 (fr, en, de...)  
-xpath : ./mods:language[@usage="primary"]/mods:languageTerm[@type="code"]
 
 ## Langue secondaire du livre
 
+xpath : ./mods:language[not(@usage)]/mods:languageTerm[@type="code"]  
 La langue doit être exprimée selon la norme ISO639-1 (fr, en, de...)  
-xpath : ./mods:language[not(@usage)]/mods:languageTerm[@type="code"]
 
 ## Licence
 
@@ -131,16 +133,18 @@ Les éléments d'indexation doivent être placés dans des balises `<mods:subjec
 
 ### Personnes citées :
 
-* Nom de famille : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="family"]  
-* Prénom : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="given"]
+* Nom de famille :  
+xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="family"]  
+* Prénom :  
+xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="given"]
 
 ### Bisac :   
 xpath : ./mods:subject[@authority="bisac"]/mods:topic
 
 **Attention :**
 
-* cet index ne doit contenir qu'une seule entrée  
-* cet index ne peut contenir que [les codes Bisac retenus par OpenEdition](entrees-bisac-openedition)
+* cet index ne doit contenir qu'une seule entrée ;  
+* cet index ne peut contenir que [les codes Bisac retenus par OpenEdition](entrees-bisac-openedition).
 
 
 ### ISI :  
