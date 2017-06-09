@@ -471,7 +471,7 @@ Et que l'on retrouve dans la `<mets:fileSec>`:
     </mets:fileSec>
 
 
-_Rappel concernant les documents annexes :_
+_Rappel concernant les documents annexes (types de la classe "fichiers"):_
 
 * **Pour OpenEdition Books**
 
