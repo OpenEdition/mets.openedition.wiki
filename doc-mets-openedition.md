@@ -274,7 +274,7 @@ _Par exemple :_
  
      </mets:structMap>
 
-Et où l'on retrouve l'identifiant de ce PDF (FILEID="YYYY") dans `<mets:fileSec>`:
+On retrouve l'identifiant de ce PDF (FILEID="YYYY") dans `<mets:fileSec>`:
 
     <mets:fileSec>
 
@@ -337,7 +337,7 @@ xpath : ./mets:xmlData/mods:physicalDescription/mods:note
 
 ■ **Indexation**
 
-Les éléments d'indexations doivent être placés dans des balises <mods:subjects>, distingués par un attribut authority et parfois xml:lang 
+Les éléments d'indexations doivent être placés dans des balises `<mods:subjects>`, distingués par un attribut authority et parfois xml:lang 
 * Mots-clés en français :  
 xpath : ./mods:subject[@authority="motsclesfr"]/mods:topic
 * Keywords :  
@@ -350,6 +350,10 @@ xpath : ./mods:subject[@authority="motsclesde"]/mods:topic
 xpath : ./mods:subject[@authority="motscleses"]/mods:topic
 * Palavras chaves :  
 xpath : ./mods:subject[@authority="motsclespt"]/mods:topic
+* Entrée d'index thématique :  
+xpath : ./mods:subject[@authority="theme"]/mods:topic
+* Entrée d'index géographique :   
+xpath : ./mods:subject[@authority="geographie"]/mods:topic
 
 ■ **Les métadonnées des unités éditoriales (article, chapitre, etc.)**
 
@@ -471,7 +475,7 @@ Et que l'on retrouve dans la `<mets:fileSec>`:
     </mets:fileSec>
 
 
-_Rappel concernant les documents annexes (types de la classe "fichiers"):_
+_Rappel concernant les documents annexes :_
 
 * **Pour OpenEdition Books**
 
