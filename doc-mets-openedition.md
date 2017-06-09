@@ -109,7 +109,7 @@ _Remarque :_ les types "index" et "adressebibliographique" sont réservés aux o
 * facsimile
 * tdm
 
-_Remarque :_au niveau du volume, OpenEdition Books admet les types "couverture1", "couverture4", "tdm" et "facsimile". Au niveau de l'unité éditoriale, OpenEdition Books admet le type "facsimile".
+_Remarque :_ au niveau du volume, OpenEdition Books admet les types "couverture1", "couverture4", "tdm" et "facsimile". Au niveau de l'unité éditoriale, OpenEdition Books admet le type "facsimile".
 
 **3. _Types de la classe "publications"_**
 * livre
