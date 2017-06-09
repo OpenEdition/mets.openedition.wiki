@@ -415,7 +415,7 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "souspartie"
 
 ■ **Les fichiers annexes : couverture, quatrième de couverture, image d'accroche, fac-similé et table des matières**
 
-Les métadonnées des types "couverture1", "couverture4", "tdm", “imageaccroche” et "facsimile"** sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre. 
+Les métadonnées des types "couverture1", "couverture4", "tdm", “imageaccroche” et "facsimile" sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre. 
  
 Xpath : //mods:titleInfo/mods:title
 
