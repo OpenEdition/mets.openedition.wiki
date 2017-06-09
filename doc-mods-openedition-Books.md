@@ -89,7 +89,7 @@ Cet élément ne peut contenir que les licences retenues par OpenEdition :
 
 ## Résumé du livre
 
-xpath : ./mods:abstract[@xml:lang="LANG-ISO639-1"][not(@type="excerpt")]
+xpath : ./mods:abstract[@xml:lang="LANG-ISO639-1"][not(@type="excerpt")]  
 où LANG-ISO639-1 correspond à la langue du résumé selon la norme ISO639-1 (fr, en, de...).
 
 Le champ est répétable avec des valeurs de xml:lang différentes si le texte est traduit dans plusieurs langues.
@@ -141,8 +141,7 @@ xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@ty
 ### Bisac :   
 xpath : ./mods:subject[@authority="bisac"]/mods:topic
 
-**Attention :**
-
+_Remarque :_  
 * cet index ne doit contenir qu'une seule entrée ;  
 * cet index ne peut contenir que [les codes Bisac retenus par OpenEdition](entrees-bisac-openedition).
 
@@ -150,13 +149,13 @@ xpath : ./mods:subject[@authority="bisac"]/mods:topic
 ### ISI :  
 xpath : ./mods:subject[@authority="isi"]/mods:topic
 
-**Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition**  
+_Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition_  
 (Ne peut contenir que les éléments ISI retenus par OpenEdition)
 
 ### Index Openedition :  
 xpath : ./mods:subject[@authority="openedition"]/mods:topic
 
-**Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition**  
+_Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition_ 
 (Ne peut contenir que les codes OpenEdition définis par OpenEdition)
 
 
