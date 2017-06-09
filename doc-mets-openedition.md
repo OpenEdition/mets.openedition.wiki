@@ -76,7 +76,7 @@ Les volumes comportent souvent des incohérences entre la table des matières et
 2. _Types de la classe "fichiers"_
 * couverture1
 * imageaccroche
-* fichierannexe
+* facsimile
 
 3. _Types de la classe "publications"_
 * souspartie
