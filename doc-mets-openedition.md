@@ -475,7 +475,7 @@ Et que l'on retrouve dans la `<mets:fileSec>`:
     </mets:fileSec>
 
 
-_Rappel concernant les documents annexes :_
+_Rappel concernant les documents annexes (types de la classe "fichiers"):_
 
 * **Pour OpenEdition Books**
 
@@ -485,7 +485,7 @@ _Rappel concernant les documents annexes :_
 
 * **Pour Revues.org**
 
-♦ Au niveau du volume, Revues.org admet le type "couverture1".
+♦ Au niveau du volume, Revues.org admet le type "couverture1", "imageaccroche" et "facsimile".
 
 ♦ Au niveau de l'unité éditoriale, Revues.org admet les types "imageaccroche" et "facsimile".
 
