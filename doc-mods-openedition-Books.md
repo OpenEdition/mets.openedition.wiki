@@ -136,9 +136,12 @@ Les éléments d'indexation doivent être placés dans des balises `<mods:subjec
   ► Prénom : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="given"]
 
 * Bisac : xpath : ./mods:subject[@authority="bisac"]/mods:topic
+
 **Attention :**
+
 ► cet index ne doit contenir qu'une seule entrée **
-► cet index ne peut contenir que les codes Bisac retenus par OpenEdition :
+
+► cet index ne peut contenir que [les codes Bisac retenus par OpenEdition] (entrees-bisac-openedition)
 **entrées**             **description**
 ARC		ARCHITECTURE
 ARC000000		ARCHITECTURE / General
