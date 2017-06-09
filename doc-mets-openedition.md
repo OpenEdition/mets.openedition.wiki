@@ -64,8 +64,9 @@ Les volumes comportent souvent des incohérences entre la table des matières et
 
 **III. Types autorisés dans la `<structMap>`**
 
-**A. Pour Revues.org**
-1. _Types de la classe "textes"_
+**A. Pour Revues.org**  
+
+**1. _Types de la classe "textes"_**
 * editorial
 * article
 * compterendu
@@ -75,7 +76,7 @@ Les volumes comportent souvent des incohérences entre la table des matières et
 
 _Remarque :_ "notedelecture" n'est plus utilisé (excepté par les revues ayant un historique avec ce type de document). Aujourd'hui c'est "compterendu" qui remplace "notedelecture".
                 
-2. _Types de la classe "fichiers"_
+**2. _Types de la classe "fichiers"_**
 * couverture1
 * imageaccroche
 * facsimile  
@@ -84,13 +85,13 @@ _Remarque :_
     ♦ Au niveau du volume, Revues.org admet le type "couverture1", "imageaccroche" et "facsimile".  
     ♦ Au niveau de l'unité éditoriale, Revues.org admet les types "imageaccroche" et "facsimile".
 
-3. _Types de la classe "publications"_
+**3. _Types de la classe "publications"_**
 * souspartie
 * numero
 
 **B. Pour OpenEdition Books**
 
-1. _Types de la classe "textes"_
+**1. _Types de la classe "textes"_**
 * avantpropos
 * preface
 * chapitre
@@ -104,7 +105,7 @@ _Remarque :_
 
 _Remarque :_ les types "index" et "adressebibliographique" sont réservés aux ouvrages issus de numérisation.
 
-2. _Types de la classe "fichiers"_
+**2. _Types de la classe "fichiers"_**
 * couverture1
 * couverture4
 * facsimile
@@ -114,7 +115,7 @@ _Remarque :_
     ♦ Au niveau du volume, OpenEdition Books admet les types "couverture1", "couverture4", "tdm" et "facsimile".  
     ♦ Au niveau de l'unité éditoriale, OpenEdition Books admet le type "facsimile".
 
-3. _Types de la classe "publications"_
+**3. _Types de la classe "publications"_**
 * livre
 * souspartie
 
