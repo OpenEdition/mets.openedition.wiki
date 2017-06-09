@@ -599,276 +599,543 @@ FOR033000		(FOREIGN LANGUAGE STUDY / Ancient Languages)
 
 ## HIS		(HISTORY)
 
-HIS000000		HISTORY / General
-HIS001000		HISTORY / Africa / General
-HIS001010		HISTORY / Africa / Central
-HIS001020		HISTORY / Africa / East
-HIS001030		HISTORY / Africa / North
-HIS001040		HISTORY / Africa / South / General
-HIS001050		HISTORY / Africa / West
-HIS002000		HISTORY / Ancient / General
-HIS002010		HISTORY / Ancient / Greece
-HIS002020		HISTORY / Ancient / Rome
-HIS002030		HISTORY / Ancient / Egypt
-HIS003000		HISTORY / Asia / General
-HIS004000		HISTORY / Australia & New Zealand
-HIS005000		HISTORY / Europe / Baltic States
-HIS006000		HISTORY / Canada / General
-HIS006010		HISTORY / Canada / Pre-Confederation (to 1867)
-HIS006020		HISTORY / Canada / Post-Confederation (1867-)
-HIS007000		HISTORY / Latin America / Central America
-HIS008000		HISTORY / Asia / China
-HIS009000		HISTORY / Middle East / Egypt
-HIS010000		HISTORY / Europe / General
-HIS010010		HISTORY / Europe / Eastern
-HIS010020		HISTORY / Europe / Western
-HIS012000		HISTORY / Europe / Former Soviet Republics
-HIS013000		HISTORY / Europe / France
-HIS014000		HISTORY / Europe / Germany
-HIS015000		HISTORY / Europe / Great Britain
-HIS016000		HISTORY / Historiography
-HIS017000		HISTORY / Asia / India & South Asia
-HIS018000		HISTORY / Europe / Ireland
-HIS019000		HISTORY / Middle East / Israel
-HIS020000		HISTORY / Europe / Italy
-HIS021000		HISTORY / Asia / Japan
-HIS022000		HISTORY / Jewish
-HIS023000		HISTORY / Asia / Korea
-HIS024000		HISTORY / Latin America / General
-HIS025000		HISTORY / Latin America / Mexico
-HIS026000		HISTORY / Middle East / General
-HIS027000		HISTORY / Military / General
-HIS027010		HISTORY / Military / Biological & Chemical Warfare
-HIS027020		HISTORY / Military / Korean War
-HIS027030		HISTORY / Military / Nuclear Warfare
-HIS027040		HISTORY / Military / Persian Gulf War (1991)
-HIS027050		HISTORY / Military / Pictorial
-HIS027060		HISTORY / Military / Strategy
-HIS027070		HISTORY / Military / Vietnam War
-HIS027080		HISTORY / Military / Weapons
-HIS027090		HISTORY / Military / World War I
-HIS027100		HISTORY / Military / World War II
-HIS027110		HISTORY / Military / United States
-HIS027120		HISTORY / Military / Veterans
-HIS027130		HISTORY / Military / Other
-HIS027140		HISTORY / Military / Aviation
-HIS027150		HISTORY / Military / Naval
-HIS027160		HISTORY / Military / Canada
-HIS027170		HISTORY / Military / Iraq War (2003-)
-HIS027180		HISTORY / Military / Special Forces
-HIS027190		HISTORY / Military / Afghan War (2001-)
-HIS028000		HISTORY / Native American
-HIS029000		HISTORY / North America
-HIS030000		HISTORY / Reference
-HIS031000		HISTORY / Revolutionary
-HIS032000		HISTORY / Europe / Russia & the Former Soviet Union
-HIS033000		HISTORY / Latin America / South America
-HIS035000		HISTORY / Study & Teaching
-HIS036000		HISTORY / United States / General
-HIS036010		HISTORY / United States / State & Local / General
-HIS036020		HISTORY / United States / Colonial Period (1600-1775)
-HIS036030		HISTORY / United States / Revolutionary Period (1775-1800)
-HIS036040		HISTORY / United States / 19th Century
-HIS036050		HISTORY / United States / Civil War Period (1850-1877)
-HIS036060		HISTORY / United States / 20th Century
-HIS036070		HISTORY / United States / 21st Century
-HIS036080		HISTORY / United States / State & Local / Middle Atlantic (DC, DE, MD, NJ, NY, PA)
-HIS036090		HISTORY / United States / State & Local / Midwest (IA, IL, IN, KS, MI, MN, MO, ND, NE, OH, SD, WI)
-HIS036100		HISTORY / United States / State & Local / New England (CT, MA, ME, NH, RI, VT)
-HIS036110		HISTORY / United States / State & Local / Pacific Northwest (OR, WA)
-HIS036120		HISTORY / United States / State & Local / South (AL, AR, FL, GA, KY, LA, MS, NC, SC, TN, VA, WV)
-HIS036130		HISTORY / United States / State & Local / Southwest (AZ, NM, OK, TX)
-HIS036140		HISTORY / United States / State & Local / West (AK, CA, CO, HI, ID, MT, NV, UT, WY)
-HIS037000		HISTORY / World
-HIS037010		HISTORY / Medieval
-HIS037020		HISTORY / Renaissance
-HIS037030		HISTORY / Modern / General
-HIS037040		HISTORY / Modern / 17th Century
-HIS037050		HISTORY / Modern / 18th Century
-HIS037060		HISTORY / Modern / 19th Century
-HIS037070		HISTORY / Modern / 20th Century
-HIS037080		HISTORY / Modern / 21st Century
-HIS037090		HISTORY / Modern / 16th Century
-HIS038000		HISTORY / Americas (North, Central, South, West Indies)
-HIS039000		HISTORY / Civilization
-HIS040000		HISTORY / Europe / Austria & Hungary
-HIS041000		HISTORY / Caribbean & West Indies / General
-HIS041010		HISTORY / Caribbean & West Indies / Cuba
-HIS042000		HISTORY / Europe / Greece
-HIS043000		HISTORY / Holocaust
-HIS044000		HISTORY / Europe / Scandinavia
-HIS045000		HISTORY / Europe / Spain & Portugal
-HIS046000		HISTORY / Polar Regions
-HIS047000		HISTORY / Africa / South / Republic of South Africa
-HIS048000		HISTORY / Asia / Southeast Asia
-HIS049000		HISTORY / Essays
-HIS050000		HISTORY / Asia / Central Asia
-HIS051000		HISTORY / Expeditions & Discoveries
-HIS052000		HISTORY / Historical Geography
-HIS053000		HISTORY / Oceania
-HIS054000		HISTORY / Social History
-HIS055000		HISTORY / Middle East / Turkey & Ottoman Empire
 
-LAN		LANGUAGE ARTS & DISCIPLINES
-LAN000000		LANGUAGE ARTS & DISCIPLINES / General
-LAN001000		LANGUAGE ARTS & DISCIPLINES / Alphabets & Writing Systems
-LAN002000		LANGUAGE ARTS & DISCIPLINES / Authorship
-LAN004000		LANGUAGE ARTS & DISCIPLINES / Communication Studies
-LAN005000		LANGUAGE ARTS & DISCIPLINES / Composition & Creative Writing
-LAN006000		LANGUAGE ARTS & DISCIPLINES / Grammar & Punctuation
-LAN007000		LANGUAGE ARTS & DISCIPLINES / Handwriting
-LAN008000		LANGUAGE ARTS & DISCIPLINES / Journalism
-LAN009000		LANGUAGE ARTS & DISCIPLINES / Linguistics / General
-LAN009010		LANGUAGE ARTS & DISCIPLINES / Linguistics / Historical & Comparative
-LAN009020		LANGUAGE ARTS & DISCIPLINES / Linguistics / Morphology
-LAN009030		LANGUAGE ARTS & DISCIPLINES / Linguistics / Pragmatics
-LAN009040		LANGUAGE ARTS & DISCIPLINES / Linguistics / Psycholinguistics
-LAN009050		LANGUAGE ARTS & DISCIPLINES / Linguistics / Sociolinguistics
-LAN009060		LANGUAGE ARTS & DISCIPLINES / Linguistics / Syntax
-LAN010000		LANGUAGE ARTS & DISCIPLINES / Literacy
-LAN011000		LANGUAGE ARTS & DISCIPLINES / Linguistics / Phonetics & Phonology
-LAN012000		LANGUAGE ARTS & DISCIPLINES / Readers
-LAN013000		LANGUAGE ARTS & DISCIPLINES / Reading Skills
-LAN014000		LANGUAGE ARTS & DISCIPLINES / Reference
-LAN015000		LANGUAGE ARTS & DISCIPLINES / Rhetoric
-LAN016000		LANGUAGE ARTS & DISCIPLINES / Linguistics / Semantics
-LAN017000		LANGUAGE ARTS & DISCIPLINES / Sign Language
-LAN018000		LANGUAGE ARTS & DISCIPLINES / Speech
-LAN019000		LANGUAGE ARTS & DISCIPLINES / Spelling
-LAN020000		LANGUAGE ARTS & DISCIPLINES / Study & Teaching
-LAN021000		LANGUAGE ARTS & DISCIPLINES / Vocabulary
-LAN022000		LANGUAGE ARTS & DISCIPLINES / Editing & Proofreading
-LAN023000		LANGUAGE ARTS & DISCIPLINES / Translating & Interpreting
-LAN024000		LANGUAGE ARTS & DISCIPLINES / Linguistics / Etymology
-LAN025000		LANGUAGE ARTS & DISCIPLINES / Library & Information Science / General
-LAN025010		LANGUAGE ARTS & DISCIPLINES / Library & Information Science / Administration & Management
-LAN025020		LANGUAGE ARTS & DISCIPLINES / Library & Information Science / Archives & Special Libraries
-LAN025030		LANGUAGE ARTS & DISCIPLINES / Library & Information Science / Cataloging & Classification
-LAN025040		LANGUAGE ARTS & DISCIPLINES / Library & Information Science / Collection Development
-LAN025050		LANGUAGE ARTS & DISCIPLINES / Library & Information Science / School Media
-LAN026000		LANGUAGE ARTS & DISCIPLINES / Public Speaking
-LAN027000		LANGUAGE ARTS & DISCIPLINES / Publishing
-LAN028000		LANGUAGE ARTS & DISCIPLINES / Style Manuals
+HIS000000		(HISTORY / General)
 
-LAW		LAW
-LAW000000		LAW / General
-LAW001000		LAW / Administrative Law & Regulatory Practice
-LAW002000		LAW / Air & Space
-LAW003000		LAW / Alternative Dispute Resolution
-LAW004000		LAW / Annotations & Citations
-LAW005000		LAW / Antitrust
-LAW006000		LAW / Arbitration, Negotiation, Mediation
-LAW007000		LAW / Banking
-LAW008000		LAW / Bankruptcy & Insolvency
-LAW009000		LAW / Business & Financial
-LAW010000		LAW / Child Advocacy
-LAW011000		LAW / Civil Law
-LAW012000		LAW / Civil Procedure
-LAW013000		LAW / Civil Rights
-LAW014000		LAW / Commercial / General
-LAW014010		LAW / Commercial / International Trade
-LAW015000		LAW / Communications
-LAW016000		LAW / Comparative
-LAW017000		LAW / Conflict of Laws
-LAW018000		LAW / Constitutional
-LAW019000		LAW / Construction
-LAW020000		LAW / Consumer
-LAW021000		LAW / Contracts
-LAW022000		LAW / Corporate
-LAW023000		LAW / Court Records
-LAW024000		LAW / Court Rules
-LAW025000		LAW / Courts
-LAW026000		LAW / Criminal Law / General
-LAW026010		LAW / Criminal Law / Juvenile Offenders
-LAW026020		LAW / Criminal Law / Sentencing
-LAW027000		LAW / Criminal Procedure
-LAW028000		LAW / Customary
-LAW029000		LAW / Depositions
-LAW030000		LAW / Dictionaries & Terminology
-LAW031000		LAW / Disability
-LAW032000		LAW / Emigration & Immigration
-LAW033000		LAW / Entertainment
-LAW034000		LAW / Environmental
-LAW035000		LAW / Estates & Trusts
-LAW036000		LAW / Ethics & Professional Responsibility
-LAW037000		LAW / Evidence
-LAW038000		LAW / Family Law / General
-LAW038010		LAW / Family Law / Children
-LAW038020		LAW / Family Law / Divorce & Separation
-LAW038030		LAW / Family Law / Marriage
-LAW039000		LAW / Government / Federal
-LAW041000		LAW / Forensic Science
-LAW043000		LAW / Gender & the Law
-LAW044000		LAW / General Practice
-LAW046000		LAW / Health
-LAW047000		LAW / Housing & Urban Development
-LAW049000		LAW / Insurance
-LAW050000		LAW / Intellectual Property / General
-LAW050010		LAW / Intellectual Property / Copyright
-LAW050020		LAW / Intellectual Property / Patent
-LAW050030		LAW / Intellectual Property / Trademark
-LAW051000		LAW / International
-LAW052000		LAW / Jurisprudence
-LAW053000		LAW / Jury
-LAW054000		LAW / Labor & Employment
-LAW055000		LAW / Land Use
-LAW056000		LAW / Law Office Management
-LAW059000		LAW / Legal Education
-LAW060000		LAW / Legal History
-LAW061000		LAW / Legal Profession
-LAW062000		LAW / Legal Services
-LAW063000		LAW / Legal Writing
-LAW064000		LAW / Litigation
-LAW066000		LAW / Maritime
-LAW067000		LAW / Mental Health
-LAW068000		LAW / Military
-LAW069000		LAW / Natural Law
-LAW070000		LAW / Natural Resources
-LAW071000		LAW / Paralegals & Paralegalism
-LAW074000		LAW / Property
-LAW075000		LAW / Public
-LAW076000		LAW / Public Contract
-LAW077000		LAW / Public Utilities
-LAW078000		LAW / Real Estate
-LAW079000		LAW / Reference
-LAW080000		LAW / Remedies & Damages
-LAW081000		LAW / Research
-LAW082000		LAW / Right to Die
-LAW083000		LAW / Securities
-LAW084000		LAW / Sports
-LAW086000		LAW / Taxation
-LAW087000		LAW / Torts
-LAW088000		LAW / Trial Practice
-LAW089000		LAW / Government / State, Provincial & Municipal
-LAW090000		LAW / Wills
-LAW091000		LAW / Witnesses
-LAW092000		LAW / Educational Law & Legislation
-LAW093000		LAW / Medical Law & Legislation
-LAW094000		LAW / Discrimination
-LAW095000		LAW / Malpractice
-LAW096000		LAW / Media & the Law
-LAW097000		LAW / Personal Injury
-LAW098000		LAW / Practical Guides
-LAW099000		LAW / Science & Technology
-LAW100000		LAW / Living Trusts
-LAW101000		LAW / Essays
-LAW102000		LAW / Agricultural
-LAW103000		LAW / Common
-LAW104000		LAW / Computer & Internet
-LAW106000		LAW / Defamation
-LAW107000		LAW / Elder Law
-LAW108000		LAW / Election Law
-LAW109000		LAW / Government / General
-LAW110000		LAW / Indigenous Peoples
-LAW111000		LAW / Judicial Power
-LAW112000		LAW / Landlord & Tenant
-LAW113000		LAW / Liability
-LAW114000		LAW / Mergers & Acquisitions
-LAW115000		LAW / Pension Law
-LAW116000		LAW / Privacy
-LAW117000		LAW / Transportation
+HIS001000		(HISTORY / Africa / General)
 
-LIT		LITERARY CRITICISM
+HIS001010		(HISTORY / Africa / Central)
+
+HIS001020		(HISTORY / Africa / East)
+
+HIS001030		(HISTORY / Africa / North)
+
+HIS001040		(HISTORY / Africa / South / General)
+
+HIS001050		(HISTORY / Africa / West)
+
+HIS002000		(HISTORY / Ancient / General)
+
+HIS002010		(HISTORY / Ancient / Greece)
+
+HIS002020		(HISTORY / Ancient / Rome)
+
+HIS002030		(HISTORY / Ancient / Egypt)
+
+HIS003000		(HISTORY / Asia / General)
+
+HIS004000		(HISTORY / Australia & New Zealand)
+
+HIS005000		(HISTORY / Europe / Baltic States)
+
+HIS006000		(HISTORY / Canada / General)
+
+HIS006010		(HISTORY / Canada / Pre-Confederation (to 1867)
+
+HIS006020		(HISTORY / Canada / Post-Confederation (1867-))
+
+HIS007000		(HISTORY / Latin America / Central America)
+
+HIS008000		(HISTORY / Asia / China)
+
+HIS009000		(HISTORY / Middle East / Egypt)
+
+HIS010000		(HISTORY / Europe / General)
+
+HIS010010		(HISTORY / Europe / Eastern)
+
+HIS010020		(HISTORY / Europe / Western)
+
+HIS012000		(HISTORY / Europe / Former Soviet Republics)
+
+HIS013000		(HISTORY / Europe / France)
+
+HIS014000		(HISTORY / Europe / Germany)
+
+HIS015000		(HISTORY / Europe / Great Britain)
+
+HIS016000		(HISTORY / Historiography)
+
+HIS017000		(HISTORY / Asia / India & South Asia)
+
+HIS018000		(HISTORY / Europe / Ireland)
+
+HIS019000		(HISTORY / Middle East / Israel)
+
+HIS020000		(HISTORY / Europe / Italy)
+
+HIS021000		(HISTORY / Asia / Japan)
+
+HIS022000		(HISTORY / Jewish)
+
+HIS023000		(HISTORY / Asia / Korea)
+
+HIS024000		(HISTORY / Latin America / General)
+
+HIS025000		(HISTORY / Latin America / Mexico)
+
+HIS026000		(HISTORY / Middle East / General)
+
+HIS027000		(HISTORY / Military / General)
+
+HIS027010		(HISTORY / Military / Biological & Chemical Warfare)
+
+HIS027020		(HISTORY / Military / Korean War)
+
+HIS027030		(HISTORY / Military / Nuclear Warfare)
+
+HIS027040		(HISTORY / Military / Persian Gulf War (1991))
+
+HIS027050		(HISTORY / Military / Pictorial)
+
+HIS027060		(HISTORY / Military / Strategy)
+
+HIS027070		(HISTORY / Military / Vietnam War)
+
+HIS027080		(HISTORY / Military / Weapons)
+
+HIS027090		(HISTORY / Military / World War I)
+
+HIS027100		(HISTORY / Military / World War II)
+
+HIS027110		(HISTORY / Military / United States)
+
+HIS027120		(HISTORY / Military / Veterans)
+
+HIS027130		(HISTORY / Military / Other)
+
+HIS027140		(HISTORY / Military / Aviation)
+
+HIS027150		(HISTORY / Military / Naval)
+
+HIS027160		(HISTORY / Military / Canada)
+
+HIS027170		(HISTORY / Military / Iraq War (2003-))
+
+HIS027180		(HISTORY / Military / Special Forces)
+
+HIS027190		(HISTORY / Military / Afghan War (2001-))
+
+HIS028000		(HISTORY / Native American)
+
+HIS029000		(HISTORY / North America)
+
+HIS030000		(HISTORY / Reference)
+
+HIS031000		(HISTORY / Revolutionary)
+
+HIS032000		(HISTORY / Europe / Russia & the Former Soviet Union)
+
+HIS033000		(HISTORY / Latin America / South America)
+
+HIS035000		(HISTORY / Study & Teaching)
+
+HIS036000		(HISTORY / United States / General)
+
+HIS036010		(HISTORY / United States / State & Local / General)
+
+HIS036020		(HISTORY / United States / Colonial Period (1600-1775))
+
+HIS036030		(HISTORY / United States / Revolutionary Period (1775-1800))
+
+HIS036040		(HISTORY / United States / 19th Century)
+
+HIS036050		(HISTORY / United States / Civil War Period (1850-1877))
+
+HIS036060		(HISTORY / United States / 20th Century)
+
+HIS036070		(HISTORY / United States / 21st Century)
+
+HIS036080		(HISTORY / United States / State & Local / Middle Atlantic (DC, DE, MD, NJ, NY, PA))
+
+HIS036090		(HISTORY / United States / State & Local / Midwest (IA, IL, IN, KS, MI, MN, MO, ND, NE, OH, SD, WI))
+
+HIS036100		(HISTORY / United States / State & Local / New England (CT, MA, ME, NH, RI, VT))
+
+HIS036110		(HISTORY / United States / State & Local / Pacific Northwest (OR, WA))
+
+HIS036120		(HISTORY / United States / State & Local / South (AL, AR, FL, GA, KY, LA, MS, NC, SC, TN, VA, WV))
+
+HIS036130		(HISTORY / United States / State & Local / Southwest (AZ, NM, OK, TX))
+
+HIS036140		(HISTORY / United States / State & Local / West (AK, CA, CO, HI, ID, MT, NV, UT, WY))
+
+HIS037000		(HISTORY / World)
+
+HIS037010		(HISTORY / Medieval)
+
+HIS037020		(HISTORY / Renaissance)
+
+HIS037030		(HISTORY / Modern / General)
+
+HIS037040		(HISTORY / Modern / 17th Century)
+
+HIS037050		(HISTORY / Modern / 18th Century)
+
+HIS037060		(HISTORY / Modern / 19th Century)
+
+HIS037070		(HISTORY / Modern / 20th Century)
+
+HIS037080		(HISTORY / Modern / 21st Century)
+
+HIS037090		(HISTORY / Modern / 16th Century)
+
+HIS038000		(HISTORY / Americas (North, Central, South, West Indies))
+
+HIS039000		(HISTORY / Civilization)
+
+HIS040000		(HISTORY / Europe / Austria & Hungary)
+
+HIS041000		(HISTORY / Caribbean & West Indies / General)
+
+HIS041010		(HISTORY / Caribbean & West Indies / Cuba)
+
+HIS042000		(HISTORY / Europe / Greece)
+
+HIS043000		(HISTORY / Holocaust)
+
+HIS044000		(HISTORY / Europe / Scandinavia)
+
+HIS045000		(HISTORY / Europe / Spain & Portugal)
+
+HIS046000		(HISTORY / Polar Regions)
+
+HIS047000		(HISTORY / Africa / South / Republic of South Africa)
+
+HIS048000		(HISTORY / Asia / Southeast Asia)
+
+HIS049000		(HISTORY / Essays)
+
+HIS050000		(HISTORY / Asia / Central Asia)
+
+HIS051000		(HISTORY / Expeditions & Discoveries)
+
+HIS052000		(HISTORY / Historical Geography)
+
+HIS053000		(HISTORY / Oceania)
+
+HIS054000		(HISTORY / Social History)
+
+HIS055000		(HISTORY / Middle East / Turkey & Ottoman Empire)
+
+
+## LAN		(LANGUAGE ARTS & DISCIPLINES)
+
+LAN000000		(LANGUAGE ARTS & DISCIPLINES / General)
+
+LAN001000		(LANGUAGE ARTS & DISCIPLINES / Alphabets & Writing Systems)
+
+LAN002000		(LANGUAGE ARTS & DISCIPLINES / Authorship)
+
+LAN004000		(LANGUAGE ARTS & DISCIPLINES / Communication Studies)
+
+LAN005000		(LANGUAGE ARTS & DISCIPLINES / Composition & Creative Writing)
+
+LAN006000		(LANGUAGE ARTS & DISCIPLINES / Grammar & Punctuation)
+
+LAN007000		(LANGUAGE ARTS & DISCIPLINES / Handwriting)
+
+LAN008000		(LANGUAGE ARTS & DISCIPLINES / Journalism)
+
+LAN009000		(LANGUAGE ARTS & DISCIPLINES / Linguistics / General)
+
+LAN009010		(LANGUAGE ARTS & DISCIPLINES / Linguistics / Historical & Comparative)
+
+LAN009020		(LANGUAGE ARTS & DISCIPLINES / Linguistics / Morphology)
+
+LAN009030		(LANGUAGE ARTS & DISCIPLINES / Linguistics / Pragmatics)
+
+LAN009040		(LANGUAGE ARTS & DISCIPLINES / Linguistics / Psycholinguistics)
+
+LAN009050		(LANGUAGE ARTS & DISCIPLINES / Linguistics / Sociolinguistics)
+
+LAN009060		(LANGUAGE ARTS & DISCIPLINES / Linguistics / Syntax)
+
+LAN010000		(LANGUAGE ARTS & DISCIPLINES / Literacy)
+
+LAN011000		(LANGUAGE ARTS & DISCIPLINES / Linguistics / Phonetics & Phonology)
+
+LAN012000		(LANGUAGE ARTS & DISCIPLINES / Readers)
+
+LAN013000		(LANGUAGE ARTS & DISCIPLINES / Reading Skills)
+
+LAN014000		(LANGUAGE ARTS & DISCIPLINES / Reference)
+
+LAN015000		(LANGUAGE ARTS & DISCIPLINES / Rhetoric)
+
+LAN016000		(LANGUAGE ARTS & DISCIPLINES / Linguistics / Semantics)
+
+LAN017000		(LANGUAGE ARTS & DISCIPLINES / Sign Language)
+
+LAN018000		(LANGUAGE ARTS & DISCIPLINES / Speech)
+
+LAN019000		(LANGUAGE ARTS & DISCIPLINES / Spelling)
+
+LAN020000		(LANGUAGE ARTS & DISCIPLINES / Study & Teaching)
+
+LAN021000		(LANGUAGE ARTS & DISCIPLINES / Vocabulary)
+
+LAN022000		(LANGUAGE ARTS & DISCIPLINES / Editing & Proofreading)
+
+LAN023000		(LANGUAGE ARTS & DISCIPLINES / Translating & Interpreting)
+
+LAN024000		(LANGUAGE ARTS & DISCIPLINES / Linguistics / Etymology)
+
+LAN025000		(LANGUAGE ARTS & DISCIPLINES / Library & Information Science / General)
+
+LAN025010		(LANGUAGE ARTS & DISCIPLINES / Library & Information Science / Administration & Management)
+
+LAN025020		(LANGUAGE ARTS & DISCIPLINES / Library & Information Science / Archives & Special Libraries)
+
+LAN025030		(LANGUAGE ARTS & DISCIPLINES / Library & Information Science / Cataloging & Classification)
+
+LAN025040		(LANGUAGE ARTS & DISCIPLINES / Library & Information Science / Collection Development)
+
+LAN025050		(LANGUAGE ARTS & DISCIPLINES / Library & Information Science / School Media)
+
+LAN026000		(LANGUAGE ARTS & DISCIPLINES / Public Speaking)
+
+LAN027000		(LANGUAGE ARTS & DISCIPLINES / Publishing)
+
+LAN028000		(LANGUAGE ARTS & DISCIPLINES / Style Manuals)
+
+
+## LAW		(LAW)
+
+LAW000000		(LAW / General)
+
+LAW001000		(LAW / Administrative Law & Regulatory Practice)
+
+LAW002000		(LAW / Air & Space)
+
+LAW003000		(LAW / Alternative Dispute Resolution)
+
+LAW004000		(LAW / Annotations & Citations)
+
+LAW005000		(LAW / Antitrust)
+
+LAW006000		(LAW / Arbitration, Negotiation, Mediation)
+
+LAW007000		(LAW / Banking)
+
+LAW008000		(LAW / Bankruptcy & Insolvency)
+
+LAW009000		(LAW / Business & Financial)
+
+LAW010000		(LAW / Child Advocacy)
+
+LAW011000		(LAW / Civil Law)
+
+LAW012000		(LAW / Civil Procedure)
+
+LAW013000		(LAW / Civil Rights)
+
+LAW014000		(LAW / Commercial / General)
+
+LAW014010		(LAW / Commercial / International Trade)
+
+LAW015000		(LAW / Communications)
+
+LAW016000		(LAW / Comparative)
+
+LAW017000		(LAW / Conflict of Laws)
+
+LAW018000		(LAW / Constitutional)
+
+LAW019000		(LAW / Construction)
+
+LAW020000		(LAW / Consumer)
+
+LAW021000		(LAW / Contracts)
+
+LAW022000		(LAW / Corporate)
+
+LAW023000		(LAW / Court Records)
+
+LAW024000		(LAW / Court Rules)
+
+LAW025000		(LAW / Courts)
+
+LAW026000		(LAW / Criminal Law / General)
+
+LAW026010		(LAW / Criminal Law / Juvenile Offenders)
+
+LAW026020		(LAW / Criminal Law / Sentencing)
+
+LAW027000		(LAW / Criminal Procedure)
+
+LAW028000		(LAW / Customary)
+
+LAW029000		(LAW / Depositions)
+
+LAW030000		(LAW / Dictionaries & Terminology)
+
+LAW031000		(LAW / Disability)
+
+LAW032000		(LAW / Emigration & Immigration)
+
+LAW033000		(LAW / Entertainment)
+
+LAW034000		(LAW / Environmental)
+
+LAW035000		(LAW / Estates & Trusts)
+
+LAW036000		(LAW / Ethics & Professional Responsibility)
+
+LAW037000		(LAW / Evidence)
+
+LAW038000		(LAW / Family Law / General)
+
+LAW038010		(LAW / Family Law / Children)
+
+LAW038020		(LAW / Family Law / Divorce & Separation)
+
+LAW038030		(LAW / Family Law / Marriage)
+
+LAW039000		(LAW / Government / Federal)
+
+LAW041000		(LAW / Forensic Science)
+
+LAW043000		(LAW / Gender & the Law)
+
+LAW044000		(LAW / General Practice)
+
+LAW046000		(LAW / Health)
+
+LAW047000		(LAW / Housing & Urban Development)
+
+LAW049000		(LAW / Insurance)
+
+LAW050000		(LAW / Intellectual Property / General)
+
+LAW050010		(LAW / Intellectual Property / Copyright)
+
+LAW050020		(LAW / Intellectual Property / Patent)
+
+LAW050030		(LAW / Intellectual Property / Trademark)
+
+LAW051000		(LAW / International)
+
+LAW052000		(LAW / Jurisprudence)
+
+LAW053000		(LAW / Jury)
+
+LAW054000		(LAW / Labor & Employment)
+
+LAW055000		(LAW / Land Use)
+
+LAW056000		(LAW / Law Office Management)
+
+LAW059000		(LAW / Legal Education)
+
+LAW060000		(LAW / Legal History)
+
+LAW061000		(LAW / Legal Profession)
+
+LAW062000		(LAW / Legal Services)
+
+LAW063000		(LAW / Legal Writing)
+
+LAW064000		(LAW / Litigation)
+
+LAW066000		(LAW / Maritime)
+
+LAW067000		(LAW / Mental Health)
+
+LAW068000		(LAW / Military)
+
+LAW069000		(LAW / Natural Law)
+
+LAW070000		(LAW / Natural Resources)
+
+LAW071000		(LAW / Paralegals & Paralegalism)
+
+LAW074000		(LAW / Property)
+
+LAW075000		(LAW / Public)
+
+LAW076000		(LAW / Public Contract)
+
+LAW077000		(LAW / Public Utilities)
+
+LAW078000		(LAW / Real Estate)
+
+LAW079000		(LAW / Reference)
+
+LAW080000		(LAW / Remedies & Damages)
+
+LAW081000		(LAW / Research)
+
+LAW082000		(LAW / Right to Die)
+
+LAW083000		(LAW / Securities)
+
+LAW084000		(LAW / Sports)
+
+LAW086000		(LAW / Taxation)
+
+LAW087000		(LAW / Torts)
+
+LAW088000		(LAW / Trial Practice)
+
+LAW089000		(LAW / Government / State, Provincial & Municipal)
+
+LAW090000		(LAW / Wills)
+
+LAW091000		(LAW / Witnesses)
+
+LAW092000		(LAW / Educational Law & Legislation)
+
+LAW093000		(LAW / Medical Law & Legislation)
+
+LAW094000		(LAW / Discrimination)
+
+LAW095000		(LAW / Malpractice)
+
+LAW096000		(LAW / Media & the Law)
+
+LAW097000		(LAW / Personal Injury)
+
+LAW098000		(LAW / Practical Guides)
+
+LAW099000		(LAW / Science & Technology)
+
+LAW100000		(LAW / Living Trusts)
+
+LAW101000		(LAW / Essays)
+
+LAW102000		(LAW / Agricultural)
+
+LAW103000		(LAW / Common)
+
+LAW104000		(LAW / Computer & Internet)
+
+LAW106000		(LAW / Defamation)
+
+LAW107000		(LAW / Elder Law)
+
+LAW108000		(LAW / Election Law)
+
+LAW109000		(LAW / Government / General)
+
+LAW110000		(LAW / Indigenous Peoples)
+
+LAW111000		(LAW / Judicial Power)
+
+LAW112000		(LAW / Landlord & Tenant)
+
+LAW113000		(LAW / Liability)
+
+LAW114000		(LAW / Mergers & Acquisitions)
+
+LAW115000		(LAW / Pension Law)
+
+LAW116000		(LAW / Privacy)
+
+LAW117000		(LAW / Transportation)
+
+
+## LIT		LITERARY CRITICISM
 LIT000000		LITERARY CRITICISM / General
 LIT003000		LITERARY CRITICISM / Feminist
 LIT004010		LITERARY CRITICISM / African
