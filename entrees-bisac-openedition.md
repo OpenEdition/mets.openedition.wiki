@@ -4,6 +4,7 @@
 
 entrée de l'index (description de l'entrée)
 
+  
 
 ## ARC		(ARCHITECTURE)
 
@@ -12,7 +13,6 @@ ARC000000		(ARCHITECTURE / General)
 ARC001000		(ARCHITECTURE / Criticism)
 
 ARC002000		(ARCHITECTURE / Decoration & Ornament)
-
 
 ARC003000		(ARCHITECTURE / Buildings / Residential)
 
@@ -83,6 +83,7 @@ ARC023000		(ARCHITECTURE / Annuals)
 ARC024000		(ARCHITECTURE / Buildings / General)
 
 ARC024010		(ARCHITECTURE / Buildings / Landmarks & Monuments)
+  
 
 ## ART		(ART)
 
@@ -234,6 +235,7 @@ ART059000		(ART / Museum Studies)
 
 ART060000		(ART / Performance)
 
+  
 
 ## BIO		(BIOGRAPHY & AUTOBIOGRAPHY)
 
@@ -243,6 +245,7 @@ BIO022000		(BIOGRAPHY & AUTOBIOGRAPHY / Women)
 
 BIO026000		(BIOGRAPHY & AUTOBIOGRAPHY / Personal Memoirs
 
+  
 
 ## BUS		(BUSINESS & ECONOMICS)
 
@@ -273,7 +276,6 @@ BUS006000		(BUSINESS & ECONOMICS / Budgeting)
 BUS007000		(BUSINESS & ECONOMICS / Business Communication / General)
 
 BUS007010		(BUSINESS & ECONOMICS / Business Communication / Meetings & Presentations)
-
 
 BUS008000		(BUSINESS & ECONOMICS / Business Ethics)
 
@@ -471,7 +473,7 @@ BUS069030		(BUSINESS & ECONOMICS / Economics / Theory)
 
 BUS070000		(BUSINESS & ECONOMICS / Industries / General)
 
-BUS070010		(BUSINESS & ECONOMICS / Industries / Agribusiness)
+BUS070010		 (BUSINESS & ECONOMICS / Industries / Agribusiness)
 
 BUS070020		(BUSINESS & ECONOMICS / Industries / Automobile Industry)
 
@@ -581,6 +583,7 @@ BUS108000		(BUSINESS & ECONOMICS / Research & Development)
 
 BUS109000		(BUSINESS & ECONOMICS / Women in Business)
 
+  
 
 ## COM		(COMPUTERS)
 
@@ -588,19 +591,21 @@ COM000000		(COMPUTERS / General)
 
 COM009000		(COMPUTERS / CD-DVD Technology)
 
+  
 
 ## EDU		(EDUCATION)
 
 EDU015000		(EDUCATION / Higher)
 
+  
 
 ## FOR		(FOREIGN LANGUAGE STUDY)
 
 FOR033000		(FOREIGN LANGUAGE STUDY / Ancient Languages)
 
+  
 
 ## HIS		(HISTORY)
-
 
 HIS000000		(HISTORY / General)
 
@@ -820,6 +825,7 @@ HIS054000		(HISTORY / Social History)
 
 HIS055000		(HISTORY / Middle East / Turkey & Ottoman Empire)
 
+  
 
 ## LAN		(LANGUAGE ARTS & DISCIPLINES)
 
@@ -901,6 +907,7 @@ LAN027000		(LANGUAGE ARTS & DISCIPLINES / Publishing)
 
 LAN028000		(LANGUAGE ARTS & DISCIPLINES / Style Manuals)
 
+  
 
 ## LAW		(LAW)
 
@@ -1136,439 +1143,857 @@ LAW116000		(LAW / Privacy)
 
 LAW117000		(LAW / Transportation)
 
+  
 
 ## LIT		LITERARY CRITICISM
-LIT000000		LITERARY CRITICISM / General
-LIT003000		LITERARY CRITICISM / Feminist
-LIT004010		LITERARY CRITICISM / African
-LIT004020		LITERARY CRITICISM / American / General
-LIT004030		LITERARY CRITICISM / American / Asian American
-LIT004040		LITERARY CRITICISM / American / African American
-LIT004050		LITERARY CRITICISM / American / Hispanic American
-LIT004060		LITERARY CRITICISM / Native American
-LIT004070		LITERARY CRITICISM / Australian & Oceanian
-LIT004080		LITERARY CRITICISM / Canadian
-LIT004100		LITERARY CRITICISM / Caribbean & Latin American
-LIT004110		LITERARY CRITICISM / European / Eastern
-LIT004120		LITERARY CRITICISM / European / English, Irish, Scottish, Welsh
-LIT004130		LITERARY CRITICISM / European / General
-LIT004150		LITERARY CRITICISM / European / French
-LIT004160		LITERARY CRITICISM / Gay & Lesbian
-LIT004170		LITERARY CRITICISM / European / German
-LIT004180		LITERARY CRITICISM / Gothic & Romance
-LIT004190		LITERARY CRITICISM / Ancient & Classical
-LIT004200		LITERARY CRITICISM / European / Italian
-LIT004210		LITERARY CRITICISM / Jewish
-LIT004220		LITERARY CRITICISM / Middle Eastern
-LIT004230		LITERARY CRITICISM / Mystery & Detective
-LIT004240		LITERARY CRITICISM / Russian & Former Soviet Union
-LIT004250		LITERARY CRITICISM / European / Scandinavian
-LIT004260		LITERARY CRITICISM / Science Fiction & Fantasy
-LIT004280		LITERARY CRITICISM / European / Spanish & Portuguese
-LIT004290		LITERARY CRITICISM / Women Authors
-LIT006000		LITERARY CRITICISM / Semiotics & Theory
-LIT007000		LITERARY CRITICISM / Books & Reading
-LIT008000		LITERARY CRITICISM / Asian / General
-LIT008010		LITERARY CRITICISM / Asian / Chinese
-LIT008020		LITERARY CRITICISM / Asian / Indic
-LIT008030		LITERARY CRITICISM / Asian / Japanese
-LIT009000		LITERARY CRITICISM / Children's Literature
-LIT011000		LITERARY CRITICISM / Medieval
-LIT012000		LITERARY CRITICISM / Reference
-LIT013000		LITERARY CRITICISM / Drama
-LIT014000		LITERARY CRITICISM / Poetry
-LIT015000		LITERARY CRITICISM / Shakespeare
-LIT016000		LITERARY CRITICISM / Humor
-LIT017000		LITERARY CRITICISM / Comics & Graphic Novels
-LIT018000		LITERARY CRITICISM / Short Stories
-LIT019000		LITERARY CRITICISM / Renaissance
 
-MAT		MATHEMATICS
-MAT000000		MATHEMATICS / General
+LIT000000		(LITERARY CRITICISM / General)
 
-MED		MEDICAL
-MED000000		MEDICAL / General
-MED039000		MEDICAL / History
-MED044000		MEDICAL / Immunology
-MED112000		MEDICAL / Evidence-Based Medicine
+LIT003000		(LITERARY CRITICISM / Feminist)
 
-NAT		Nature
-NAT011000		NATURE / Environmental Conservation & Protection
+LIT004010		(LITERARY CRITICISM / African)
 
-PER		PERFORMING ARTS
-PER000000		PERFORMING ARTS / General
-PER001000		PERFORMING ARTS / Acting & Auditioning
-PER002000		PERFORMING ARTS / Circus
-PER003000		PERFORMING ARTS / Dance / General
-PER003010		PERFORMING ARTS / Dance / Classical & Ballet
-PER003020		PERFORMING ARTS / Dance / Folk
-PER003030		PERFORMING ARTS / Dance / Jazz
-PER003040		PERFORMING ARTS / Dance / Modern
-PER003050		PERFORMING ARTS / Dance / Notation
-PER003060		PERFORMING ARTS / Dance / Popular
-PER003070		PERFORMING ARTS / Dance / Reference
-PER003080		PERFORMING ARTS / Dance / Tap
-PER004000		PERFORMING ARTS / Film & Video / General
-PER004010		PERFORMING ARTS / Film & Video / Direction & Production
-PER004020		PERFORMING ARTS / Film & Video / Guides & Reviews
-PER004030		PERFORMING ARTS / Film & Video / History & Criticism
-PER004040		PERFORMING ARTS / Film & Video / Reference
-PER004050		PERFORMING ARTS / Film & Video / Screenwriting
-PER006000		PERFORMING ARTS / Theater / Miming
-PER007000		PERFORMING ARTS / Puppets & Puppetry
-PER008000		PERFORMING ARTS / Radio / General
-PER008010		PERFORMING ARTS / Radio / History & Criticism
-PER008020		PERFORMING ARTS / Radio / Reference
-PER009000		PERFORMING ARTS / Reference
-PER010000		PERFORMING ARTS / Television / General
-PER010010		PERFORMING ARTS / Television / Direction & Production
-PER010020		PERFORMING ARTS / Television / Guides & Reviews
-PER010030		PERFORMING ARTS / Television / History & Criticism
-PER010040		PERFORMING ARTS / Television / Reference
-PER010050		PERFORMING ARTS / Television / Screenwriting
-PER011000		PERFORMING ARTS / Theater / General
-PER011010		PERFORMING ARTS / Theater / Direction & Production
-PER011020		PERFORMING ARTS / Theater / History & Criticism
-PER011030		PERFORMING ARTS / Theater / Playwriting
-PER011040		PERFORMING ARTS / Theater / Stagecraft
-PER013000		PERFORMING ARTS / Theater / Broadway & Musical Revue
-PER014000		PERFORMING ARTS / Business Aspects
-PER015000		PERFORMING ARTS / Comedy
-PER016000		PERFORMING ARTS / Screenplays
-PER017000		PERFORMING ARTS / Animation
-PER018000		PERFORMING ARTS / Individual Director
-PER019000		PERFORMING ARTS / Storytelling
-PER020000		PERFORMING ARTS / Monologues & Scenes
+LIT004020		(LITERARY CRITICISM / American / General)
 
-PHI		PHILOSOPHY
-PHI000000		PHILOSOPHY / General
-PHI001000		PHILOSOPHY / Aesthetics
-PHI002000		PHILOSOPHY / History & Surveys / Ancient & Classical
-PHI003000		PHILOSOPHY / Eastern
-PHI004000		PHILOSOPHY / Epistemology
-PHI005000		PHILOSOPHY / Ethics & Moral Philosophy
-PHI006000		PHILOSOPHY / Movements / Existentialism
-PHI007000		PHILOSOPHY / Free Will & Determinism
-PHI008000		PHILOSOPHY / Good & Evil
-PHI009000		PHILOSOPHY / History & Surveys / General
-PHI010000		PHILOSOPHY / Movements / Humanism
-PHI011000		PHILOSOPHY / Logic
-PHI012000		PHILOSOPHY / History & Surveys / Medieval
-PHI013000		PHILOSOPHY / Metaphysics
-PHI014000		PHILOSOPHY / Methodology
-PHI015000		PHILOSOPHY / Mind & Body
-PHI016000		PHILOSOPHY / History & Surveys / Modern
-PHI018000		PHILOSOPHY / Movements / Phenomenology
-PHI019000		PHILOSOPHY / Political
-PHI020000		PHILOSOPHY / Movements / Pragmatism
-PHI021000		PHILOSOPHY / Reference
-PHI022000		PHILOSOPHY / Religious
-PHI023000		PHILOSOPHY / Taoist
-PHI025000		PHILOSOPHY / Zen
-PHI026000		PHILOSOPHY / Criticism
-PHI027000		PHILOSOPHY / Movements / Deconstruction
-PHI028000		PHILOSOPHY / Buddhist
-PHI029000		PHILOSOPHY / Movements / Structuralism
-PHI030000		PHILOSOPHY / Movements / Utilitarianism
-PHI031000		PHILOSOPHY / Movements / General
-PHI032000		PHILOSOPHY / Movements / Rationalism
-PHI033000		PHILOSOPHY / Hindu
-PHI034000		PHILOSOPHY / Social
-PHI035000		PHILOSOPHY / Essays
-PHI036000		PHILOSOPHY / Hermeneutics
-PHI037000		PHILOSOPHY / History & Surveys / Renaissance
-PHI038000		PHILOSOPHY / Language
-PHI039000		PHILOSOPHY / Movements / Analytic
-PHI040000		PHILOSOPHY / Movements / Critical Theory
-PHI041000		PHILOSOPHY / Movements / Empiricism
-PHI042000		PHILOSOPHY / Movements / Idealism
-PHI043000		PHILOSOPHY / Movements / Post-Structuralism
-PHI044000		PHILOSOPHY / Movements / Realism
+LIT004030		(LITERARY CRITICISM / American / Asian American)
 
-PHO		PHOTOGRAPHY
-PHO023000		PHOTOGRAPHY / Subjects & Themes / General
-POE		
-POE005020		POETRY / European / English, Irish, Scottish, Welsh
-POE021000		POETRY / Gay & Lesbian
+LIT004040		(LITERARY CRITICISM / American / African American)
 
-POL		POLITICAL SCIENCE
-POL000000		POLITICAL SCIENCE / General
-POL001000		POLITICAL SCIENCE / International Relations / Arms Control
-POL002000		POLITICAL SCIENCE / Public Policy / City Planning & Urban Development
-POL003000		POLITICAL SCIENCE / Civics & Citizenship
-POL004000		POLITICAL SCIENCE / Civil Rights
-POL005000		POLITICAL SCIENCE / Political Ideologies / Communism, Post-Communism & Socialism
-POL006000		POLITICAL SCIENCE / American Government / Legislative Branch
-POL007000		POLITICAL SCIENCE / Political Ideologies / Democracy
-POL008000		POLITICAL SCIENCE / Political Process / Elections
-POL009000		POLITICAL SCIENCE / Comparative Politics
-POL010000		POLITICAL SCIENCE / History & Theory
-POL011000		POLITICAL SCIENCE / International Relations / General
-POL011010		POLITICAL SCIENCE / International Relations / Diplomacy
-POL011020		POLITICAL SCIENCE / International Relations / Trade & Tariffs
-POL012000		POLITICAL SCIENCE / Security (National & International)
-POL013000		POLITICAL SCIENCE / Labor & Industrial Relations
-POL014000		POLITICAL SCIENCE / Law Enforcement
-POL015000		POLITICAL SCIENCE / Political Process / Political Parties
-POL016000		POLITICAL SCIENCE / Political Process / General
-POL017000		POLITICAL SCIENCE / Public Affairs & Administration
-POL018000		POLITICAL SCIENCE / Reference
-POL019000		POLITICAL SCIENCE / Public Policy / Social Services & Welfare
-POL020000		POLITICAL SCIENCE / American Government / State & Provincial
-POL021000		POLITICAL SCIENCE / International Relations / Treaties
-POL022000		POLITICAL SCIENCE / Constitutions
-POL023000		POLITICAL SCIENCE / Political Economy
-POL024000		POLITICAL SCIENCE / Public Policy / Economic Policy
-POL025000		POLITICAL SCIENCE / Political Process / Leadership
-POL026000		POLITICAL SCIENCE / Public Policy / Regional Planning
-POL027000		POLITICAL SCIENCE / Public Policy / Social Security
-POL028000		POLITICAL SCIENCE / Public Policy / General
-POL029000		POLITICAL SCIENCE / Public Policy / Social Policy
-POL030000		POLITICAL SCIENCE / American Government / National
-POL031000		POLITICAL SCIENCE / Political Ideologies / Nationalism & Patriotism
-POL032000		POLITICAL SCIENCE / Essays
-POL033000		POLITICAL SCIENCE / Globalization
-POL034000		POLITICAL SCIENCE / Peace
-POL035000		POLITICAL SCIENCE / Political Freedom
-POL035010		POLITICAL SCIENCE / Human Rights
-POL036000		POLITICAL SCIENCE / Intelligence & Espionage
-POL037000		POLITICAL SCIENCE / Terrorism
-POL038000		POLITICAL SCIENCE / Public Policy / Cultural Policy
-POL039000		POLITICAL SCIENCE / Censorship
-POL040000		POLITICAL SCIENCE / American Government / General
-POL040010		POLITICAL SCIENCE / American Government / Executive Branch
-POL040020		POLITICAL SCIENCE / World / General
-POL040030		POLITICAL SCIENCE / American Government / Judicial Branch
-POL040040		POLITICAL SCIENCE / American Government / Local
-POL041000		POLITICAL SCIENCE / NGOs (Non-Governmental Organizations)
-POL042000		POLITICAL SCIENCE / Political Ideologies / General
-POL042010		POLITICAL SCIENCE / Political Ideologies / Anarchism
-POL042020		POLITICAL SCIENCE / Political Ideologies / Conservatism & Liberalism
-POL042030		POLITICAL SCIENCE / Political Ideologies / Fascism & Totalitarianism
-POL042040		POLITICAL SCIENCE / Political Ideologies / Radicalism
-POL043000		POLITICAL SCIENCE / Political Process / Political Advocacy
-POL044000		POLITICAL SCIENCE / Public Policy / Environmental Policy
-POL045000		POLITICAL SCIENCE / Colonialism & Post-Colonialism
-POL046000		POLITICAL SCIENCE / Commentary & Opinion
-POL047000		POLITICAL SCIENCE / Imperialism
-POL048000		POLITICAL SCIENCE / Intergovernmental Organizations
-POL049000		POLITICAL SCIENCE / Propaganda
-POL050000		POLITICAL SCIENCE / Public Policy / Communication Policy
-POL051000		POLITICAL SCIENCE / Utopias
-POL052000		POLITICAL SCIENCE / Women in Politics
-POL053000		POLITICAL SCIENCE / World / African
-POL054000		POLITICAL SCIENCE / World / Asian
-POL055000		POLITICAL SCIENCE / World / Australian & Oceanian
-POL056000		POLITICAL SCIENCE / World / Canadian
-POL057000		POLITICAL SCIENCE / World / Caribbean & Latin American
-POL058000		POLITICAL SCIENCE / World / European
-POL059000		POLITICAL SCIENCE / World / Middle Eastern
-POL060000		POLITICAL SCIENCE / World / Russian & Former Soviet Union
+LIT004050		(LITERARY CRITICISM / American / Hispanic American)
 
-REF		REFERENCE
-REF000000		REFERENCE / General
-REF001000		REFERENCE / Almanacs
-REF002000		REFERENCE / Atlases & Gazetteers
-REF004000		REFERENCE / Bibliographies & Indexes
-REF006000		REFERENCE / Catalogs
-REF007000		REFERENCE / Curiosities & Wonders
-REF008000		REFERENCE / Dictionaries
-REF009000		REFERENCE / Directories
-REF010000		REFERENCE / Encyclopedias
-REF011000		REFERENCE / Etiquette
-REF013000		REFERENCE / Genealogy & Heraldry
-REF015000		REFERENCE / Personal & Practical Guides
-REF018000		REFERENCE / Questions & Answers
-REF019000		REFERENCE / Quotations
-REF020000		REFERENCE / Research
-REF022000		REFERENCE / Thesauri
-REF023000		REFERENCE / Trivia
-REF024000		REFERENCE / Weddings
-REF025000		REFERENCE / Word Lists
-REF026000		REFERENCE / Writing Skills
-REF027000		REFERENCE / Yearbooks & Annuals
-REF028000		REFERENCE / Handbooks & Manuals
-REF030000		REFERENCE / Consumer Guides
+LIT004060		(LITERARY CRITICISM / Native American)
 
-REL		RELIGION
-REL012020		RELIGION / Christian Life / Devotional
-REL032010		RELIGION / Hinduism / History
-REL033000		RELIGION / History
-REL037000		RELIGION / Islam / General
-REL049000		RELIGION / Christianity / Orthodox
-REL084000		RELIGION / Religion, Politics & State
+LIT004070		(LITERARY CRITICISM / Australian & Oceanian)
 
-SCI		SCIENCE
-SCI000000		SCIENCE / General
-SCI001000		SCIENCE / Acoustics & Sound
-SCI003000		SCIENCE / Applied Sciences
-SCI004000		SCIENCE / Astronomy
-SCI005000		SCIENCE / Physics / Astrophysics
-SCI007000		SCIENCE / Life Sciences / Biochemistry
-SCI008000		SCIENCE / Life Sciences / Biology
-SCI009000		SCIENCE / Life Sciences / Biophysics
-SCI010000		SCIENCE / Biotechnology
-SCI011000		SCIENCE / Life Sciences / Botany
-SCI012000		SCIENCE / Chaotic Behavior in Systems
-SCI013000		SCIENCE / Chemistry / General
-SCI013010		SCIENCE / Chemistry / Analytic
-SCI013020		SCIENCE / Chemistry / Clinical
-SCI013030		SCIENCE / Chemistry / Inorganic
-SCI013040		SCIENCE / Chemistry / Organic
-SCI013050		SCIENCE / Chemistry / Physical & Theoretical
-SCI013060		SCIENCE / Chemistry / Industrial & Technical
-SCI013070		SCIENCE / Chemistry / Computational & Molecular Modeling
-SCI013080		SCIENCE / Chemistry / Environmental
-SCI013090		SCIENCE / Chemistry / Toxicology
-SCI015000		SCIENCE / Cosmology
-SCI016000		SCIENCE / Physics / Crystallography
-SCI017000		SCIENCE / Life Sciences / Cell Biology
-SCI018000		SCIENCE / Mechanics / Dynamics
-SCI019000		SCIENCE / Earth Sciences / General
-SCI020000		SCIENCE / Life Sciences / Ecology
-SCI021000		SCIENCE / Physics / Electricity
-SCI022000		SCIENCE / Physics / Electromagnetism
-SCI023000		SCIENCE / Electron Microscopes & Microscopy
-SCI024000		SCIENCE / Energy
-SCI025000		SCIENCE / Life Sciences / Zoology / Entomology
-SCI026000		SCIENCE / Environmental Science
-SCI027000		SCIENCE / Life Sciences / Evolution
-SCI028000		SCIENCE / Experiments & Projects
-SCI029000		SCIENCE / Life Sciences / Genetics & Genomics
-SCI030000		SCIENCE / Earth Sciences / Geography
-SCI031000		SCIENCE / Earth Sciences / Geology
-SCI032000		SCIENCE / Physics / Geophysics
-SCI033000		SCIENCE / Gravity
-SCI034000		SCIENCE / History
-SCI036000		SCIENCE / Life Sciences / Human Anatomy & Physiology
-SCI038000		SCIENCE / Physics / Magnetism
-SCI039000		SCIENCE / Life Sciences / Marine Biology
-SCI040000		SCIENCE / Physics / Mathematical & Computational
-SCI041000		SCIENCE / Mechanics / General
-SCI042000		SCIENCE / Earth Sciences / Meteorology & Climatology
-SCI043000		SCIENCE / Research & Methodology
-SCI045000		SCIENCE / Life Sciences / Microbiology
-SCI047000		SCIENCE / Microscopes & Microscopy
-SCI048000		SCIENCE / Earth Sciences / Mineralogy
-SCI049000		SCIENCE / Life Sciences / Molecular Biology
-SCI050000		SCIENCE / Nanoscience
-SCI051000		SCIENCE / Physics / Nuclear
-SCI052000		SCIENCE / Earth Sciences / Oceanography
-SCI053000		SCIENCE / Physics / Optics & Light
-SCI054000		SCIENCE / Paleontology
-SCI055000		SCIENCE / Physics / General
-SCI056000		SCIENCE / Life Sciences / Anatomy & Physiology
-SCI057000		SCIENCE / Physics / Quantum Theory
-SCI058000		SCIENCE / Radiation
-SCI059000		SCIENCE / Radiology
-SCI060000		SCIENCE / Reference
-SCI061000		SCIENCE / Physics / Relativity
-SCI063000		SCIENCE / Study & Teaching
-SCI064000		SCIENCE / System Theory
-SCI065000		SCIENCE / Mechanics / Thermodynamics
-SCI066000		SCIENCE / Time
-SCI067000		SCIENCE / Waves & Wave Mechanics
-SCI068000		SCIENCE / Weights & Measures
-SCI070000		SCIENCE / Life Sciences / Zoology / General
-SCI070010		SCIENCE / Life Sciences / Zoology / Ichthyology & Herpetology
-SCI070020		SCIENCE / Life Sciences / Zoology / Invertebrates
-SCI070030		SCIENCE / Life Sciences / Zoology / Mammals
-SCI070040		SCIENCE / Life Sciences / Zoology / Ornithology
-SCI070050		SCIENCE / Life Sciences / Zoology / Primatology
-SCI072000		SCIENCE / Life Sciences / Developmental Biology
-SCI073000		SCIENCE / Life Sciences / Horticulture
-SCI074000		SCIENCE / Physics / Atomic & Molecular
-SCI075000		SCIENCE / Philosophy & Social Aspects
-SCI076000		SCIENCE / Scientific Instruments
-SCI077000		SCIENCE / Physics / Condensed Matter
-SCI078000		SCIENCE / Spectroscopy & Spectrum Analysis
-SCI079000		SCIENCE / Mechanics / Statics
-SCI080000		SCIENCE / Essays
-SCI081000		SCIENCE / Earth Sciences / Hydrology
-SCI082000		SCIENCE / Earth Sciences / Seismology & Volcanism
-SCI083000		SCIENCE / Earth Sciences / Limnology
-SCI084000		SCIENCE / Mechanics / Aerodynamics
-SCI085000		SCIENCE / Mechanics / Fluids
-SCI086000		SCIENCE / Life Sciences / General
-SCI087000		SCIENCE / Life Sciences / Taxonomy
-SCI088000		SCIENCE / Life Sciences / Biological Diversity
-SCI089000		SCIENCE / Life Sciences / Neuroscience
-SCI090000		SCIENCE / Cognitive Science
-SCI091000		SCIENCE / Earth Sciences / Sedimentology & Stratigraphy
-SCI092000		SCIENCE / Global Warming & Climate Change
-SCI093000		SCIENCE / Laboratory Techniques
-SCI094000		SCIENCE / Life Sciences / Mycology
-SCI095000		SCIENCE / Mechanics / Hydrodynamics
-SCI096000		SCIENCE / Mechanics / Solids
-SCI097000		SCIENCE / Physics / Polymer
-SCI098000		SCIENCE / Space Science
+LIT004080		(LITERARY CRITICISM / Canadian)
 
-SOC		SOCIAL SCIENCE
-SOC000000		SOCIAL SCIENCE / General
-SOC001000		SOCIAL SCIENCE / Ethnic Studies / African American Studies
-SOC002000		SOCIAL SCIENCE / Anthropology / General
-SOC002010		SOCIAL SCIENCE / Anthropology / Cultural
-SOC002020		SOCIAL SCIENCE / Anthropology / Physical
-SOC003000		SOCIAL SCIENCE / Archaeology
-SOC004000		SOCIAL SCIENCE / Criminology
-SOC005000		SOCIAL SCIENCE / Customs & Traditions
-SOC006000		SOCIAL SCIENCE / Demography
-SOC007000		SOCIAL SCIENCE / Emigration & Immigration
-SOC008000		SOCIAL SCIENCE / Ethnic Studies / General
-SOC010000		SOCIAL SCIENCE / Feminism & Feminist Theory
-SOC011000		SOCIAL SCIENCE / Folklore & Mythology
-SOC012000		SOCIAL SCIENCE / Gay Studies
-SOC013000		SOCIAL SCIENCE / Gerontology
-SOC014000		SOCIAL SCIENCE / Holidays (non-religious)
-SOC015000		SOCIAL SCIENCE / Human Geography
-SOC016000		SOCIAL SCIENCE / Human Services
-SOC017000		SOCIAL SCIENCE / Lesbian Studies
-SOC018000		SOCIAL SCIENCE / Men's Studies
-SOC019000		SOCIAL SCIENCE / Methodology
-SOC020000		SOCIAL SCIENCE / Minority Studies
-SOC021000		SOCIAL SCIENCE / Ethnic Studies / Native American Studies
-SOC022000		SOCIAL SCIENCE / Popular Culture
-SOC023000		SOCIAL SCIENCE / Reference
-SOC024000		SOCIAL SCIENCE / Research
-SOC025000		SOCIAL SCIENCE / Social Work
-SOC026000		SOCIAL SCIENCE / Sociology / General
-SOC026010		SOCIAL SCIENCE / Sociology / Marriage & Family
-SOC026020		SOCIAL SCIENCE / Sociology / Rural
-SOC026030		SOCIAL SCIENCE / Sociology / Urban
-SOC027000		SOCIAL SCIENCE / Statistics
-SOC028000		SOCIAL SCIENCE / Women's Studies
-SOC029000		SOCIAL SCIENCE / People with Disabilities
-SOC030000		SOCIAL SCIENCE / Penology
-SOC031000		SOCIAL SCIENCE / Discrimination & Race Relations
-SOC032000		SOCIAL SCIENCE / Gender Studies
-SOC033000		SOCIAL SCIENCE / Philanthropy & Charity
-SOC034000		SOCIAL SCIENCE / Pornography
-SOC035000		SOCIAL SCIENCE / Volunteer Work
-SOC036000		SOCIAL SCIENCE / Death & Dying
-SOC037000		SOCIAL SCIENCE / Future Studies
-SOC038000		SOCIAL SCIENCE / Freemasonry & Secret Societies
-SOC039000		SOCIAL SCIENCE / Sociology of Religion
-SOC040000		SOCIAL SCIENCE / Disasters & Disaster Relief
-SOC041000		SOCIAL SCIENCE / Essays
-SOC042000		SOCIAL SCIENCE / Developing & Emerging Countries
-SOC043000		SOCIAL SCIENCE / Ethnic Studies / Asian American Studies
-SOC044000		SOCIAL SCIENCE / Ethnic Studies / Hispanic American Studies
-SOC045000		SOCIAL SCIENCE / Poverty & Homelessness
-SOC046000		SOCIAL SCIENCE / Abortion & Birth Control
-SOC047000		SOCIAL SCIENCE / Children's Studies
-SOC048000		SOCIAL SCIENCE / Islamic Studies
-SOC049000		SOCIAL SCIENCE / Jewish Studies
-SOC050000		SOCIAL SCIENCE / Social Classes
-SOC051000		SOCIAL SCIENCE / Violence in Society
-SOC052000		SOCIAL SCIENCE / Media Studies
-SOC053000		SOCIAL SCIENCE / Regional Studies
-SOC054000		SOCIAL SCIENCE / Slavery
-SOC055000		SOCIAL SCIENCE / Agriculture & Food
-SOC056000		SOCIAL SCIENCE / Black Studies (Global)
-SOC057000		SOCIAL SCIENCE / Disease & Health Issues
-SOC058000		SOCIAL SCIENCE / Conspiracy Theories
-SOC059000		SOCIAL SCIENCE / Prostitution & Sex Trade
-SOC060000		SOCIAL SCIENCE / Sexual Abuse & Harassment
+LIT004100		(LITERARY CRITICISM / Caribbean & Latin American)
 
-SPO		SPORTS & RECREATION
-SPO066000		SPORTS & RECREATION / Sociology of Sports
+LIT004110		(LITERARY CRITICISM / European / Eastern)
+
+LIT004120		(LITERARY CRITICISM / European / English, Irish, Scottish, Welsh)
+
+LIT004130		(LITERARY CRITICISM / European / General)
+
+LIT004150		(LITERARY CRITICISM / European / French)
+
+LIT004160		(LITERARY CRITICISM / Gay & Lesbian)
+
+LIT004170		(LITERARY CRITICISM / European / German)
+
+LIT004180		(LITERARY CRITICISM / Gothic & Romance)
+
+LIT004190		(LITERARY CRITICISM / Ancient & Classical)
+
+LIT004200		(LITERARY CRITICISM / European / Italian)
+
+LIT004210		(LITERARY CRITICISM / Jewish)
+
+LIT004220		(LITERARY CRITICISM / Middle Eastern)
+
+LIT004230		(LITERARY CRITICISM / Mystery & Detective)
+
+LIT004240		(LITERARY CRITICISM / Russian & Former Soviet Union)
+
+LIT004250		(LITERARY CRITICISM / European / Scandinavian)
+
+LIT004260		(LITERARY CRITICISM / Science Fiction & Fantasy)
+
+LIT004280		(LITERARY CRITICISM / European / Spanish & Portuguese)
+
+LIT004290		(LITERARY CRITICISM / Women Authors)
+
+LIT006000		(LITERARY CRITICISM / Semiotics & Theory)
+
+LIT007000		(LITERARY CRITICISM / Books & Reading)
+
+LIT008000		(LITERARY CRITICISM / Asian / General)
+
+LIT008010		(LITERARY CRITICISM / Asian / Chinese)
+
+LIT008020		(LITERARY CRITICISM / Asian / Indic)
+
+LIT008030		(LITERARY CRITICISM / Asian / Japanese)
+
+LIT009000		(LITERARY CRITICISM / Children's Literature)
+
+LIT011000		(LITERARY CRITICISM / Medieval)
+
+LIT012000		(LITERARY CRITICISM / Reference)
+
+LIT013000		(LITERARY CRITICISM / Drama)
+
+LIT014000		(LITERARY CRITICISM / Poetry)
+
+LIT015000		(LITERARY CRITICISM / Shakespeare)
+
+LIT016000		(LITERARY CRITICISM / Humor)
+
+LIT017000		(LITERARY CRITICISM / Comics & Graphic Novels)
+
+LIT018000		(LITERARY CRITICISM / Short Stories)
+
+LIT019000		(LITERARY CRITICISM / Renaissance)
+  
+
+## MAT		(MATHEMATICS)
+MAT000000		(MATHEMATICS / General)
+  
+
+## MED		(MEDICAL)
+
+MED000000		(MEDICAL / General)
+
+MED039000		(MEDICAL / History)
+
+MED044000		(MEDICAL / Immunology)
+
+MED112000		(MEDICAL / Evidence-Based Medicine)
+
+  
+
+## NAT		(Nature)
+
+NAT011000		(NATURE / Environmental Conservation & Protection)
+
+## PER		(PERFORMING ARTS)
+PER000000		(PERFORMING ARTS / General)
+
+PER001000		(PERFORMING ARTS / Acting & Auditioning)
+
+PER002000		(PERFORMING ARTS / Circus)
+
+PER003000		(PERFORMING ARTS / Dance / General)
+
+PER003010		(PERFORMING ARTS / Dance / Classical & Ballet)
+
+PER003020		(PERFORMING ARTS / Dance / Folk)
+
+PER003030		(PERFORMING ARTS / Dance / Jazz)
+
+PER003040		(PERFORMING ARTS / Dance / Modern)
+
+PER003050		(PERFORMING ARTS / Dance / Notation)
+
+PER003060		(PERFORMING ARTS / Dance / Popular)
+
+PER003070		(PERFORMING ARTS / Dance / Reference)
+
+PER003080		(PERFORMING ARTS / Dance / Tap)
+
+PER004000		(PERFORMING ARTS / Film & Video / General)
+
+PER004010		(PERFORMING ARTS / Film & Video / Direction & Production)
+
+PER004020		(PERFORMING ARTS / Film & Video / Guides & Reviews)
+
+PER004030		(PERFORMING ARTS / Film & Video / History & Criticism)
+
+PER004040		(PERFORMING ARTS / Film & Video / Reference)
+
+PER004050		(PERFORMING ARTS / Film & Video / Screenwriting)
+)
+PER006000		(PERFORMING ARTS / Theater / Miming)
+)
+PER007000		(PERFORMING ARTS / Puppets & Puppetry)
+
+PER008000		(PERFORMING ARTS / Radio / General)
+
+PER008010		(PERFORMING ARTS / Radio / History & Criticism)
+
+PER008020		(PERFORMING ARTS / Radio / Reference)
+
+PER009000		(PERFORMING ARTS / Reference)
+
+PER010000		(PERFORMING ARTS / Television / General)
+
+PER010010		(PERFORMING ARTS / Television / Direction & Production)
+
+PER010020		(PERFORMING ARTS / Television / Guides & Reviews)
+
+PER010030		(PERFORMING ARTS / Television / History & Criticism)
+
+PER010040		(PERFORMING ARTS / Television / Reference)
+
+PER010050		(PERFORMING ARTS / Television / Screenwriting)
+
+PER011000		(PERFORMING ARTS / Theater / General)
+
+PER011010		(PERFORMING ARTS / Theater / Direction & Production)
+
+PER011020		(PERFORMING ARTS / Theater / History & Criticism)
+
+PER011030		(PERFORMING ARTS / Theater / Playwriting)
+
+PER011040		(PERFORMING ARTS / Theater / Stagecraft)
+
+PER013000		(PERFORMING ARTS / Theater / Broadway & Musical Revue)
+
+PER014000		(PERFORMING ARTS / Business Aspects)
+
+PER015000		(PERFORMING ARTS / Comedy)
+
+PER016000		(PERFORMING ARTS / Screenplays)
+
+PER017000		(PERFORMING ARTS / Animation)
+
+PER018000		(PERFORMING ARTS / Individual Director)
+
+PER019000		(PERFORMING ARTS / Storytelling)
+
+PER020000		(PERFORMING ARTS / Monologues & Scenes)
+
+
+## PHI		(PHILOSOPHY)
+
+PHI000000		(PHILOSOPHY / General)
+
+PHI001000		(PHILOSOPHY / Aesthetics)
+
+PHI002000		(PHILOSOPHY / History & Surveys / Ancient & Classical)
+
+PHI003000		(PHILOSOPHY / Eastern)
+
+PHI004000		(PHILOSOPHY / Epistemology)
+
+PHI005000		(PHILOSOPHY / Ethics & Moral Philosophy)
+
+PHI006000		(PHILOSOPHY / Movements / Existentialism)
+
+PHI007000		(PHILOSOPHY / Free Will & Determinism)
+
+PHI008000		(PHILOSOPHY / Good & Evil)
+
+PHI009000		(PHILOSOPHY / History & Surveys / General)
+
+PHI010000		(PHILOSOPHY / Movements / Humanism)
+
+PHI011000		(PHILOSOPHY / Logic)
+
+PHI012000		(PHILOSOPHY / History & Surveys / Medieval)
+
+PHI013000		(PHILOSOPHY / Metaphysics)
+
+PHI014000		(PHILOSOPHY / Methodology)
+
+PHI015000		(PHILOSOPHY / Mind & Body)
+
+PHI016000		(PHILOSOPHY / History & Surveys / Modern)
+
+PHI018000		(PHILOSOPHY / Movements / Phenomenology)
+
+PHI019000		(PHILOSOPHY / Political)
+
+PHI020000		(PHILOSOPHY / Movements / Pragmatism)
+
+PHI021000		(PHILOSOPHY / Reference)
+
+PHI022000		(PHILOSOPHY / Religious)
+
+PHI023000		(PHILOSOPHY / Taoist)
+
+PHI025000		(PHILOSOPHY / Zen)
+
+PHI026000		(PHILOSOPHY / Criticism)
+
+PHI027000		(PHILOSOPHY / Movements / Deconstruction)
+
+PHI028000		(PHILOSOPHY / Buddhist)
+
+PHI029000		(PHILOSOPHY / Movements / Structuralism)
+
+PHI030000		(PHILOSOPHY / Movements / Utilitarianism)
+
+PHI031000		(PHILOSOPHY / Movements / General)
+
+PHI032000		(PHILOSOPHY / Movements / Rationalism)
+
+PHI033000		(PHILOSOPHY / Hindu)
+
+PHI034000		(PHILOSOPHY / Social)
+
+PHI035000		(PHILOSOPHY / Essays)
+
+PHI036000		(PHILOSOPHY / Hermeneutics)
+
+PHI037000		(PHILOSOPHY / History & Surveys / Renaissance)
+
+PHI038000		(PHILOSOPHY / Language)
+
+PHI039000		(PHILOSOPHY / Movements / Analytic)
+
+PHI040000		(PHILOSOPHY / Movements / Critical Theory)
+
+PHI041000		(PHILOSOPHY / Movements / Empiricism)
+
+PHI042000		(PHILOSOPHY / Movements / Idealism)
+
+PHI043000		(PHILOSOPHY / Movements / Post-Structuralism)
+
+PHI044000		(PHILOSOPHY / Movements / Realism)
+  
+
+## PHO		(PHOTOGRAPHY)
+PHO023000		(PHOTOGRAPHY / Subjects & Themes / General)
+  
+
+## POE		(POETRY)
+POE005020		(POETRY / European / English, Irish, Scottish, Welsh)
+POE021000		(POETRY / Gay & Lesbian)
+
+  
+
+## POL		(POLITICAL SCIENCE)
+
+POL000000		(POLITICAL SCIENCE / General)
+
+POL001000		(POLITICAL SCIENCE / International Relations / Arms Control)
+
+POL002000		(POLITICAL SCIENCE / Public Policy / City Planning & Urban Development)
+
+POL003000		(POLITICAL SCIENCE / Civics & Citizenship)
+
+POL004000		(POLITICAL SCIENCE / Civil Rights)
+
+POL005000		(POLITICAL SCIENCE / Political Ideologies / Communism, Post-Communism & Socialism)
+
+POL006000		(POLITICAL SCIENCE / American Government / Legislative Branch)
+
+POL007000		(POLITICAL SCIENCE / Political Ideologies / Democracy)
+
+POL008000		(POLITICAL SCIENCE / Political Process / Elections)
+
+POL009000		(POLITICAL SCIENCE / Comparative Politics)
+
+POL010000		(POLITICAL SCIENCE / History & Theory)
+
+POL011000		(POLITICAL SCIENCE / International Relations / General)
+
+POL011010		(POLITICAL SCIENCE / International Relations / Diplomacy)
+
+POL011020		(POLITICAL SCIENCE / International Relations / Trade & Tariffs)
+
+POL012000		(POLITICAL SCIENCE / Security (National & International))
+
+POL013000		(POLITICAL SCIENCE / Labor & Industrial Relations)
+
+POL014000		(POLITICAL SCIENCE / Law Enforcement)
+
+POL015000		(POLITICAL SCIENCE / Political Process / Political Parties)
+
+POL016000		(POLITICAL SCIENCE / Political Process / General)
+
+POL017000		(POLITICAL SCIENCE / Public Affairs & Administration)
+
+POL018000		(POLITICAL SCIENCE / Reference)
+
+POL019000		(POLITICAL SCIENCE / Public Policy / Social Services & Welfare)
+
+POL020000		(POLITICAL SCIENCE / American Government / State & Provincial)
+
+POL021000		(POLITICAL SCIENCE / International Relations / Treaties)
+
+POL022000		(POLITICAL SCIENCE / Constitutions)
+
+POL023000		(POLITICAL SCIENCE / Political Economy)
+
+POL024000		(POLITICAL SCIENCE / Public Policy / Economic Policy)
+
+POL025000		(POLITICAL SCIENCE / Political Process / Leadership)
+
+POL026000		(POLITICAL SCIENCE / Public Policy / Regional Planning)
+
+POL027000		(POLITICAL SCIENCE / Public Policy / Social Security)
+
+POL028000		(POLITICAL SCIENCE / Public Policy / General)
+
+POL029000		(POLITICAL SCIENCE / Public Policy / Social Policy)
+
+POL030000		(POLITICAL SCIENCE / American Government / National)
+
+POL031000		(POLITICAL SCIENCE / Political Ideologies / Nationalism & Patriotism)
+
+POL032000		(POLITICAL SCIENCE / Essays)
+
+POL033000		(POLITICAL SCIENCE / Globalization)
+
+POL034000		(POLITICAL SCIENCE / Peace)
+
+POL035000		(POLITICAL SCIENCE / Political Freedom)
+
+POL035010		(POLITICAL SCIENCE / Human Rights)
+
+POL036000		(POLITICAL SCIENCE / Intelligence & Espionage)
+
+POL037000		(POLITICAL SCIENCE / Terrorism)
+
+POL038000		(POLITICAL SCIENCE / Public Policy / Cultural Policy)
+
+POL039000		(POLITICAL SCIENCE / Censorship)
+
+POL040000		(POLITICAL SCIENCE / American Government / General)
+
+POL040010		(POLITICAL SCIENCE / American Government / Executive Branch)
+
+POL040020		(POLITICAL SCIENCE / World / General)
+
+POL040030		(POLITICAL SCIENCE / American Government / Judicial Branch)
+
+POL040040		(POLITICAL SCIENCE / American Government / Local)
+
+POL041000		(POLITICAL SCIENCE / NGOs (Non-Governmental Organizations)
+
+POL042000		(POLITICAL SCIENCE / Political Ideologies / General)
+
+POL042010		(POLITICAL SCIENCE / Political Ideologies / Anarchism)
+
+POL042020		(POLITICAL SCIENCE / Political Ideologies / Conservatism & Liberalism)
+
+POL042030		(POLITICAL SCIENCE / Political Ideologies / Fascism & Totalitarianism)
+
+POL042040		(POLITICAL SCIENCE / Political Ideologies / Radicalism)
+
+POL043000		(POLITICAL SCIENCE / Political Process / Political Advocacy)
+
+POL044000		(POLITICAL SCIENCE / Public Policy / Environmental Policy)
+
+POL045000		(POLITICAL SCIENCE / Colonialism & Post-Colonialism)
+
+POL046000		(POLITICAL SCIENCE / Commentary & Opinion)
+
+POL047000		(POLITICAL SCIENCE / Imperialism)
+
+POL048000		(POLITICAL SCIENCE / Intergovernmental Organizations)
+
+POL049000		(POLITICAL SCIENCE / Propaganda)
+
+POL050000		(POLITICAL SCIENCE / Public Policy / Communication Policy)
+
+POL051000		(POLITICAL SCIENCE / Utopias)
+
+POL052000		(POLITICAL SCIENCE / Women in Politics)
+
+POL053000		(POLITICAL SCIENCE / World / African)
+
+POL054000		(POLITICAL SCIENCE / World / Asian)
+
+POL055000		(POLITICAL SCIENCE / World / Australian & Oceanian)
+
+POL056000		(POLITICAL SCIENCE / World / Canadian)
+
+POL057000		(POLITICAL SCIENCE / World / Caribbean & Latin American)
+
+POL058000		(POLITICAL SCIENCE / World / European)
+
+POL059000		(POLITICAL SCIENCE / World / Middle Eastern)
+
+POL060000		(POLITICAL SCIENCE / World / Russian & Former Soviet Union)
+
+
+## REF		(REFERENCE)
+
+REF000000		(REFERENCE / General)
+
+REF001000		(REFERENCE / Almanacs)
+
+REF002000		(REFERENCE / Atlases & Gazetteers)
+
+REF004000		(REFERENCE / Bibliographies & Indexes)
+
+REF006000		(REFERENCE / Catalogs)
+
+REF007000		(REFERENCE / Curiosities & Wonders)
+
+REF008000		(REFERENCE / Dictionaries)
+
+REF009000		(REFERENCE / Directories)
+
+REF010000		(REFERENCE / Encyclopedias)
+
+REF011000		(REFERENCE / Etiquette)
+
+REF013000		(REFERENCE / Genealogy & Heraldry)
+
+REF015000		(REFERENCE / Personal & Practical Guides)
+
+REF018000		(REFERENCE / Questions & Answers)
+
+REF019000		(REFERENCE / Quotations)
+
+REF020000		(REFERENCE / Research)
+
+REF022000		(REFERENCE / Thesauri)
+
+REF023000		(REFERENCE / Trivia)
+
+REF024000		(REFERENCE / Weddings)
+
+REF025000		(REFERENCE / Word Lists)
+
+REF026000		(REFERENCE / Writing Skills)
+
+REF027000		(REFERENCE / Yearbooks & Annuals)
+
+REF028000		(REFERENCE / Handbooks & Manuals)
+
+REF030000		(REFERENCE / Consumer Guides)
+
+  
+## REL		(RELIGION)
+
+REL012020		(RELIGION / Christian Life / Devotional)
+
+REL032010		(RELIGION / Hinduism / History)
+
+REL033000		(RELIGION / History)
+
+REL037000		(RELIGION / Islam / General)
+
+REL049000		(RELIGION / Christianity / Orthodox)
+
+REL084000		(RELIGION / Religion, Politics & State)
+  
+
+
+## SCI		(SCIENCE)
+SCI000000		(SCIENCE / General)
+
+SCI001000		(SCIENCE / Acoustics & Sound)
+
+SCI003000		(SCIENCE / Applied Sciences)
+
+SCI004000		(SCIENCE / Astronomy)
+
+SCI005000		(SCIENCE / Physics / Astrophysics)
+
+SCI007000		(SCIENCE / Life Sciences / Biochemistry)
+
+SCI008000		(SCIENCE / Life Sciences / Biology)
+
+SCI009000		(SCIENCE / Life Sciences / Biophysics)
+
+SCI010000		(SCIENCE / Biotechnology)
+
+SCI011000		(SCIENCE / Life Sciences / Botany)
+
+SCI012000		(SCIENCE / Chaotic Behavior in Systems)
+
+SCI013000		(SCIENCE / Chemistry / General)
+
+SCI013010		(SCIENCE / Chemistry / Analytic)
+
+SCI013020		(SCIENCE / Chemistry / Clinical)
+
+SCI013030		(SCIENCE / Chemistry / Inorganic)
+
+SCI013040		(SCIENCE / Chemistry / Organic)
+
+SCI013050		(SCIENCE / Chemistry / Physical & Theoretical)
+
+SCI013060		(SCIENCE / Chemistry / Industrial & Technical)
+
+SCI013070		(SCIENCE / Chemistry / Computational & Molecular Modeling)
+
+SCI013080		(SCIENCE / Chemistry / Environmental)
+
+SCI013090		(SCIENCE / Chemistry / Toxicology)
+
+SCI015000		(SCIENCE / Cosmology)
+
+SCI016000		(SCIENCE / Physics / Crystallography)
+
+SCI017000		(SCIENCE / Life Sciences / Cell Biology)
+
+SCI018000		(SCIENCE / Mechanics / Dynamics)
+
+SCI019000		(SCIENCE / Earth Sciences / General)
+
+SCI020000		(SCIENCE / Life Sciences / Ecology)
+
+SCI021000		(SCIENCE / Physics / Electricity)
+
+SCI022000		(SCIENCE / Physics / Electromagnetism)
+
+SCI023000		(SCIENCE / Electron Microscopes & Microscopy)
+
+SCI024000		(SCIENCE / Energy)
+
+SCI025000		(SCIENCE / Life Sciences / Zoology / Entomology)
+
+SCI026000		(SCIENCE / Environmental Science)
+
+SCI027000		(SCIENCE / Life Sciences / Evolution)
+
+SCI028000		(SCIENCE / Experiments & Projects)
+
+SCI029000		(SCIENCE / Life Sciences / Genetics & Genomics)
+
+SCI030000		(SCIENCE / Earth Sciences / Geography)
+
+SCI031000		(SCIENCE / Earth Sciences / Geology)
+
+SCI032000		(SCIENCE / Physics / Geophysics)
+
+SCI033000		(SCIENCE / Gravity)
+
+SCI034000		(SCIENCE / History)
+
+SCI036000		(SCIENCE / Life Sciences / Human Anatomy & Physiology)
+
+SCI038000		(SCIENCE / Physics / Magnetism)
+
+SCI039000		(SCIENCE / Life Sciences / Marine Biology)
+
+SCI040000		(SCIENCE / Physics / Mathematical & Computational)
+
+SCI041000		(SCIENCE / Mechanics / General)
+
+SCI042000		(SCIENCE / Earth Sciences / Meteorology & Climatology)
+
+SCI043000		(SCIENCE / Research & Methodology)
+
+SCI045000		(SCIENCE / Life Sciences / Microbiology)
+
+SCI047000		(SCIENCE / Microscopes & Microscopy)
+
+SCI048000		(SCIENCE / Earth Sciences / Mineralogy)
+
+SCI049000		(SCIENCE / Life Sciences / Molecular Biology)
+
+SCI050000		(SCIENCE / Nanoscience)
+
+SCI051000		(SCIENCE / Physics / Nuclear)
+
+SCI052000		(SCIENCE / Earth Sciences / Oceanography)
+
+SCI053000		(SCIENCE / Physics / Optics & Light)
+
+SCI054000		(SCIENCE / Paleontology)
+
+SCI055000		(SCIENCE / Physics / General)
+
+SCI056000		(SCIENCE / Life Sciences / Anatomy & Physiology)
+
+SCI057000		(SCIENCE / Physics / Quantum Theory)
+
+SCI058000		(SCIENCE / Radiation)
+
+SCI059000		(SCIENCE / Radiology)
+
+SCI060000		(SCIENCE / Reference)
+
+SCI061000		(SCIENCE / Physics / Relativity)
+
+SCI063000		(SCIENCE / Study & Teaching)
+
+SCI064000		(SCIENCE / System Theory)
+
+SCI065000		(SCIENCE / Mechanics / Thermodynamics)
+
+SCI066000		(SCIENCE / Time)
+
+SCI067000		(SCIENCE / Waves & Wave Mechanics)
+
+SCI068000		(SCIENCE / Weights & Measures)
+
+SCI070000		(SCIENCE / Life Sciences / Zoology / General)
+
+SCI070010		(SCIENCE / Life Sciences / Zoology / Ichthyology & Herpetology)
+
+SCI070020		(SCIENCE / Life Sciences / Zoology / Invertebrates)
+
+SCI070030		(SCIENCE / Life Sciences / Zoology / Mammals)
+
+SCI070040		(SCIENCE / Life Sciences / Zoology / Ornithology)
+
+SCI070050		(SCIENCE / Life Sciences / Zoology / Primatology)
+
+SCI072000		(SCIENCE / Life Sciences / Developmental Biology)
+
+SCI073000		(SCIENCE / Life Sciences / Horticulture)
+
+SCI074000		(SCIENCE / Physics / Atomic & Molecular)
+
+SCI075000		(SCIENCE / Philosophy & Social Aspects)
+
+SCI076000		(SCIENCE / Scientific Instruments)
+
+SCI077000		(SCIENCE / Physics / Condensed Matter)
+
+SCI078000		(SCIENCE / Spectroscopy & Spectrum Analysis)
+
+SCI079000		(SCIENCE / Mechanics / Statics)
+
+SCI080000		(SCIENCE / Essays)
+
+SCI081000		(SCIENCE / Earth Sciences / Hydrology)
+
+SCI082000		(SCIENCE / Earth Sciences / Seismology & Volcanism)
+
+SCI083000		(SCIENCE / Earth Sciences / Limnology)
+
+SCI084000		(SCIENCE / Mechanics / Aerodynamics)
+
+SCI085000		(SCIENCE / Mechanics / Fluids)
+
+SCI086000		(SCIENCE / Life Sciences / General)
+
+SCI087000		(SCIENCE / Life Sciences / Taxonomy)
+
+SCI088000		(SCIENCE / Life Sciences / Biological Diversity)
+
+SCI089000		(SCIENCE / Life Sciences / Neuroscience)
+
+SCI090000		(SCIENCE / Cognitive Science)
+
+SCI091000		(SCIENCE / Earth Sciences / Sedimentology & Stratigraphy)
+
+SCI092000		(SCIENCE / Global Warming & Climate Change)
+
+SCI093000		(SCIENCE / Laboratory Techniques)
+
+SCI094000		(SCIENCE / Life Sciences / Mycology)
+
+SCI095000		(SCIENCE / Mechanics / Hydrodynamics)
+
+SCI096000		(SCIENCE / Mechanics / Solids)
+
+SCI097000		(SCIENCE / Physics / Polymer)
+
+SCI098000		(SCIENCE / Space Science)
+
+
+## SOC		(SOCIAL SCIENCE)
+SOC000000		(SOCIAL SCIENCE / General)
+
+SOC001000		(SOCIAL SCIENCE / Ethnic Studies / African American Studies)
+
+SOC002000		(SOCIAL SCIENCE / Anthropology / General)
+
+SOC002010		(SOCIAL SCIENCE / Anthropology / Cultural)
+
+SOC002020		(SOCIAL SCIENCE / Anthropology / Physical)
+
+SOC003000		(SOCIAL SCIENCE / Archaeology)
+
+SOC004000		(SOCIAL SCIENCE / Criminology)
+
+SOC005000		(SOCIAL SCIENCE / Customs & Traditions)
+
+SOC006000		(SOCIAL SCIENCE / Demography)
+
+SOC007000		(SOCIAL SCIENCE / Emigration & Immigration)
+
+SOC008000		(SOCIAL SCIENCE / Ethnic Studies / General)
+
+SOC010000		(SOCIAL SCIENCE / Feminism & Feminist Theory)
+
+SOC011000		(SOCIAL SCIENCE / Folklore & Mythology)
+
+SOC012000		(SOCIAL SCIENCE / Gay Studies)
+
+SOC013000		(SOCIAL SCIENCE / Gerontology)
+
+SOC014000		(SOCIAL SCIENCE / Holidays (non-religious))
+
+SOC015000		(SOCIAL SCIENCE / Human Geography)
+
+SOC016000		(SOCIAL SCIENCE / Human Services)
+
+SOC017000		(SOCIAL SCIENCE / Lesbian Studies)
+
+SOC018000		(SOCIAL SCIENCE / Men's Studies)
+
+SOC019000		(SOCIAL SCIENCE / Methodology)
+
+SOC020000		(SOCIAL SCIENCE / Minority Studies)
+
+SOC021000		(SOCIAL SCIENCE / Ethnic Studies / Native American Studies)
+
+SOC022000		(SOCIAL SCIENCE / Popular Culture)
+
+SOC023000		(SOCIAL SCIENCE / Reference)
+
+SOC024000		(SOCIAL SCIENCE / Research)
+
+SOC025000		(SOCIAL SCIENCE / Social Work)
+
+SOC026000		(SOCIAL SCIENCE / Sociology / General)
+
+SOC026010		(SOCIAL SCIENCE / Sociology / Marriage & Family)
+
+SOC026020		(SOCIAL SCIENCE / Sociology / Rural)
+
+SOC026030		(SOCIAL SCIENCE / Sociology / Urban)
+
+SOC027000		(SOCIAL SCIENCE / Statistics)
+
+SOC028000		(SOCIAL SCIENCE / Women's Studies)
+
+SOC029000		(SOCIAL SCIENCE / People with Disabilities)
+
+SOC030000		(SOCIAL SCIENCE / Penology)
+
+SOC031000		(SOCIAL SCIENCE / Discrimination & Race Relations)
+
+SOC032000		(SOCIAL SCIENCE / Gender Studies)
+
+SOC033000		(SOCIAL SCIENCE / Philanthropy & Charity)
+
+SOC034000		(SOCIAL SCIENCE / Pornography)
+
+SOC035000		(SOCIAL SCIENCE / Volunteer Work)
+
+SOC036000		(SOCIAL SCIENCE / Death & Dying)
+
+SOC037000		(SOCIAL SCIENCE / Future Studies)
+
+SOC038000		(SOCIAL SCIENCE / Freemasonry & Secret Societies)
+
+SOC039000		(SOCIAL SCIENCE / Sociology of Religion)
+
+SOC040000		(SOCIAL SCIENCE / Disasters & Disaster Relief)
+
+SOC041000		(SOCIAL SCIENCE / Essays)
+
+SOC042000		(SOCIAL SCIENCE / Developing & Emerging Countries)
+
+SOC043000		(SOCIAL SCIENCE / Ethnic Studies / Asian American Studies)
+
+SOC044000		(SOCIAL SCIENCE / Ethnic Studies / Hispanic American Studies)
+
+SOC045000		(SOCIAL SCIENCE / Poverty & Homelessness)
+
+SOC046000		(SOCIAL SCIENCE / Abortion & Birth Control)
+
+SOC047000		(SOCIAL SCIENCE / Children's Studies)
+
+SOC048000		(SOCIAL SCIENCE / Islamic Studies)
+
+SOC049000		(SOCIAL SCIENCE / Jewish Studies)
+
+SOC050000		(SOCIAL SCIENCE / Social Classes)
+
+SOC051000		(SOCIAL SCIENCE / Violence in Society)
+
+SOC052000		(SOCIAL SCIENCE / Media Studies)
+
+SOC053000		(SOCIAL SCIENCE / Regional Studies)
+
+SOC054000		(SOCIAL SCIENCE / Slavery)
+
+SOC055000		(SOCIAL SCIENCE / Agriculture & Food
+
+SOC056000		(SOCIAL SCIENCE / Black Studies (Global))
+
+SOC057000		(SOCIAL SCIENCE / Disease & Health Issues)
+
+SOC058000		(SOCIAL SCIENCE / Conspiracy Theories)
+
+SOC059000		(SOCIAL SCIENCE / Prostitution & Sex Trade)
+
+SOC060000		(SOCIAL SCIENCE / Sexual Abuse & Harassment)
+
+
+## SPO		(SPORTS & RECREATION)
+SPO066000		(SPORTS & RECREATION / Sociology of Sports)
