@@ -78,7 +78,11 @@ _Remarque :_ "notedelecture" n'est plus utilisé (excepté par les revues ayant 
 2. _Types de la classe "fichiers"_
 * couverture1
 * imageaccroche
-* facsimile
+* facsimile  
+
+_Remarque :_   
+    ♦ Au niveau du volume, Revues.org admet le type "couverture1", "imageaccroche" et "facsimile".  
+    ♦ Au niveau de l'unité éditoriale, Revues.org admet les types "imageaccroche" et "facsimile".
 
 3. _Types de la classe "publications"_
 * souspartie
@@ -105,6 +109,10 @@ _Remarque :_ les types "index" et "adressebibliographique" sont réservés aux o
 * couverture4
 * facsimile
 * tdm
+
+_Remarque :_ 
+    ♦ Au niveau du volume, OpenEdition Books admet les types "couverture1", "couverture4", "tdm" et "facsimile".  
+    ♦ Au niveau de l'unité éditoriale, OpenEdition Books admet le type "facsimile".
 
 3. _Types de la classe "publications"_
 * livre
@@ -408,9 +416,9 @@ Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "souspartie"
 	
     </mets:structMap> 
 
-■ **Les documents annexes : couverture, quatrième de couverture, image d'accroche et fichier annexe**
+■ **Les fichiers annexes : couverture, quatrième de couverture, image d'accroche, fac-similé et table des matières**
 
-Les métadonnées des types "couverture1", "couverture4", "tdm", “imageaccroche”, "facsimile" et “fichierannexe”** sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre. 
+Les métadonnées des types "couverture1", "couverture4", "tdm", “imageaccroche” et "facsimile"** sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre. 
  
 Xpath : //mods:titleInfo/mods:title
 
@@ -477,18 +485,6 @@ Et que l'on retrouve dans la `<mets:fileSec>`:
 
 
   
-_Rappel concernant les documents annexes (types de la classe "fichiers") :_
 
-* **Pour OpenEdition Books**
-
-♦ Au niveau du volume, OpenEdition Books admet les types "couverture1", "couverture4", "tdm" et "facsimile".
-
-♦ Au niveau de l'unité éditoriale, OpenEdition Books admet le type "facsimile".
-
-* **Pour Revues.org**
-
-♦ Au niveau du volume, Revues.org admet le type "couverture1", "imageaccroche" et "facsimile".
-
-♦ Au niveau de l'unité éditoriale, Revues.org admet les types "imageaccroche" et "facsimile".
 
 
