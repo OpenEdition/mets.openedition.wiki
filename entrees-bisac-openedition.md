@@ -1,6 +1,7 @@
 # Index Bisac d'OpenEdition
 
-**entrées** (description de l'entrée)
+**Ci-dessous :** 
+entrée de l'index (description de l'entrée)
 
 
 ## ARC		(ARCHITECTURE)
