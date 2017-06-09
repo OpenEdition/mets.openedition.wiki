@@ -2,7 +2,7 @@
 
 **Ci-dessous :** 
 
-entrée de l'index (description de l'entrée)
+entrée de l'index (explication de l'entrée)
 
   
 
