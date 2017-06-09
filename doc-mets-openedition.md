@@ -72,6 +72,8 @@ Les volumes comportent souvent des incohérences entre la table des matières et
 * notedelecture
 * chronique
 * actualite
+
+_Remarque :_ "notedelecture" n'est plus utilisé (excepté par les revues ayant un historique avec ce type de document). Aujourd'hui c'est "compterendu" qui remplace "notedelecture".
                 
 2. _Types de la classe "fichiers"_
 * couverture1
@@ -95,6 +97,8 @@ Les volumes comportent souvent des incohérences entre la table des matières et
 * annexe
 * adressebibliographique
 * pageliminaire
+
+_Remarque :_ les types "index" et "adressebibliographique" sont réservés aux ouvrages issus de numérisation.
 
 2. _Types de la classe "fichiers"_
 * couverture1
@@ -213,7 +217,7 @@ Il faudra ajouter
     </mets:amdSec>
 
 
-La `<dmdSec>` de ce volume devra faire référence à l’aide de l’attribut AMDID à l’ID spécifié dans la balise `<amdSec>`.
+La `<dmdSec>` de ce volume devra faire référence, à l’aide de l’attribut AMDID, à l’ID spécifié dans la balise `<amdSec>`.
 
 _Exemple :_
 
