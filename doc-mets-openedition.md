@@ -229,7 +229,7 @@ Chaque élément `<div>` utilisé dans la `<strucMap>` peut être décrit dans u
 * ID : un identifiant unique correspondant à l'attribut DMDID utilisé dans la `<structMap>`
 
 Les éléments `<dmdSec>` sont nécessaires pour : 
-* tous les objets de classe "fichiers" : types “imageaccroche”, "couverture1" et “fichierannexe” (par exemple, les fac-similés) pour Revues.org / "couverture1", "couverture4", "facsimile", "tdm" pour OpenEdition Books
+* tous les objets de classe "fichiers" : types “imageaccroche”, "couverture1" et “facsimile” pour Revues.org / "couverture1", "couverture4", "facsimile", "tdm" pour OpenEdition Books
 * et toutes les publications : “numero” et “souspartie” pour Revues.org / "livre" et "souspartie" pour OpenEdition Books
 
 qui sont présents dans `<structMap>` et auxquels sont associées des métadonnées.
@@ -472,7 +472,8 @@ Et que l'on retrouve dans la `<mets:fileSec>`:
     </mets:fileSec>
 
 
-_Rappel concernant les documents annexes (types de la classe "fichiers"):_
+  
+_Rappel concernant les documents annexes (types de la classe "fichiers") :_
 
 * **Pour OpenEdition Books**
 
