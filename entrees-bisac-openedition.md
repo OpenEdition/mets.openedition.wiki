@@ -1,6 +1,7 @@
 # Index Bisac d'OpenEdition
 
 **Ci-dessous :** 
+
 entrée de l'index (description de l'entrée)
 
 
