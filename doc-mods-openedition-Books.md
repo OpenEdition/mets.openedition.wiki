@@ -149,13 +149,13 @@ _Remarque :_
 ### ISI :  
 xpath : ./mods:subject[@authority="isi"]/mods:topic
 
-_Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition_  
+_Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition._  
 (Cet index ne peut contenir que les éléments ISI retenus par OpenEdition)
 
 ### Index Openedition :  
 xpath : ./mods:subject[@authority="openedition"]/mods:topic
 
-_Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition_  
+_Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition._  
 (cet index ne peut contenir que les codes OpenEdition définis par OpenEdition)
 
 
