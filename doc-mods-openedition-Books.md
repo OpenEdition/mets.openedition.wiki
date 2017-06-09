@@ -1,6 +1,6 @@
 # La documentation MODS spécifique à OpenEdition Books
 
-■ **Auteurs**
+## Auteurs
 
 * Nom de famille :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type="family"]
@@ -13,7 +13,7 @@ Pour des raisons de commodité dans la validation XML du fichier METS, il faut p
 
 
 
-■ **Editeur scientifique**
+## Éditeur scientifique
 
 * Nom de famille :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="editor"]/mods:namePart[@type="family"]
@@ -24,7 +24,7 @@ xpath : ./mods:name[mods:role/mods:roleTerm/text()="editor"]/mods:description
 
 
 
-■ **Traducteur**
+## Traducteur
 
 * Nom de famille :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="translator"]/mods:namePart[@type="family"]
@@ -34,49 +34,49 @@ xpath : ./mods:name[mods:role/mods:roleTerm/text()="translator"]/mods:namePart[@
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="translator"]/mods:description
 
 
-■ **ISBN HTML**
+## ISBN HTML
 
 _Il ne s'agit pas d'un véritable ISBN, mais d'un code qui est fourni uniquement par OpenEdition._
 
 xpath : ./mods:identifier[@type="htmlisbn"]
 
-■ **Co-éditeur**
+## Co-éditeur
 
 On n'indique pas dans le fichier METS l'éditeur principal du livre car celui-ci est défini à un niveau plus général dans le système d'information.
 On renseigne par contre les éventuels co-éditeurs sous la forme suivante :  
 xpath : ./mods:originInfo/mods:publisher
 
-■ **Année d'édition**
+## Année d'édition
 
 xpath : ./mods:originInfo/mods:dateIssued[@encoding="w3cdtf"]
 
-■ **Lieu d'édition**
+## Lieu d'édition
 
 xpath : ./mods:originInfo/mods:place/mods:placeTerm
 
-■ **Numéro du livre dans la collection**
+## Numéro du livre dans la collection
 
 xpath : ./mods:part/mods:detail/mods:number
 
-■ **Pagination**
+## Pagination
 
  xpath : ./mods:physicalDescription/mods:extent
 
-■ **Langue principale du livre**
+## Langue principale du livre
 
 La langue doit être exprimée selon la norme ISO639-1 (fr, en, de...)  
 xpath : ./mods:language[@usage="primary"]/mods:languageTerm[@type="code"]
 
-■ **Langue secondaire du livre**
+## Langue secondaire du livre
 
 La langue doit être exprimée selon la norme ISO639-1 (fr, en, de...)  
 xpath : ./mods:language[not(@usage)]/mods:languageTerm[@type="code"]
 
-■ **Licence**
+## Licence
 
 xpath : ./mods:accessCondition
 
-Cet élément ne peut contenir que les licences retenues par OpenEdition : 
+Cet élément ne peut contenir que les licences retenues par OpenEdition :   
 * CC BY 3.0
 * CC BY-NC 3.0
 * CC BY-NC-ND 3.0
@@ -85,7 +85,7 @@ Cet élément ne peut contenir que les licences retenues par OpenEdition :
 * CC BY-SA 3.0
 * OpenEdition Licence for Books
 
-■ **Résumé du livre**
+## Résumé du livre
 
 xpath : ./mods:abstract[@xml:lang="LANG-ISO639-1"][not(@type="excerpt")]
 où LANG-ISO639-1 correspond à la langue du résumé selon la norme ISO639-1 (fr, en, de...).
@@ -95,7 +95,7 @@ Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<e
 
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
-■ **Extrait du livre**
+## Extrait du livre
 
 xpath : ./mods:abstract[@type="excerpt"]
 
@@ -103,7 +103,7 @@ L’extrait du livre est utilisé en l’absence de résumé. Ce champ peut cont
 
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
-■ **Note de l’éditeur**
+## Note de l’éditeur
 
 xpath : ./mods:note[@type="publisher"]
 
@@ -113,7 +113,7 @@ Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<e
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 
-■ **Introduction de la publication** 
+## Introduction de la publication
 
 _(Ce champ ne s'affiche pas dans la maquette.)_
 
@@ -125,35 +125,34 @@ Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<e
 
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
-■ **Indexation**
+## Indexation
 
 Les éléments d'indexation doivent être placés dans des balises `<mods:subjects>`, distingués par un attribut "authority" :
 
-* Personnes citées :
+### Personnes citées :
 
-  ► Nom de famille : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="family"]
+* Nom de famille : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="family"]  
+* Prénom : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="given"]
 
-  ► Prénom : xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="given"]
-
-* Bisac : xpath : ./mods:subject[@authority="bisac"]/mods:topic
+### Bisac :   
+xpath : ./mods:subject[@authority="bisac"]/mods:topic
 
 **Attention :**
 
-► cet index ne doit contenir qu'une seule entrée **
+* cet index ne doit contenir qu'une seule entrée  
+* cet index ne peut contenir que [les codes Bisac retenus par OpenEdition](entrees-bisac-openedition)
 
-► cet index ne peut contenir que [les codes Bisac retenus par OpenEdition](entrees-bisac-openedition)
 
+### ISI :  
+xpath : ./mods:subject[@authority="isi"]/mods:topic
 
-* ISI : xpath : ./mods:subject[@authority="isi"]/mods:topic
-
-**Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition**
-
+**Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition**  
 (Ne peut contenir que les éléments ISI retenus par OpenEdition)
 
-* Openedition : xpath : ./mods:subject[@authority="openedition"]/mods:topic
+### Index Openedition :  
+xpath : ./mods:subject[@authority="openedition"]/mods:topic
 
-**Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition**
-
+**Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition**  
 (Ne peut contenir que les codes OpenEdition définis par OpenEdition)
 
 
