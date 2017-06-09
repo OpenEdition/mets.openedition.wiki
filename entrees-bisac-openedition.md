@@ -28,7 +28,6 @@ ARC005040		(ARCHITECTURE / History / Renaissance)
 
 ARC005050		(ARCHITECTURE / History / Baroque & Rococo)
 
-
 ARC005060		(ARCHITECTURE / History / Romanticism)
 
 ARC005070		(ARCHITECTURE / History / Modern (late 19th Century to 1945))
@@ -282,154 +281,302 @@ BUS010000		(BUSINESS & ECONOMICS / Business Law)
 
 BUS011000		(BUSINESS & ECONOMICS / Business Writing)
 
-BUS012000		(BUSINESS & ECONOMICS / Careers / General
-BUS012010		(BUSINESS & ECONOMICS / Careers / Internships
-BUS013000		(BUSINESS & ECONOMICS / Commercial Policy
-BUS014000		(BUSINESS & ECONOMICS / Investments & Securities / Commodities
-BUS015000		(BUSINESS & ECONOMICS / Mergers & Acquisitions
-BUS016000		(BUSINESS & ECONOMICS / Consumer Behavior
-BUS017000		(BUSINESS & ECONOMICS / Corporate Finance
-BUS018000		(BUSINESS & ECONOMICS / Customer Relations
-BUS019000		(BUSINESS & ECONOMICS / Decision-Making & Problem Solving
-BUS020000		(BUSINESS & ECONOMICS / Development / Business Development
-BUS021000		(BUSINESS & ECONOMICS / Econometrics
-BUS022000		(BUSINESS & ECONOMICS / Economic Conditions
-BUS023000		(BUSINESS & ECONOMICS / Economic History
-BUS024000		(BUSINESS & ECONOMICS / Education
-BUS025000		(BUSINESS & ECONOMICS / Entrepreneurship
-BUS026000		(BUSINESS & ECONOMICS / Exports & Imports
-BUS027000		(BUSINESS & ECONOMICS / Finance
-BUS028000		(BUSINESS & ECONOMICS / Foreign Exchange
-BUS029000		(BUSINESS & ECONOMICS / Free Enterprise
-BUS030000		(BUSINESS & ECONOMICS / Human Resources & Personnel Management
-BUS031000		(BUSINESS & ECONOMICS / Inflation
-BUS032000		(BUSINESS & ECONOMICS / Infrastructure
-BUS033000		(BUSINESS & ECONOMICS / Insurance / General
-BUS033010		(BUSINESS & ECONOMICS / Insurance / Automobile
-BUS033020		(BUSINESS & ECONOMICS / Insurance / Casualty
-BUS033040		(BUSINESS & ECONOMICS / Insurance / Health
-BUS033050		(BUSINESS & ECONOMICS / Insurance / Liability
-BUS033060		(BUSINESS & ECONOMICS / Insurance / Life
-BUS033070		(BUSINESS & ECONOMICS / Insurance / Risk Assessment & Management
-BUS033080		(BUSINESS & ECONOMICS / Insurance / Property
-BUS034000		(BUSINESS & ECONOMICS / Interest
-BUS035000		(BUSINESS & ECONOMICS / International / General
-BUS036000		(BUSINESS & ECONOMICS / Investments & Securities / General
-BUS036010		(BUSINESS & ECONOMICS / Investments & Securities / Bonds
-BUS036020		(BUSINESS & ECONOMICS / Investments & Securities / Futures
-BUS036030		(BUSINESS & ECONOMICS / Investments & Securities / Mutual Funds
-BUS036040		(BUSINESS & ECONOMICS / Investments & Securities / Options
-BUS036050		(BUSINESS & ECONOMICS / Investments & Securities / Real Estate
-BUS036060		(BUSINESS & ECONOMICS / Investments & Securities / Stocks
-BUS037020		(BUSINESS & ECONOMICS / Careers / Job Hunting
-BUS038000		(BUSINESS & ECONOMICS / Labor
-BUS039000		(BUSINESS & ECONOMICS / Economics / Macroeconomics
-BUS040000		(BUSINESS & ECONOMICS / Mail Order
-BUS041000		(BUSINESS & ECONOMICS / Management
-BUS042000		(BUSINESS & ECONOMICS / Management Science
-BUS043000		(BUSINESS & ECONOMICS / Marketing / General
-BUS043010		(BUSINESS & ECONOMICS / Marketing / Direct
-BUS043020		(BUSINESS & ECONOMICS / Marketing / Industrial
-BUS043030		(BUSINESS & ECONOMICS / International / Marketing
-BUS043040		(BUSINESS & ECONOMICS / Marketing / Multilevel
-BUS043050		(BUSINESS & ECONOMICS / Marketing / Telemarketing
-BUS043060		(BUSINESS & ECONOMICS / Marketing / Research
-BUS044000		(BUSINESS & ECONOMICS / Economics / Microeconomics
-BUS045000		(BUSINESS & ECONOMICS / Money & Monetary Policy
-BUS046000		(BUSINESS & ECONOMICS / Motivational
-BUS047000		(BUSINESS & ECONOMICS / Negotiating
-BUS048000		(BUSINESS & ECONOMICS / New Business Enterprises
-BUS049000		(BUSINESS & ECONOMICS / Operations Research
-BUS050000		(BUSINESS & ECONOMICS / Personal Finance / General
-BUS050010		(BUSINESS & ECONOMICS / Personal Finance / Budgeting
-BUS050020		(BUSINESS & ECONOMICS / Personal Finance / Investing
-BUS050030		(BUSINESS & ECONOMICS / Personal Finance / Money Management
-BUS050040		(BUSINESS & ECONOMICS / Personal Finance / Retirement Planning
-BUS050050		(BUSINESS & ECONOMICS / Personal Finance / Taxation
-BUS051000		(BUSINESS & ECONOMICS / Public Finance
-BUS052000		(BUSINESS & ECONOMICS / Public Relations
-BUS053000		(BUSINESS & ECONOMICS / Quality Control
-BUS054000		(BUSINESS & ECONOMICS / Real Estate / General
-BUS054010		(BUSINESS & ECONOMICS / Real Estate / Buying & Selling Homes
-BUS054020		(BUSINESS & ECONOMICS / Real Estate / Commercial
-BUS054030		(BUSINESS & ECONOMICS / Real Estate / Mortgages
-BUS055000		(BUSINESS & ECONOMICS / Reference
-BUS056030		(BUSINESS & ECONOMICS / Careers / Resumes
-BUS057000		(BUSINESS & ECONOMICS / Industries / Retailing
-BUS058000		(BUSINESS & ECONOMICS / Sales & Selling / General
-BUS058010		(BUSINESS & ECONOMICS / Sales & Selling / Management
-BUS059000		(BUSINESS & ECONOMICS / Skills
-BUS060000		(BUSINESS & ECONOMICS / Small Business
-BUS061000		(BUSINESS & ECONOMICS / Statistics
-BUS062000		(BUSINESS & ECONOMICS / Structural Adjustment
-BUS063000		(BUSINESS & ECONOMICS / Strategic Planning
-BUS064000		(BUSINESS & ECONOMICS / Taxation / General
-BUS064010		(BUSINESS & ECONOMICS / Taxation / Corporate
-BUS064020		(BUSINESS & ECONOMICS / International / Taxation
-BUS064030		(BUSINESS & ECONOMICS / Taxation / Small Business
-BUS065000		(BUSINESS & ECONOMICS / Total Quality Management
-BUS066000		(BUSINESS & ECONOMICS / Training
-BUS067000		(BUSINESS & ECONOMICS / Urban & Regional
-BUS068000		(BUSINESS & ECONOMICS / Development / Economic Development
-BUS069000		(BUSINESS & ECONOMICS / Economics / General
-BUS069010		(BUSINESS & ECONOMICS / Economics / Comparative
-BUS069020		(BUSINESS & ECONOMICS / International / Economics
-BUS069030		(BUSINESS & ECONOMICS / Economics / Theory
-BUS070000		(BUSINESS & ECONOMICS / Industries / General
-BUS070010		(BUSINESS & ECONOMICS / Industries / Agribusiness
-BUS070020		(BUSINESS & ECONOMICS / Industries / Automobile Industry
-BUS070030		(BUSINESS & ECONOMICS / Industries / Computer Industry
-BUS070040		(BUSINESS & ECONOMICS / Industries / Energy
-BUS070050		(BUSINESS & ECONOMICS / Industries / Manufacturing
-BUS070060		(BUSINESS & ECONOMICS / Industries / Media & Communications
-BUS070070		(BUSINESS & ECONOMICS / Industries / Park & Recreation Management
-BUS070080		(BUSINESS & ECONOMICS / Industries / Service
-BUS070090		(BUSINESS & ECONOMICS / Industries / Fashion & Textile Industry
-BUS070100		(BUSINESS & ECONOMICS / Industries / Transportation
-BUS070110		(BUSINESS & ECONOMICS / Industries / Entertainment
-BUS070120		(BUSINESS & ECONOMICS / Industries / Food Industry
-BUS070130		(BUSINESS & ECONOMICS / Industries / Pharmaceutical & Biotechnology
-BUS071000		(BUSINESS & ECONOMICS / Leadership
-BUS072000		(BUSINESS & ECONOMICS / Development / Sustainable Development
-BUS073000		(BUSINESS & ECONOMICS / Commerce
-BUS074000		(BUSINESS & ECONOMICS / Nonprofit Organizations & Charities
-BUS075000		(BUSINESS & ECONOMICS / Consulting
-BUS076000		(BUSINESS & ECONOMICS / Purchasing & Buying
-BUS077000		(BUSINESS & ECONOMICS / Corporate & Business History
-BUS078000		(BUSINESS & ECONOMICS / Distribution
-BUS079000		(BUSINESS & ECONOMICS / Government & Business
-BUS080000		(BUSINESS & ECONOMICS / Home-Based Businesses
-BUS081000		(BUSINESS & ECONOMICS / Industries / Hospitality, Travel & Tourism
-BUS082000		(BUSINESS & ECONOMICS / Industrial Management
-BUS083000		(BUSINESS & ECONOMICS / Information Management
-BUS084000		(BUSINESS & ECONOMICS / Office Automation
-BUS085000		(BUSINESS & ECONOMICS / Organizational Behavior
-BUS086000		(BUSINESS & ECONOMICS / Forecasting
-BUS087000		(BUSINESS & ECONOMICS / Production & Operations Management
-BUS088000		(BUSINESS & ECONOMICS / Time Management
-BUS089000		(BUSINESS & ECONOMICS / Secretarial Aids & Training
-BUS090000		(BUSINESS & ECONOMICS / E-Commerce / General
-BUS090010		(BUSINESS & ECONOMICS / E-Commerce / Internet Marketing
-BUS090030		(BUSINESS & ECONOMICS / E-Commerce / Online Trading
-BUS090040		(BUSINESS & ECONOMICS / E-Commerce / Auctions & Small Business
-BUS091000		(BUSINESS & ECONOMICS / Business Mathematics
-BUS092000		(BUSINESS & ECONOMICS / Development / General
-BUS093000		(BUSINESS & ECONOMICS / Facility Management
-BUS094000		(BUSINESS & ECONOMICS / Green Business
-BUS095000		(BUSINESS & ECONOMICS / Office Equipment & Supplies
-BUS096000		(BUSINESS & ECONOMICS / Office Management
-BUS097000		(BUSINESS & ECONOMICS / Workplace Culture
-BUS098000		(BUSINESS & ECONOMICS / Knowledge Capital
-BUS099000		(BUSINESS & ECONOMICS / Environmental Economics
-BUS100000		(BUSINESS & ECONOMICS / Museum Administration & Museology
-BUS101000		(BUSINESS & ECONOMICS / Project Management
-BUS102000		(BUSINESS & ECONOMICS / Outsourcing
-BUS103000		(BUSINESS & ECONOMICS / Organizational Development
-BUS104000		(BUSINESS & ECONOMICS / Corporate Governance
-BUS105000		(BUSINESS & ECONOMICS / Franchises
-BUS106000		(BUSINESS & ECONOMICS / Mentoring & Coaching
-BUS107000		(BUSINESS & ECONOMICS / Personal Success
-BUS108000		(BUSINESS & ECONOMICS / Research & Development
+BUS012000		(BUSINESS & ECONOMICS / Careers / General)
+
+BUS012010		(BUSINESS & ECONOMICS / Careers / Internships)
+
+BUS013000		(BUSINESS & ECONOMICS / Commercial Policy)
+
+BUS014000		(BUSINESS & ECONOMICS / Investments & Securities / Commodities)
+
+BUS015000		(BUSINESS & ECONOMICS / Mergers & Acquisitions)
+
+BUS016000		(BUSINESS & ECONOMICS / Consumer Behavior)
+
+BUS017000		(BUSINESS & ECONOMICS / Corporate Finance)
+
+BUS018000		(BUSINESS & ECONOMICS / Customer Relations)
+
+BUS019000		(BUSINESS & ECONOMICS / Decision-Making & Problem Solving)
+
+BUS020000		(BUSINESS & ECONOMICS / Development / Business Development)
+
+BUS021000		(BUSINESS & ECONOMICS / Econometrics)
+
+BUS022000		(BUSINESS & ECONOMICS / Economic Conditions)
+
+BUS023000		(BUSINESS & ECONOMICS / Economic History)
+
+BUS024000		(BUSINESS & ECONOMICS / Education)
+
+BUS025000		(BUSINESS & ECONOMICS / Entrepreneurship)
+
+BUS026000		(BUSINESS & ECONOMICS / Exports & Imports)
+
+BUS027000		(BUSINESS & ECONOMICS / Finance)
+
+BUS028000		(BUSINESS & ECONOMICS / Foreign Exchange)
+
+BUS029000		(BUSINESS & ECONOMICS / Free Enterprise)
+
+BUS030000		(BUSINESS & ECONOMICS / Human Resources & Personnel Management)
+
+BUS031000		(BUSINESS & ECONOMICS / Inflation)
+
+BUS032000		(BUSINESS & ECONOMICS / Infrastructure)
+
+BUS033000		(BUSINESS & ECONOMICS / Insurance / General)
+
+BUS033010		(BUSINESS & ECONOMICS / Insurance / Automobile)
+
+BUS033020		(BUSINESS & ECONOMICS / Insurance / Casualty)
+
+BUS033040		(BUSINESS & ECONOMICS / Insurance / Health)
+
+BUS033050		(BUSINESS & ECONOMICS / Insurance / Liability)
+
+BUS033060		(BUSINESS & ECONOMICS / Insurance / Life)
+
+BUS033070		(BUSINESS & ECONOMICS / Insurance / Risk Assessment & Management)
+
+BUS033080		(BUSINESS & ECONOMICS / Insurance / Property)
+
+BUS034000		(BUSINESS & ECONOMICS / Interest)
+
+BUS035000		(BUSINESS & ECONOMICS / International / General)
+
+BUS036000		(BUSINESS & ECONOMICS / Investments & Securities / General)
+
+BUS036010		(BUSINESS & ECONOMICS / Investments & Securities / Bonds)
+
+BUS036020		(BUSINESS & ECONOMICS / Investments & Securities / Futures)
+
+BUS036030		(BUSINESS & ECONOMICS / Investments & Securities / Mutual Funds)
+
+BUS036040		(BUSINESS & ECONOMICS / Investments & Securities / Options)
+
+BUS036050		(BUSINESS & ECONOMICS / Investments & Securities / Real Estate)
+
+BUS036060		(BUSINESS & ECONOMICS / Investments & Securities / Stocks)
+
+BUS037020		(BUSINESS & ECONOMICS / Careers / Job Hunting)
+
+BUS038000		(BUSINESS & ECONOMICS / Labor)
+
+BUS039000		(BUSINESS & ECONOMICS / Economics / Macroeconomics)
+
+BUS040000		(BUSINESS & ECONOMICS / Mail Order)
+
+BUS041000		(BUSINESS & ECONOMICS / Management)
+
+BUS042000		(BUSINESS & ECONOMICS / Management Science)
+
+BUS043000		(BUSINESS & ECONOMICS / Marketing / General)
+
+BUS043010		(BUSINESS & ECONOMICS / Marketing / Direct)
+
+BUS043020		(BUSINESS & ECONOMICS / Marketing / Industrial)
+
+BUS043030		(BUSINESS & ECONOMICS / International / Marketing)
+
+BUS043040		(BUSINESS & ECONOMICS / Marketing / Multilevel)
+
+BUS043050		(BUSINESS & ECONOMICS / Marketing / Telemarketing)
+
+BUS043060		(BUSINESS & ECONOMICS / Marketing / Research)
+
+BUS044000		(BUSINESS & ECONOMICS / Economics / Microeconomics)
+
+BUS045000		(BUSINESS & ECONOMICS / Money & Monetary Policy)
+
+BUS046000		(BUSINESS & ECONOMICS / Motivational)
+
+BUS047000		(BUSINESS & ECONOMICS / Negotiating)
+
+BUS048000		(BUSINESS & ECONOMICS / New Business Enterprises)
+
+BUS049000		(BUSINESS & ECONOMICS / Operations Research)
+
+BUS050000		(BUSINESS & ECONOMICS / Personal Finance / General)
+
+BUS050010		(BUSINESS & ECONOMICS / Personal Finance / Budgeting)
+
+BUS050020		(BUSINESS & ECONOMICS / Personal Finance / Investing)
+
+BUS050030		(BUSINESS & ECONOMICS / Personal Finance / Money Management)
+
+BUS050040		(BUSINESS & ECONOMICS / Personal Finance / Retirement Planning)
+
+BUS050050		(BUSINESS & ECONOMICS / Personal Finance / Taxation)
+
+BUS051000		(BUSINESS & ECONOMICS / Public Finance)
+
+BUS052000		(BUSINESS & ECONOMICS / Public Relations)
+
+BUS053000		(BUSINESS & ECONOMICS / Quality Control)
+
+BUS054000		(BUSINESS & ECONOMICS / Real Estate / General)
+
+BUS054010		(BUSINESS & ECONOMICS / Real Estate / Buying & Selling Homes)
+
+BUS054020		(BUSINESS & ECONOMICS / Real Estate / Commercial)
+
+BUS054030		(BUSINESS & ECONOMICS / Real Estate / Mortgages)
+
+BUS055000		(BUSINESS & ECONOMICS / Reference)
+
+BUS056030		(BUSINESS & ECONOMICS / Careers / Resumes)
+
+BUS057000		(BUSINESS & ECONOMICS / Industries / Retailing)
+
+BUS058000		(BUSINESS & ECONOMICS / Sales & Selling / General)
+
+BUS058010		(BUSINESS & ECONOMICS / Sales & Selling / Management)
+
+BUS059000		(BUSINESS & ECONOMICS / Skills)
+
+BUS060000		(BUSINESS & ECONOMICS / Small Business)
+
+BUS061000		(BUSINESS & ECONOMICS / Statistics)
+
+BUS062000		(BUSINESS & ECONOMICS / Structural Adjustment)
+
+BUS063000		(BUSINESS & ECONOMICS / Strategic Planning)
+
+BUS064000		(BUSINESS & ECONOMICS / Taxation / General)
+
+BUS064010		(BUSINESS & ECONOMICS / Taxation / Corporate)
+
+BUS064020		(BUSINESS & ECONOMICS / International / Taxation)
+
+BUS064030		(BUSINESS & ECONOMICS / Taxation / Small Business)
+
+BUS065000		(BUSINESS & ECONOMICS / Total Quality Management)
+
+BUS066000		(BUSINESS & ECONOMICS / Training)
+
+BUS067000		(BUSINESS & ECONOMICS / Urban & Regional)
+
+BUS068000		(BUSINESS & ECONOMICS / Development / Economic Development)
+
+BUS069000		(BUSINESS & ECONOMICS / Economics / General)
+
+BUS069010		(BUSINESS & ECONOMICS / Economics / Comparative)
+
+BUS069020		(BUSINESS & ECONOMICS / International / Economics)
+
+BUS069030		(BUSINESS & ECONOMICS / Economics / Theory)
+
+BUS070000		(BUSINESS & ECONOMICS / Industries / General)
+
+BUS070010		(BUSINESS & ECONOMICS / Industries / Agribusiness)
+
+BUS070020		(BUSINESS & ECONOMICS / Industries / Automobile Industry)
+
+BUS070030		(BUSINESS & ECONOMICS / Industries / Computer Industry)
+
+BUS070040		(BUSINESS & ECONOMICS / Industries / Energy)
+
+BUS070050		(BUSINESS & ECONOMICS / Industries / Manufacturing)
+
+BUS070060		(BUSINESS & ECONOMICS / Industries / Media & Communications)
+
+BUS070070		(BUSINESS & ECONOMICS / Industries / Park & Recreation Management)
+
+BUS070080		(BUSINESS & ECONOMICS / Industries / Service)
+
+BUS070090		(BUSINESS & ECONOMICS / Industries / Fashion & Textile Industry)
+
+BUS070100		(BUSINESS & ECONOMICS / Industries / Transportation)
+
+BUS070110		(BUSINESS & ECONOMICS / Industries / Entertainment)
+
+BUS070120		(BUSINESS & ECONOMICS / Industries / Food Industry)
+
+BUS070130		(BUSINESS & ECONOMICS / Industries / Pharmaceutical & Biotechnology)
+
+BUS071000		(BUSINESS & ECONOMICS / Leadership)
+
+BUS072000		(BUSINESS & ECONOMICS / Development / Sustainable Development)
+
+BUS073000		(BUSINESS & ECONOMICS / Commerce)
+
+BUS074000		(BUSINESS & ECONOMICS / Nonprofit Organizations & Charities)
+
+BUS075000		(BUSINESS & ECONOMICS / Consulting)
+
+BUS076000		(BUSINESS & ECONOMICS / Purchasing & Buying)
+
+BUS077000		(BUSINESS & ECONOMICS / Corporate & Business History)
+
+BUS078000		(BUSINESS & ECONOMICS / Distribution)
+
+BUS079000		(BUSINESS & ECONOMICS / Government & Business)
+
+BUS080000		(BUSINESS & ECONOMICS / Home-Based Businesses)
+
+BUS081000		(BUSINESS & ECONOMICS / Industries / Hospitality, Travel & Tourism)
+
+BUS082000		(BUSINESS & ECONOMICS / Industrial Management)
+
+BUS083000		(BUSINESS & ECONOMICS / Information Management)
+
+BUS084000		(BUSINESS & ECONOMICS / Office Automation)
+
+BUS085000		(BUSINESS & ECONOMICS / Organizational Behavior)
+
+BUS086000		(BUSINESS & ECONOMICS / Forecasting)
+
+BUS087000		(BUSINESS & ECONOMICS / Production & Operations Management)
+
+BUS088000		(BUSINESS & ECONOMICS / Time Management)
+
+BUS089000		(BUSINESS & ECONOMICS / Secretarial Aids & Training)
+
+BUS090000		(BUSINESS & ECONOMICS / E-Commerce / General)
+
+BUS090010		(BUSINESS & ECONOMICS / E-Commerce / Internet Marketing)
+
+BUS090030		(BUSINESS & ECONOMICS / E-Commerce / Online Trading)
+
+BUS090040		(BUSINESS & ECONOMICS / E-Commerce / Auctions & Small Business)
+
+BUS091000		(BUSINESS & ECONOMICS / Business Mathematics)
+
+BUS092000		(BUSINESS & ECONOMICS / Development / General)
+
+BUS093000		(BUSINESS & ECONOMICS / Facility Management)
+
+BUS094000		(BUSINESS & ECONOMICS / Green Business)
+
+BUS095000		(BUSINESS & ECONOMICS / Office Equipment & Supplies)
+
+BUS096000		(BUSINESS & ECONOMICS / Office Management)
+
+BUS097000		(BUSINESS & ECONOMICS / Workplace Culture)
+
+BUS098000		(BUSINESS & ECONOMICS / Knowledge Capital)
+
+BUS099000		(BUSINESS & ECONOMICS / Environmental Economics)
+
+BUS100000		(BUSINESS & ECONOMICS / Museum Administration & Museology)
+
+BUS101000		(BUSINESS & ECONOMICS / Project Management)
+
+BUS102000		(BUSINESS & ECONOMICS / Outsourcing)
+
+BUS103000		(BUSINESS & ECONOMICS / Organizational Development)
+
+BUS104000		(BUSINESS & ECONOMICS / Corporate Governance)
+
+BUS105000		(BUSINESS & ECONOMICS / Franchises)
+
+BUS106000		(BUSINESS & ECONOMICS / Mentoring & Coaching)
+
+BUS107000		(BUSINESS & ECONOMICS / Personal Success)
+
+BUS108000		(BUSINESS & ECONOMICS / Research & Development)
+
 BUS109000		(BUSINESS & ECONOMICS / Women in Business)
 
 
