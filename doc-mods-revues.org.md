@@ -51,8 +51,6 @@ xpath : './mets:xmlData/mods:note[@type="publisher"]'
 
 Les éléments d'indexation doivent être placés dans des balises `<mods:subjects>`, distingués par un attribut "authority" :
 
-* Entrée d'index thématique :  xpath : ./mods:subject[@authority="theme"]/mods:topic
-* Entrée d'index géographique :  xpath : ./mods:subject[@authority="geographie"]/mods:topic
 * Entrée d'index chronologique  : xpath : ./mods:subject[@authority="chrono"]/mods:topic
 
 
