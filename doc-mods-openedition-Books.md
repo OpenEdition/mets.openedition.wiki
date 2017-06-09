@@ -150,13 +150,13 @@ _Remarque :_
 xpath : ./mods:subject[@authority="isi"]/mods:topic
 
 _Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition_  
-(Ne peut contenir que les éléments ISI retenus par OpenEdition)
+(Cet index ne peut contenir que les éléments ISI retenus par OpenEdition)
 
 ### Index Openedition :  
 xpath : ./mods:subject[@authority="openedition"]/mods:topic
 
-_Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition_ 
-(Ne peut contenir que les codes OpenEdition définis par OpenEdition)
+_Attention : la saisie des entrées de cet index est réservée à l'équipe d'OpenEdition_  
+(cet index ne peut contenir que les codes OpenEdition définis par OpenEdition)
 
 
 
