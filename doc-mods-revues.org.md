@@ -8,13 +8,13 @@ xpath : ./mods:identifier[@type="isbn"]
 
 xpath : ./mods:originInfo/mods:dateIssued[@encoding="w3cdtf"]
 
-Sous la forme YYYY-MM-DD.
+Sous la forme YYYY-MM-DD (soit année-mois-jour).
 
 ## Date de publication papier
 
 xpath : ./mods:originInfo/mods:dateOther[@encoding="w3cdtf"]
 
-Sous la forme YYYY-MM-DD.
+Sous la forme YYYY-MM-DD (soit année-mois-jour).
 
 ## Numéro du volume dans la revue
 
