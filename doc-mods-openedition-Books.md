@@ -1,6 +1,6 @@
 # La documentation MODS spécifique à OpenEdition Books
 
-## Auteurs
+## Auteur
 
 * Nom de famille :  
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type="family"]
@@ -8,8 +8,8 @@ xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type="given"]
 * Description :   
 xpath : ./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:description.  
-Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`).     
-Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA. _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
+Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.  
+_Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 
 
@@ -40,12 +40,11 @@ xpath : ./mods:identifier[@type="htmlisbn"]
 
 _Il ne s'agit pas d'un véritable ISBN, mais d'un code qui est fourni uniquement par OpenEdition._
 
-## Co-éditeur
+## Co-éditeur 
 
-xpath : ./mods:originInfo/mods:publisher  
-
-On n'indique pas dans le fichier METS l'éditeur principal du livre car celui-ci est défini à un niveau plus général dans le système d'information.
+On n'indique pas dans le fichier METS l'éditeur principal du livre, car celui-ci est défini à un niveau plus général dans le système d'information.
 On renseigne par contre les éventuels co-éditeurs sous la forme suivante :  
+xpath : ./mods:originInfo/mods:publisher 
 
 
 ## Année d'édition
@@ -92,7 +91,7 @@ Cet élément ne peut contenir que les licences retenues par OpenEdition :
 xpath : ./mods:abstract[@xml:lang="LANG-ISO639-1"][not(@type="excerpt")]  
 où LANG-ISO639-1 correspond à la langue du résumé selon la norme ISO639-1 (fr, en, de...).
 
-Le champ est répétable avec des valeurs de xml:lang différentes si le texte est traduit dans plusieurs langues.
+Le champ est répétable avec des valeurs de "xml:lang" différentes si le texte est traduit dans plusieurs langues.
 Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
 
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
@@ -122,16 +121,17 @@ _(Ce champ ne s'affiche pas dans la maquette.)_
 xpath : ./mods:note[@xml:lang="LANG-ISO639-1"][not(@type="publisher")]
 où LANG-ISO639-1 correspond à la langue de la note selon la norme ISO639-1 (fr, en, de...).
 
-Le champ est répétable avec des valeurs de xml:lang différentes si le texte est traduit dans plusieurs langues.
+Le champ est répétable avec des valeurs de "xml:lang" différentes si le texte est traduit dans plusieurs langues.
 Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
 
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 ## Indexation
 
-Les éléments d'indexation doivent être placés dans des balises `<mods:subjects>`, distingués par un attribut "authority" :
+Les éléments d'indexation doivent être placés dans des balises `<mods:subjects>`, distingués par un attribut "authority".
+Les différents index sont :  
 
-### Personnes citées :
+### Index des personnes citées :
 
 * Nom de famille :  
 xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@type="family"]  
@@ -142,7 +142,7 @@ xpath : ./mods:subject[@authority="personnescitees"]/mods:name/mods:namePart[@ty
 xpath : ./mods:subject[@authority="bisac"]/mods:topic
 
 _Remarque :_  
-* cet index ne doit contenir qu'une seule entrée ;  
+* cet index ne doit contenir qu'une seule entrée pour Lodel ;  
 * cet index ne peut contenir que [les codes Bisac retenus par OpenEdition](entrees-bisac-openedition).
 
 
