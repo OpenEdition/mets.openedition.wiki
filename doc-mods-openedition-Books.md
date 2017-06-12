@@ -47,8 +47,9 @@ On renseigne par contre les éventuels co-éditeurs sous la forme suivante :
 xpath : ./mods:originInfo/mods:publisher 
 
 
-## Année d'édition
+## Année d'édition  
 
+Au format : YYYY
 xpath : ./mods:originInfo/mods:dateIssued[@encoding="w3cdtf"]
 
 ## Lieu d'édition
