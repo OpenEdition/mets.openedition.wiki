@@ -339,7 +339,7 @@ Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<e
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
 
-■ **Description physique de l’ouvrage _(inusité sur Revues.org comme sur OpenEdition Books)_**
+■ **Description physique de l’ouvrage _(inusité sur Revues.org comme sur OpenEdition Books : cette information ne s'affiche pas)_**
 
 Contient la description physique de l’édition papier.  
 xpath : ./mets:xmlData/mods:physicalDescription/mods:note
