@@ -71,11 +71,8 @@ Les volumes comportent souvent des incohérences entre la table des matières et
 * editorial
 * article
 * compterendu
-* notedelecture
 * chronique
 * actualite
-
-_Remarque :_ "notedelecture" n'est plus utilisé (excepté par les revues ayant un historique avec ce type de document). Aujourd'hui c'est "compterendu" qui remplace "notedelecture".
                 
 **2. _Types de la classe "fichiers"_**
 * couverture1
