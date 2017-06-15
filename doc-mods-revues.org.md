@@ -58,7 +58,8 @@ xpath : ./mods:subject[@authority="theme"]/mods:topic
 * Entrée d'index géographique :   
 xpath : ./mods:subject[@authority="geographie"]/mods:topic
 
-
+_Remarque :_ sur Lodel ces index ne s'affichent pas au niveau du volume. Ils ne sont visibles que sur les pages d'index.
+  
 ## Introduction d'une sous-partie
 
 La balise `<mods:note>` permettra de renseigner l'éventuel texte d’introduction d'une sous-partie.
