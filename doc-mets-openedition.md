@@ -72,7 +72,6 @@ Les volumes comportent souvent des incohérences entre la table des matières et
 * article
 * compterendu
 * chronique
-* actualite
                 
 **2. _Types de la classe "fichiers"_**
 * couverture1
@@ -242,7 +241,7 @@ Les éléments `<dmdSec>` sont nécessaires pour :
 qui sont présents dans `<structMap>` et auxquels des métadonnées sont associées. 
 
 
-En revanche, les éléments `<dmdSec>` peuvent être omis pour les éléments de la classe "textes" (types “editorial", "article", "compterendu", "chronique", "actualite" pour Revues.org / "chapitre", "preface", etc. pour OpenEdition Books) ou pour les objets sans métadonnées.
+En revanche, les éléments `<dmdSec>` peuvent être omis pour les éléments de la classe "textes" (types “editorial", "article", "compterendu", "chronique", pour Revues.org / "chapitre", "preface", etc. pour OpenEdition Books) ou pour les objets sans métadonnées.
 
 Toutes les informations descriptives du volume doivent être présentées au format MODS dans l'élément METS suivant :
 /mets:mets/mets:dmdSec[@ID="IDNUMERO"]/mets:mdWrap/mets:xmlData
