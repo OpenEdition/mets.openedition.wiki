@@ -357,8 +357,9 @@ xpath : ./mods:subject[@authority="motsclesde"]/mods:topic
 * Palabras claves :  
 xpath : ./mods:subject[@authority="motscleses"]/mods:topic
 * Palavras chaves :  
-xpath : ./mods:subject[@authority="motsclespt"]/mods:topic
+xpath : ./mods:subject[@authority="motsclespt"]/mods:topic  
 
+_Remarque :_ sur Revues.org, les entrées d'index ne s'affichent pas au niveau du sommaire du numéro, elles sont en revanche visibles sur les pages d'index.
 
 ■ **Les métadonnées des unités éditoriales (article, chapitre, etc.)**
 
