@@ -128,44 +128,29 @@ Deux attributs sont obligatoires :
 
 
 _Exemple : fac-similé d’un article (pour Revues.org) :_
-
-    <mets:fileSec>
-          
-        <mets:fileGrp ID="pdf_files">
-
-            <mets:file ID="ID7-24-pdf1" MIMETYPE="application/pdf" GROUPID="7_24" CHECKSUM="0780cf4909d721838276a2e812859cf9" CHECKSUMTYPE="MD5">
-
-               <mets:FLocat LOCTYPE="URL" xlink:href="sources/7-24.pdf"/>
-
-            </mets:file>
-
-        </mets:fileGrp>
-
-    </mets:fileSec>
+```
+<mets:fileSec>
+  <mets:fileGrp ID="pdf_files">
+    <mets:file ID="ID7-24-pdf1" MIMETYPE="application/pdf" GROUPID="7_24" CHECKSUM="0780cf4909d721838276a2e812859cf9" CHECKSUMTYPE="MD5">
+      <mets:FLocat LOCTYPE="URL" xlink:href="sources/7-24.pdf"/>
+    </mets:file>
+  </mets:fileGrp>
+</mets:fileSec>
+```
 
 Le fichier décrit ici est un PDF nommé “7-24”. L'identifiant de la section `<fileSec>` de ce PDF (soit "ID7-24-pdf1")  est présent dans `<structMap>`:
-
-
-    <mets:structMap>
-
-       <mets:div TYPE="numero" DMDID="ID_2001_05_1">
-
-            <mets:div TYPE="souspartie" ORDER="2" LABEL="titre de la sous-partie" DMDID="ID_2001_05_1-section1">
-
-                <mets:div TYPE="article" ORDER="1" LABEL="Titre de l'article">
-
-                    <mets:fptr FILEID="ID7-24-tei1"/>
-
-                    <mets:fptr FILEID="ID7-24-pdf1"/>
-
-                </mets:div>
-
-            </mets:div>
-
-        </mets:div>
-
-    </mets:structMap>
-
+```
+<mets:structMap>
+  <mets:div TYPE="numero" DMDID="ID_2001_05_1">
+    <mets:div TYPE="souspartie" ORDER="2" LABEL="titre de la sous-partie" DMDID="ID_2001_05_1-section1">
+      <mets:div TYPE="article" ORDER="1" LABEL="Titre de l'article">
+        <mets:fptr FILEID="ID7-24-tei1"/>
+        <mets:fptr FILEID="ID7-24-pdf1"/>
+      </mets:div>
+    </mets:div>
+  </mets:div>
+</mets:structMap>
+```
 ***
 ### `<amdSec>`
 Il faut renseigner une balise `<amdSec>` si l’on souhaite indiquer la source utilisée pour l’encodage. Cette source est soit « ocr », soit n’importe quelle autre valeur (qui indique qu’il ne s’agit pas d’OCR). 
