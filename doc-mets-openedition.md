@@ -287,24 +287,24 @@ _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 _Inusité sur Revues.org comme sur OpenEdition Books. Sur cette dernière plateforme, cette information ne s'affiche pas._
 
 Contient la description physique de l’édition papier.  
-xpath : ./mets:xmlData/mods:physicalDescription/mods:note
+xpath : `./mets:xmlData/mods:physicalDescription/mods:note`
 
 
 ■ **Indexation**
 
 Les éléments d'indexations doivent être placés dans des balises `<mods:subjects>`, distingués par un attribut "authority" et parfois "xml:lang" 
 * Mots-clés en français :  
-xpath : ./mods:subject[@authority="motsclesfr"]/mods:topic
+xpath : `./mods:subject[@authority="motsclesfr"]/mods:topic`
 * Keywords :  
-xpath : ./mods:subject[@authority="motsclesen"]/mods:topic
+xpath : `./mods:subject[@authority="motsclesen"]/mods:topic`
 * Parole chiave :  
-xpath : ./mods:subject[@authority="motsclesit"]/mods:topic
+xpath : `./mods:subject[@authority="motsclesit"]/mods:topic`
 * Schlagwortindex :  
-xpath : ./mods:subject[@authority="motsclesde"]/mods:topic
+xpath : `./mods:subject[@authority="motsclesde"]/mods:topic`
 * Palabras claves :  
-xpath : ./mods:subject[@authority="motscleses"]/mods:topic
+xpath : `./mods:subject[@authority="motscleses"]/mods:topic`
 * Palavras chaves :  
-xpath : ./mods:subject[@authority="motsclespt"]/mods:topic  
+xpath : `./mods:subject[@authority="motsclespt"]/mods:topic`
 
 _Remarque :_ sur Revues.org, les entrées d'index ne s'affichent pas au niveau du sommaire du numéro, elles sont en revanche visibles sur les pages d'index.
 
@@ -315,118 +315,79 @@ Elles ne sont pas nécessaires, car elles sont déjà incluses dans les fichiers
 ■ **Les sous-parties**
 
 Les métadonnées du type “souspartie” sont nécessaires, mais réduites. Dans la plupart des cas il n’y aura que le titre.  
-Xpath : //mods:titleInfo/mods:title
+Xpath : `//mods:titleInfo/mods:title`
 
 
 _Par exemple pour une sous-partie dans une revue :_ 
-
-    <mets:dmdSec ID="Z">
-
-	   <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
-
-		<mets:xmlData>
-
-			<mods:titleInfo>
-
-				<mods:title>Titre de la sous-partie</mods:title>
-
-			</mods:titleInfo>
-
-		</mets:xmlData>
-
-	   </mets:mdWrap>
-
-    </mets:dmdSec>
-
+```
+<mets:dmdSec ID="Z">
+  <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
+    <mets:xmlData>
+      <mods:titleInfo>
+        <mods:title>Titre de la sous-partie</mods:title>
+      </mods:titleInfo>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+```
 Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "souspartie" :
-
-    <mets:structMap>
-
-	   <mets:div TYPE="numero" DMDID="X">		
-							
-		<mets:div TYPE="souspartie" ORDER="1" LABEL="Titre de la sous-partie" DMDID="Z">
-
-			<mets:div TYPE="article" ORDER="1" LABEL="Titre du premier article de la sous-partie">
-
-				<mets:fptr FILEID="Y-tei1"/>
-
-				<mets:fptr FILEID="Y-pdf1"/>
-
-			</mets:div>
-
-		</mets:div>
-
-	   </mets:div>			
-	
-    </mets:structMap> 
-
+```
+<mets:structMap>
+  <mets:div TYPE="numero" DMDID="X">		
+    <mets:div TYPE="souspartie" ORDER="1" LABEL="Titre de la sous-partie" DMDID="Z">
+      <mets:div TYPE="article" ORDER="1" LABEL="Titre du premier article de la sous-partie">
+        <mets:fptr FILEID="Y-tei1"/>
+        <mets:fptr FILEID="Y-pdf1"/>
+      </mets:div>
+    </mets:div>
+  </mets:div>			
+</mets:structMap> 
+```
 ■ **Les fichiers annexes : couverture, quatrième de couverture, image d'accroche, fac-similé et table des matières**
 
 Les métadonnées des types "couverture1", "couverture4", "tdm", “imageaccroche” et "facsimile" sont nécessaires mais réduites. Dans la plupart des cas il n’y aura que le titre. 
  
-Xpath : //mods:titleInfo/mods:title
+Xpath : `//mods:titleInfo/mods:title`
 
 
 _Par exemple :_ 
 
 **Pour la couverture :**
-
-    <mets:dmdSec ID="X">
-
-      <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
-
-        <mets:xmlData>
-
-          <mods:titleInfo>
-
-            <mods:title>Titre de l'image de couverture</mods:title>
-
-          </mods:titleInfo>
-
-        </mets:xmlData>
-
-      </mets:mdWrap>
-
-    </mets:dmdSec>
-
+```
+<mets:dmdSec ID="X">
+  <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
+    <mets:xmlData>
+      <mods:titleInfo>
+        <mods:title>Titre de l'image de couverture</mods:title>
+      </mods:titleInfo>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+```
 Lorsqu'est déclaré dans la `<structMap>` un élément de TYPE "couverture1" :
-
-    <mets:structMap>
-
-       ...
-
-         <mets:div TYPE="couverture1" ORDER="Z" LABEL="Titre de l'image de couverture" DMDID="X">
-
-             <mets:fptr FILEID="Y" />
-
-         </mets:div>
-      
-      ...
-   
-    <mets:structMap>
-
+```
+<mets:structMap>
+  ...
+  <mets:div TYPE="couverture1" ORDER="Z" LABEL="Titre de l'image de couverture" DMDID="X">
+    <mets:fptr FILEID="Y" />
+  </mets:div>
+  ...
+<mets:structMap>
+```
 
 
 Et que l'on retrouve dans la `<mets:fileSec>`:
-
-    <mets:fileSec>
-
-        ...
-
-          <mets:fileGrp ID="img_files">
-
-	        <mets:file ID="Y" MIMETYPE="image/png" CHECKSUM="W" CHECKSUMTYPE="WW">
-
-				<mets:FLocat LOCTYPE="URL" xlink:href="files/Y.png" />
-
-		</mets:file>
-
-	 </mets:fileGrp>
-
-       ...
-
-    </mets:fileSec>
-
+```
+<mets:fileSec>
+  ...
+  <mets:fileGrp ID="img_files">
+    <mets:file ID="Y" MIMETYPE="image/png" CHECKSUM="W" CHECKSUMTYPE="WW">
+      <mets:FLocat LOCTYPE="URL" xlink:href="files/Y.png" />
+    </mets:file>
+  </mets:fileGrp>
+  ...
+</mets:fileSec>
+```
 
   
 
