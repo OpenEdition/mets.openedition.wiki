@@ -158,53 +158,37 @@ Il faut renseigner une balise `<amdSec>` si l’on souhaite indiquer la source u
 Il faudra ajouter
 
 ■ _dans le 1er cas :_
-
-    <mets:amdSec>
-
-      <mets:digiprovMD ID="AMDID_XXX">
-
-         <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
-
-            <mets:xmlData>
-
-                <mods:note type="sourcetype">ocr</mods:note>
-
-            </mets:xmlData>
-
-        </mets:mdWrap>
-
-      </mets:digiprovMD>
-
-    </mets:amdSec>
-
+```
+<mets:amdSec>
+  <mets:digiprovMD ID="AMDID_XXX">
+    <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
+      <mets:xmlData>
+        <mods:note type="sourcetype">ocr</mods:note>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:digiprovMD>
+</mets:amdSec>
+```
 
 ■ _ou dans le 2e cas :_
-
-    <mets:amdSec>
-
-       <mets:digiprovMD ID="AMDID_XXX">
-
-          <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
-
-              <mets:xmlData>
-
-                  <mods:note type="sourcetype">publisher pdf</mods:note>
-
-              </mets:xmlData>
-
-          </mets:mdWrap>
-
-       </mets:digiprovMD>
-
-    </mets:amdSec>
-
+```
+<mets:amdSec>
+  <mets:digiprovMD ID="AMDID_XXX">
+    <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
+      <mets:xmlData>
+        <mods:note type="sourcetype">publisher pdf</mods:note>
+      </mets:xmlData>
+    </mets:mdWrap>
+  </mets:digiprovMD>
+</mets:amdSec>
+```
 
 La `<dmdSec>` de ce volume devra faire référence, à l’aide de l’attribut AMDID, à l’ID spécifié dans la balise `<amdSec>`.
 
 _Exemple :_
-
-`<mets:dmdSec ID="IDLIVRE" ADMID="AMDID_XXX">`
-
+```
+<mets:dmdSec ID="IDLIVRE" ADMID="AMDID_XXX">
+```
 
 ***
 ### `<dmdSec>`
@@ -227,55 +211,39 @@ Toutes les informations descriptives du volume doivent être présentées au for
 /mets:mets/mets:dmdSec[@ID="IDNUMERO"]/mets:mdWrap/mets:xmlData
 
 _Exemple_ : _le fac-similé du volume pour OpenEditon Books :_
-
-    <mets:dmdSec ID="livre1-facsimile">
-
-        <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
-
-            <mets:xmlData>
-
-                <mods:titleInfo>
-
-                    <mods:title>Titre du fac-similé</mods:title>
-
-                </mods:titleInfo>
-
-            </mets:xmlData>
-
-        </mets:mdWrap>
-
-    </mets:dmdSec>
+```
+<mets:dmdSec ID="livre1-facsimile">
+  <mets:mdWrap MDTYPE="MODS" MIMETYPE="text/xml">
+    <mets:xmlData>
+      <mods:titleInfo>
+        <mods:title>Titre du fac-similé</mods:title>
+      </mods:titleInfo>
+    </mets:xmlData>
+  </mets:mdWrap>
+</mets:dmdSec>
+```
 
 Où l'ID="XXXX" de cette section renvoie dans la `<structMap>` à `<mets:div DMDID >` :
 
 _Par exemple :_
-
-     <mets:structMap>
-
-            <mets:div TYPE="facsimile" ORDER="2" LABEL="fac-similé" DMDID="livre1-facsimile">
-
-                <mets:fptr FILEID="livre1-pdf"/>
-
-            </mets:div>
- 
-     </mets:structMap>
+```
+<mets:structMap>
+  <mets:div TYPE="facsimile" ORDER="2" LABEL="fac-similé" DMDID="livre1-facsimile">
+    <mets:fptr FILEID="livre1-pdf"/>
+  </mets:div>
+</mets:structMap>
+```
 
 On retrouve l'identifiant de ce PDF (FILEID="YYYY") dans `<mets:fileSec>`:
-
-    <mets:fileSec>
-
-      <mets:fileGrp ID="pdf_files">
-
-         <mets:file ID="livre1-pdf" MIMETYPE="application/pdf" GROUPID="livre1" CHECKSUM="527373ff4d089fdf38d4d2794ecd8787" CHECKSUMTYPE="MD5">
-
-                <mets:FLocat LOCTYPE="URL" xlink:href="livre1.pdf" />
-
-         </mets:file>
-
-      </mets:fileGrp>
-
-    </mets:fileSec>
-
+```
+<mets:fileSec>
+  <mets:fileGrp ID="pdf_files">
+    <mets:file ID="livre1-pdf" MIMETYPE="application/pdf" GROUPID="livre1" CHECKSUM="527373ff4d089fdf38d4d2794ecd8787" CHECKSUMTYPE="MD5">
+      <mets:FLocat LOCTYPE="URL" xlink:href="livre1.pdf" />
+    </mets:file>
+  </mets:fileGrp>
+</mets:fileSec>
+```
 
 **II) Les éléments du format MODS**
 
@@ -288,29 +256,28 @@ Vous trouverez ci-dessous les règles concernant les éléments communs aux volu
 
 ■ **Titre du volume**  
 
-xpath : ./mods:titleInfo[not(@type)]/mods:title
+xpath : `./mods:titleInfo[not(@type)]/mods:title`
 
 
 ■ **Sous-titre du volume**  
 
-xpath : ./mods:titleInfo/mods:subTitle
-
+xpath : `./mods:titleInfo/mods:subTitle`
 
 
 ■ **Titre(s) traduit(s) du volume**  
 
-xpath : ./mods:titleInfo[@type="translated"]/mods:title[@xml:lang="LANG-ISO639-1"]
+xpath : `./mods:titleInfo[@type="translated"]/mods:title[@xml:lang="LANG-ISO639-1"]`
 où LANG-ISO639-1 correspond à la langue du titre traduit selon la norme ISO639-1 (fr, en, de...). L’élément `<mods:title>` est répétable avec des valeurs de xml:lang différentes si le titre est traduit dans plusieurs langues.
 
 
 ■ **Directeur(s) de la publication**  
 
 * Nom de famille :  
-xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="family"]
+xpath : `./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="family"]`
 * Prénom :  
-xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="given"]
+xpath : `./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:namePart[@type="given"]`
 * Description :  
-xpath : ./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:description
+xpath : `./mods:name[mods:role/mods:roleTerm/text()="director"]/mods:description`
 Ce champ peut contenir du texte brut ou des éléments HTML simples  (`<p>`, `<em>`, `<strong>`, `<br/>`). Pour des raisons de commodité dans la validation XML du fichier METS, il faut placer le code HTML dans un CDATA.
 _Exemple_ : `<`![CDATA[ `<p>`Lorem `<em>`Ipsum`</em></p>` ]]`>`
 
