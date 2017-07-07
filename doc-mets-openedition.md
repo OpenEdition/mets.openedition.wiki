@@ -247,7 +247,7 @@ On retrouve l'identifiant de ce PDF (FILEID="YYYY") dans `<mets:fileSec>`:
 
 **II) Les éléments du format MODS**
 
-Dans `</mets:dmdSec>`, il faut placer tous les éléments descriptifs du volume au format MODS.
+Dans `<mets:dmdSec>`, il faut placer tous les éléments descriptifs du volume au format MODS.
 
 * Pour les éléments uniquement valables pour les livres, veuillez consulter [la documentation MODS spécifique à Openedition Books](doc-mods-openedition-Books).
 * Pour les éléments qui ne sont acceptés que sur Revues.org, veuillez consulter [la documentation MODS spécifique à Revues.org](doc-mods-revues.org). 
