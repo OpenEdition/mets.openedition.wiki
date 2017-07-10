@@ -1,1 +1,1 @@
-- [Documentation METS OpenEdition pour les revues et les livres](doc-mets-openedition)
+- [Documentation METS OpenEdition pour les revues et les livres](1.-Documentation-METS-pour-OpenEdition)
