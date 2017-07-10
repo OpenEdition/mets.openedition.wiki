@@ -1,8 +1,13 @@
 # La documentation MODS spécifique à OpenEdition Books
 
+Se référer à [la documentation Mets pour OpenEdition](doc-mets-openedition#dmdsec) pour les éléments Mods communs à OpenEdition Books et à Revues.org.
+
+**Cette page détaille les éléments spécifiques à OpenEdition Books.**
+
 ## Auteur
 
 * Nom de famille :  
+
 xpath : `./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type="family"]`
 * Prénom :   
 xpath : `./mods:name[mods:role/mods:roleTerm/text()="author"]/mods:namePart[@type="given"]`
