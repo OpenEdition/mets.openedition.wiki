@@ -1,1 +1,2 @@
 - [Documentation METS OpenEdition pour les revues et les livres](1.-Documentation-METS-pour-OpenEdition)
+- [METS / TEI import for Revues.org and OpenEdition Books](1.-METS documentation for OpenEdition)
